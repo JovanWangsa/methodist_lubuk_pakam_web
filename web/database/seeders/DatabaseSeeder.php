@@ -2,7 +2,10 @@
 
 namespace Database\Seeders;
 
+use App\Models\Setting;
+use App\Support\KontenPublik;
 use Illuminate\Database\Seeder;
+use Illuminate\Support\Facades\Cache;
 
 class DatabaseSeeder extends Seeder
 {
@@ -20,5 +23,10 @@ class DatabaseSeeder extends Seeder
             SlideSeeder::class,
             KontenBlokSeeder::class,
         ]);
+
+        // Cache lama (CACHE_STORE=file tidak ikut terhapus oleh migrate:fresh) dikosongkan
+        // agar halaman langsung memakai data hasil seed.
+        Cache::forget(Setting::CACHE_KEY);
+        KontenPublik::lupakan();
     }
 }

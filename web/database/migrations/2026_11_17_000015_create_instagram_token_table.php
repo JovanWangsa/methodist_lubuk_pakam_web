@@ -10,7 +10,7 @@ return new class extends Migration
     {
         Schema::create('instagram_token', function (Blueprint $table) {
             $table->id();
-            $table->text('token'); // terenkripsi oleh Express (INSTAGRAM_TOKEN_KEY)
+            $table->text('token'); // terenkripsi dengan APP_KEY (cast encrypted di model)
             $table->timestamp('expires_at')->nullable();
             $table->timestamp('refreshed_at')->nullable();
             $table->timestamps();

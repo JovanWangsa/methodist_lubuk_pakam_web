@@ -9,10 +9,10 @@ export default {
     darkMode: 'class',
     content: [
         './resources/views/**/*.blade.php',
-        './public/js/**/*.js',
-        './database/data/**/*.json',
         '!./resources/views/admin/**',
+        './public/js/**/*.js',
         '!./public/js/admin.js',
+        './database/data/**/*.json',
     ],
     theme: {
         extend: {

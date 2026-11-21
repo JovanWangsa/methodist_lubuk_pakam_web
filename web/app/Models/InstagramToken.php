@@ -5,8 +5,8 @@ namespace App\Models;
 use Illuminate\Database\Eloquent\Model;
 
 /**
- * Token Instagram dikelola layanan Express (Sprint 4) dan dienkripsi di sana dengan kunci
- * INSTAGRAM_TOKEN_KEY milik api/.env, sehingga Laravel tidak mendekripsinya.
+ * Token akses Instagram (Sprint 4). Disimpan terenkripsi dengan APP_KEY Laravel lewat cast
+ * 'encrypted', jadi isi kolom token di database tidak bisa dibaca langsung.
  */
 class InstagramToken extends Model
 {

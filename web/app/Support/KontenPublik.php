@@ -22,17 +22,6 @@ class KontenPublik
         return Slide::hydrate(self::ingat("slides.$lokasi", fn () => self::baris(Slide::query()->tampil($lokasi)->get())));
     }
 
-    public static function units(): Collection
-    {
-        return Unit::hydrate(self::ingat('units', fn () => self::baris(Unit::query()->orderBy('urutan')->get())));
-    }
-
-    /** Model disimpan di cache sebagai array, lalu dibentuk ulang dengan hydrate(). */
-    private static function baris(Collection $model): array
-    {
-        return $model->map(fn ($m) => $m->getAttributes())->values()->all();
-    }
-
     /**
      * Isi satu blok konten, misalnya blok('beranda.kemitraan').
      *
@@ -41,6 +30,23 @@ class KontenPublik
     public static function blok(string $kunci): array
     {
         return self::ingat("blok.$kunci", fn () => KontenBlok::query()->where('kunci', $kunci)->value('data') ?? []);
+    }
+
+    public static function units(): Collection
+    {
+        return Unit::hydrate(self::ingat('units', fn () => self::baris(Unit::query()->orderBy('urutan')->get())));
+    }
+
+    /**
+     * Model disimpan di cache sebagai array biasa, lalu dibentuk ulang dengan hydrate().
+     * Laravel 13 menolak membuka objek PHP dari cache (cache.serializable_classes = false)
+     * demi keamanan, jadi menyimpan objek model langsung akan gagal saat dibaca ulang.
+     *
+     * @return list<array<string, mixed>>
+     */
+    private static function baris(Collection $model): array
+    {
+        return $model->map(fn ($m) => $m->getAttributes())->values()->all();
     }
 
     /**
@@ -56,8 +62,23 @@ class KontenPublik
         return (int) Cache::get('konten.versi', 1);
     }
 
+    /**
+     * Hasil kosong tidak disimpan. Bila halaman dibuka saat tabel belum di-seed,
+     * isi kosong itu tidak menempel di cache selama satu jam setelah data diisi.
+     */
     private static function ingat(string $kunci, \Closure $ambil): mixed
     {
-        return Cache::remember('konten.v'.self::versi().'.'.$kunci, self::TTL, $ambil);
+        $kunci = 'konten.v'.self::versi().'.'.$kunci;
+        $nilai = Cache::get($kunci);
+        if ($nilai !== null) {
+            return $nilai;
+        }
+
+        $nilai = $ambil();
+        if ($nilai !== []) {
+            Cache::put($kunci, $nilai, self::TTL);
+        }
+
+        return $nilai;
     }
 }

@@ -3,8 +3,8 @@
     $b = \App\Support\KontenPublik::blok($kunci);
     $t = \App\Support\KontenPublik::blok('global.tombol_ppdb');
 @endphp
-{{-- Banner PPDB di akhir konten. Model dan tombolnya mengikuti Homepage (desain Stitch bagian 7)
-     dan dipakai sama di semua halaman kecuali Halaman 1. --}}
+{{-- Banner PPDB di akhir konten. Model, teks, dan tombolnya mengikuti Homepage (desain Stitch bagian 7)
+     dan dipakai sama persis di semua halaman kecuali Halaman 1. --}}
 <section class="w-full bg-surface py-space-xl">
 <div class="max-w-7xl mx-auto px-gutter-mobile md:px-margin-tablet lg:px-margin">
 <div class="relative overflow-hidden rounded-2xl bg-gradient-to-r from-primary via-primary-container to-primary p-space-lg md:p-space-xl shadow-xl text-on-primary">

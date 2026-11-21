@@ -34,5 +34,5 @@ Karena halaman unit memakai satu template, cukup ekspor layar untuk satu unit (m
 ## Cara memindahkan desain ke kode
 
 1. Salin nilai `colors`, `fontFamily`, dan `borderRadius` dari blok `tailwind.config` di HTML Stitch ke `@theme` di `web/resources/css/app.css`. Pertahankan nama token `primer`, `aksen`, dan `kartu` agar class di view tidak perlu diubah.
-2. Hapus `<script src="https://cdn.tailwindcss.com">` dari HTML Stitch; Tailwind sudah di-build lewat Vite.
+2. Hapus `<script src="https://cdn.tailwindcss.com">` dari HTML Stitch; Tailwind sudah dibuat menjadi file jadi `web/public/css/situs.css`.
 3. Pindahkan potongan HTML per bagian ke view Blade yang sesuai, lalu ganti teks yang ditulis langsung dengan data dari database (`$slides`, `$pengaturan`, dan seterusnya).

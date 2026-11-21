@@ -132,5 +132,5 @@
 @endsection
 
 @push('scripts')
-    <script src="{{ \App\Support\Aset::url('js/beranda.js') }}" defer></script>
+    <script src="{{ \App\Support\Aset::url('js/pembuka.js') }}" defer></script>
 @endpush

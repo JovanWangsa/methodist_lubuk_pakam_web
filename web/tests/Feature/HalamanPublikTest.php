@@ -25,6 +25,25 @@ class HalamanPublikTest extends TestCase
             ->assertDontSee('<footer', false);
     }
 
+    public function test_konten_kosong_tidak_menempel_di_cache_setelah_seed(): void
+    {
+        $data = KontenBlok::query()->where('kunci', 'global.banner_ppdb')->value('data');
+        KontenBlok::query()->where('kunci', 'global.banner_ppdb')->delete();
+
+        // Halaman dibuka saat blok belum ada: isi kosong, tetapi tidak disimpan di cache.
+        $this->get('/e-learning')->assertOk()->assertDontSee('Bergabunglah Bersama');
+
+        KontenBlok::query()->create(['kunci' => 'global.banner_ppdb', 'data' => $data]);
+
+        $this->get('/e-learning')->assertOk()->assertSee('Bergabunglah Bersama');
+    }
+
+    public function test_ikon_akun_di_header_menuju_dasbor(): void
+    {
+        $this->get('/beranda')->assertSee('aria-label="Masuk ke dasbor"', false)->assertSee(route('admin.dasbor'), false);
+        $this->get(route('admin.dasbor'))->assertRedirect(route('admin.login'));
+    }
+
     public function test_halaman_2_beranda_memuat_tujuh_bagian(): void
     {
         $this->get('/beranda')

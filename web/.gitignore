@@ -25,4 +25,10 @@ _ide_helper.php
 Homestead.json
 Homestead.yaml
 Thumbs.db
+
+# Tailwind CLI standalone (diunduh masing-masing, lihat README)
 /tailwindcss.exe
+/tailwindcss
+
+# Foto dan dokumen yang diunggah admin (bukan bagian kode)
+/public/unggahan

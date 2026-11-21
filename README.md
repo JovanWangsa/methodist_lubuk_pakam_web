@@ -100,9 +100,11 @@ cd web
 composer install
 cp .env.example .env          # Windows: copy .env.example .env
 php artisan key:generate
-php artisan migrate --seed    # membuat 15 tabel dan data dari desain Stitch
+php artisan migrate --seed    # membuat 38 tabel dan data dari desain Stitch
 php artisan serve
 ```
+
+`composer.json` mengunci platform ke PHP 8.3 (sama dengan hosting dan CI), jadi `composer update` di laptop dengan PHP 8.4 atau 8.5 tetap memilih paket yang jalan di PHP 8.3. Bila seed pernah gagal di tengah, jalankan `php artisan optimize:clear` lalu `php artisan migrate:fresh --seed`, karena cache file tidak ikut terhapus oleh migrate.
 
 3. Buka http://localhost:8000 (`/`, `/beranda`, `/sejarah`) dan http://localhost:8000/api/v1/health (harus `"database":"terhubung"`).
 

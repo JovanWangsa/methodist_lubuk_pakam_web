@@ -1,11 +1,7 @@
 # Font
 
 - `plus-jakarta-sans-*.woff2`, `inter-*.woff2`: dari paket `@fontsource-variable` (lisensi SIL OFL 1.1), hanya gaya normal seperti di desain Stitch.
-<<<<<<< ours
-- `material-symbols-outlined-subset.woff2`: Material Symbols Outlined (lisensi Apache 2.0) yang dipangkas hanya berisi ikon yang dipakai website, dari 4 MB menjadi sekitar 72 KB.
-=======
 - `material-symbols-outlined-subset.woff2`: Material Symbols Outlined (lisensi Apache 2.0) yang dipangkas hanya berisi ikon yang dipakai website, dari 4 MB menjadi sekitar 80 KB (sekitar 160 ikon, termasuk ikon panel admin dan halaman unit).
->>>>>>> theirs
 
 File di folder ini dipakai langsung oleh `public/css/situs.css`; tidak ada proses build.
 

@@ -333,11 +333,11 @@
 </div>
 </div>
 </section>
-<!-- 7. INTEGRATED PPDB CALLOUT BANNER -->
+<!-- 7. INTEGRATED PPDB CALLOUT BANNER (model ini dipakai semua halaman lewat komponen banner-ppdb) -->
 <x-banner-ppdb />
 </div>
 @endsection
 
 @push('scripts')
-    <script src="{{ \App\Support\Aset::url('js/beranda.js') }}" defer></script>>
+    <script src="{{ \App\Support\Aset::url('js/beranda.js') }}" defer></script>
 @endpush

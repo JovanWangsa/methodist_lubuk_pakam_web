@@ -36,6 +36,8 @@ Route::prefix('daftar')->name('ppdb.')->controller(PendaftaranController::class)
 // Menu yang halamannya dibangun di sprint berikutnya. Diganti saat fiturnya selesai.
 Route::get('/e-learning', [HalamanPublikController::class, 'segera'])
     ->defaults('judul', 'E-Learning')->defaults('sprint', 'Sprint 4')->name('elearning');
+
+// Panel admin (Sprint 2). Tautan di email lupa password harus bernama password.reset.
 Route::prefix('admin')->name('admin.')->group(base_path('routes/admin.php'));
 Route::get('/admin/reset-password/{token}', [LupaPasswordController::class, 'formReset'])
     ->middleware('guest')->name('password.reset');
