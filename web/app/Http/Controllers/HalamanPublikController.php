@@ -3,6 +3,7 @@
 namespace App\Http\Controllers;
 
 use App\Models\InstagramPost;
+use App\Models\Setting;
 use App\Models\Slide;
 use App\Support\KontenPublik;
 use Illuminate\Contracts\View\View;
@@ -55,16 +56,34 @@ class HalamanPublikController extends Controller
     }
 
     /**
-     * Menu yang halamannya dibangun di sprint berikutnya, supaya tidak 404 saat demo.
+     * Halaman 26: kotak login E-Learning (desain Stitch "E-Learning Login", hanya kotak loginnya).
+     * Hanya siswa dan guru, masuk dengan username dan kata sandi yang diberikan sekolah (tanpa
+     * akun orang tua dan tanpa SSO Google/Microsoft). LMS dibuat pengembang lain, jadi website ini
+     * tidak memeriksa sandi: formulir dikirim (POST) langsung ke alamat login LMS. Tiga keadaan:
+     *   - lms_login_url terisi: formulir aktif dan dikirim ke LMS;
+     *   - hanya lms_url terisi: tombol membuka portal LMS (login di sana);
+     *   - keduanya kosong: kotak tampil, tombol nonaktif dengan keterangan.
      */
-    public function segera(string $judul, string $sprint): View
+    public function elearning(): View
     {
-        return view('pages.segera', compact('judul', 'sprint'));
+        $alamat = fn (string $kunci) => ($nilai = trim((string) Setting::ambil($kunci, ''))) !== '' && $nilai !== '#' ? $nilai : null;
+
+        return view('pages.elearning', [
+            'k' => KontenPublik::blok('elearning.login'),
+            'loginUrl' => $alamat('lms_login_url'),
+            'portalUrl' => $alamat('lms_url'),
+            'lupaUrl' => $alamat('lms_lupa_url'),
+            'isian' => [
+                'identitas' => Setting::ambil('lms_isian_identitas') ?: 'username',
+                'sandi' => Setting::ambil('lms_isian_sandi') ?: 'password',
+                'peran' => Setting::ambil('lms_isian_peran') ?: 'peran',
+            ],
+        ]);
     }
 
     /**
-     * Lima unggahan Instagram terbaru. Selama sinkronisasi (Sprint 4) belum berjalan,
-     * yang tampil adalah lima kartu contoh dari desain dengan foto kotak abu-abu.
+     * Lima unggahan Instagram terbaru hasil sinkron (instagram:sinkron). Selama akun belum
+     * disambungkan, yang tampil adalah lima kartu contoh dari desain dengan foto kotak abu-abu.
      *
      * @param  array<string, mixed>  $blok
      * @return list<array<string, mixed>>
@@ -84,8 +103,8 @@ class HalamanPublikController extends Controller
             'tag' => null,
             'tag_ikon' => null,
             'tag_warna' => null,
-            'suka' => null,
-            'komentar' => null,
+            'suka' => $p->suka,
+            'komentar' => $p->komentar,
             'waktu' => $p->posted_at->locale('id')->diffForHumans(),
         ])->all();
     }

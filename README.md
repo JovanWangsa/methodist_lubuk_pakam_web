@@ -36,9 +36,19 @@ Arsitektur: **Laravel 13 untuk front-end dan back-end, MySQL (phpMyAdmin) untuk 
 - [x] Halaman PPDB (unit dan utama) tanpa banner PPDB dan kotak PPDB mengambang
 - [x] Dasbor berperan (pola shadcn-admin): Super Admin, Admin Konten, Admin PPDB, Guru (terbatas unitnya), Siswa (status PPDB & pengumuman). Sidebar ciut, palet Ctrl+K, tema gelap, tabel dengan cari/saring/urut/halaman
 - [x] Database: 38 tabel (lihat `docs/erd.dbml`), termasuk RBAC `roles`/`permissions`/`permission_role`
-- [ ] Desain Stitch halaman PPDB utama (Langkah 1 sampai 3): tampilan `/daftar` saat ini sementara, disusun dari token desain yang sama
+- [x] Desain Stitch halaman PPDB utama (Langkah 1 sampai 3) diterapkan di Sprint 4
 
-Menu E-Learning masih menampilkan halaman "sedang dibangun".
+## Status Sprint 4 (7 sampai 13 Desember 2026, dikerjakan lebih awal)
+
+- [x] Halaman Unit Pendidikan induk hanya hero dan 4 kotak unit, lalu banner PPDB. Banner PPDB khusus unit di bawah halaman Home/Profil/Informasi/Alumni dihapus
+- [x] PPDB Langkah 1 sampai 3 persis desain Stitch Hal. 26 sampai 28, halaman Selesai dari modal sukses Stitch. Isian PPDB khusus unit memakai partial yang sama dengan Langkah 1 umum (`resources/views/ppdb/_langkah1.blade.php`). Jalur ditetapkan panitia di dasbor, karena formulir desain tidak memintanya
+- [x] Halaman 26 E-Learning: hanya kotak login Stitch di tengah. Formulir dikirim langsung ke LMS sekolah; alamat dan nama isiannya diatur di Pengaturan > E-Learning (LMS)
+- [x] Sinkron Instagram: token di menu Instagram (terenkripsi), `instagram:sinkron` tiap 30 menit, `instagram:perpanjang-token` tiap Senin, gambar disimpan WebP di server, `GET /api/v1/instagram`, email ke Super Admin bila perpanjangan gagal
+- [x] SEO dasar: meta description dan Open Graph per halaman, `noindex` untuk langkah 2-3 PPDB, `/sitemap.xml`, `robots.txt`
+- [x] `composer.json` dikunci ke platform PHP 8.3 (sama dengan hosting dan CI)
+- [ ] Alamat dan akses LMS dari pengembang E-Learning (isi di Pengaturan)
+- [ ] Aplikasi Meta dan token Instagram akun sekolah (isi di menu Instagram)
+- [ ] Rilis ke hosting cPanel (lihat `deploy/README.md` bagian 10)
 
 ## Dasbor (admin, guru, siswa)
 
@@ -56,6 +66,7 @@ Buka http://localhost:8000/admin dan masuk dengan `ADMIN_EMAIL` dan `ADMIN_PASSW
 - Akun Guru dibuat Super Admin di menu Pengguna dengan kolom Unit. Akun Siswa dibuat otomatis saat pendaftar diubah ke status Diterima; siswa menerima email tautan untuk membuat password.
 - Data unit (guru, misi, fasilitas, agenda, dst.) dikelola satu modul umum; daftar kolom dan isiannya ada di `web/config/dasbor.php`.
 
+- Teks halaman PPDB (judul, biaya, jadwal gelombang, instruksi pembayaran) diubah di menu Teks Halaman PPDB; status gelombang `aktif` menentukan label "Gelombang I" di formulir.
 - Formulir Angka, Konten Sekolah, dan Partnership dibuat otomatis dari isi blok di tabel `konten_blok`. Daftar blok yang bisa diubah dan labelnya ada di `web/config/admin.php`. Class Tailwind, posisi grafik, dan nama rute tidak ditampilkan di formulir dan selalu dipertahankan, sehingga tampilan tetap sama dengan desain Stitch.
 - Foto dan dokumen yang diunggah disimpan di `public/unggahan/` (tidak ikut Git). Di hosting, folder ini berada di `public_html/unggahan/`.
 - Email lupa password memakai pengaturan `MAIL_*` di `.env`. Di laptop (`MAIL_MAILER=log`) isi email bisa dibaca di `storage/logs/laravel.log`.
@@ -100,7 +111,7 @@ cd web
 composer install
 cp .env.example .env          # Windows: copy .env.example .env
 php artisan key:generate
-php artisan migrate --seed    # membuat 38 tabel dan data dari desain Stitch
+php artisan migrate --seed    # membuat tabel dan data dari desain Stitch
 php artisan serve
 ```
 

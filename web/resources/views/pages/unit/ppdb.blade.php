@@ -3,7 +3,8 @@
 {{--
     PPDB khusus unit. Markup persis desain Stitch "Hal 13: PPDB Khusus Unit SD". Formulir peminatan
     di desain diganti isian Langkah 1 PPDB (jenjang terkunci ke unit ini), lalu tombol Lanjut membawa ke
-    Langkah 2 dan 3 di halaman PPDB utama. Halaman ini tidak menampilkan banner PPDB maupun kotak PPDB mengambang.
+    Langkah 2 dan 3 di halaman PPDB utama. Isiannya sama persis dengan Langkah 1 PPDB umum (partial ppdb._langkah1).
+    Halaman ini tidak menampilkan banner PPDB maupun kotak PPDB mengambang.
 --}}
 @section('judul', 'PPDB '.$unit->nama)
 @section('deskripsi', 'Penerimaan peserta didik baru '.$unit->nama.': jalur, biaya, jadwal, dan formulir pendaftaran')
@@ -240,7 +241,7 @@
 <p class="font-body-sm text-body-sm text-on-surface-variant">{{ $fm['deskripsi'] ?? '' }}</p>
 </div>
 </div>
-@include('ppdb._langkah1', ['unitTerkunci' => $unit])
+@include('ppdb._langkah1', ['unitTerkunci' => $unit, 'denganKepala' => false, 'kelasForm' => 'flex flex-col gap-space-xl'])
 </div>
 <div class="lg:col-span-5 flex flex-col gap-space-lg">
 <div class="bg-surface-container-lowest p-space-lg rounded-2xl shadow-sm">
@@ -323,3 +324,7 @@
 </section>
 </div>
 @endsection
+
+@push('scripts')
+    <script src="{{ \App\Support\Aset::url('js/ppdb.js') }}" defer></script>
+@endpush

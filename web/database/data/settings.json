@@ -19,5 +19,10 @@
   "instagram_username": "methodistlubukpakam",
   "instagram_url": "https://instagram.com",
   "footer_deskripsi": "Lembaga pendidikan Kristen transformatif yang berkomitmen membangun karakter berintegritas, iman teguh, dan keunggulan akademik holistik dari jenjang KB-TK hingga SMA.",
-  "lms_url": ""
+  "lms_url": "",
+  "lms_login_url": "",
+  "lms_lupa_url": "",
+  "lms_isian_identitas": "username",
+  "lms_isian_sandi": "password",
+  "lms_isian_peran": "peran"
 }

@@ -87,7 +87,7 @@ Untuk menjalankan satu perintah, misalnya migration baru di sprint berikutnya:
 
 Perintah lain yang bisa dijalankan dengan cara yang sama: `php artisan db:seed --force`, `php artisan cache:clear`, `php artisan storage:link`.
 
-Satu cron dibiarkan permanen setiap menit untuk tugas terjadwal (menghapus draf PPDB lebih dari 7 hari pukul 02.00, dan sinkronisasi Instagram mulai Sprint 4):
+Satu cron dibiarkan permanen setiap menit untuk tugas terjadwal: menghapus draf PPDB lebih dari 7 hari (02.00), sinkron Instagram (tiap 30 menit), dan perpanjangan token Instagram (Senin 03.00):
 ```
 /opt/cpanel/ea-php83/root/usr/bin/php /home/namaakun/methodist_lubuk_pakam_web/artisan schedule:run >> /dev/null 2>&1
 ```
@@ -105,3 +105,25 @@ Satu cron dibiarkan permanen setiap menit untuk tugas terjadwal (menghapus draf 
 Foto dan PDF yang diunggah lewat admin tersimpan di `public_html/unggahan/`. Jangan menimpa atau menghapus folder ini saat memperbarui website, dan sertakan dalam backup.
 
 Setelah mengubah data langsung di phpMyAdmin hosting, kosongkan cache dengan menghapus isi folder `storage/framework/cache/data` (atau jalankan `cache:clear` lewat Cron).
+
+## 10. Rilis produksi (Sprint 4)
+
+Daftar periksa sebelum website diumumkan:
+
+1. **`.env` hosting**: `APP_ENV=production`, `APP_DEBUG=false`, `APP_URL=https://methodistpakam.sch.id`, `LOG_LEVEL=error`, `SESSION_SECURE_COOKIE=true` (sudah ada di `deploy/env.hosting.example`). Nilai yang berisi `#`, spasi, atau `$` wajib diberi tanda kutip, misalnya `ADMIN_PASSWORD="abc#123"`; tanpa kutip, teks setelah `#` dibuang.
+2. **Paket Composer**: di salinan rilis jalankan `composer install --no-dev --optimize-autoloader` (langkah 5). `composer.json` sudah mengunci platform PHP 8.3, jadi paket yang terpasang cocok dengan hosting walaupun laptop memakai PHP 8.4 atau 8.5.
+3. **Migration Sprint 4**: unggah file migration baru, lalu jalankan lewat Cron (langkah 8) `php artisan migrate --force`, kemudian `php artisan db:seed --class=KontenBlokSeeder --force` untuk teks halaman PPDB dan E-Learning.
+4. **Cache konfigurasi dan rute** (mempercepat setiap halaman): jalankan sekali lewat Cron `php artisan optimize`. Ulangi setiap kali `.env`, config, atau route berubah; untuk membatalkan, `php artisan optimize:clear`.
+5. **Cron permanen** `schedule:run` setiap menit (langkah 8) sudah aktif. Tanpa cron ini, Instagram tidak tersinkron dan token akan kedaluwarsa setelah 60 hari.
+6. **Instagram**: dasbor > Instagram, tempel token dari App Dashboard Meta, Simpan & sinkron.
+7. **E-Learning**: dasbor > Pengaturan > E-Learning (LMS). Isi alamat login LMS dan nama isian sesuai yang diberikan pengembang LMS. Selama kosong, kotak login tampil dengan tombol nonaktif.
+8. **Backup harian**:
+   - cPanel > **Backup Wizard** atau **JetBackup** (bila tersedia) untuk backup penuh berkala.
+   - Untuk database, buat file `/home/namaakun/.my.cnf` (izin `600`) berisi `[client]`, `user=namaakun_web`, `password="..."`, lalu tambahkan Cron harian pukul 01.00:
+     ```
+     mkdir -p /home/namaakun/backup && mysqldump --defaults-extra-file=/home/namaakun/.my.cnf namaakun_methodist | gzip > /home/namaakun/backup/db-$(date +\%F).sql.gz && find /home/namaakun/backup -name 'db-*.sql.gz' -mtime +14 -delete
+     ```
+     Password tidak ditulis di baris Cron; backup lebih dari 14 hari dihapus otomatis.
+   - Folder `public_html/unggahan/` (foto dan PDF dari admin) ikut dicadangkan lewat Backup Wizard.
+9. **Uji akhir**: `/sitemap.xml` terbuka, `/api/v1/health` berstatus ok, coba satu pendaftaran PPDB sampai halaman Selesai, lalu hapus pendaftar uji di dasbor.
+10. **Google Search Console** (opsional): daftarkan domain, kirim `https://methodistpakam.sch.id/sitemap.xml`.

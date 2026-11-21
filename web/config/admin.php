@@ -43,7 +43,9 @@ return [
         ['label' => 'Slide', 'ikon' => 'slideshow', 'route' => 'admin.slide.index', 'aktif' => 'admin.slide.*', 'izin' => ['slide.kelola']],
         ['label' => 'Angka', 'ikon' => 'analytics', 'route' => 'admin.konten.index', 'param' => ['grup' => 'angka'], 'aktif' => 'admin.konten.*', 'grup' => 'angka', 'izin' => ['konten.kelola']],
         ['label' => 'Konten Sekolah', 'ikon' => 'article', 'route' => 'admin.konten.index', 'param' => ['grup' => 'konten'], 'aktif' => 'admin.konten.*', 'grup' => 'konten', 'izin' => ['konten.kelola']],
+        ['label' => 'Teks Halaman PPDB', 'ikon' => 'how_to_reg', 'route' => 'admin.konten.index', 'param' => ['grup' => 'ppdb'], 'aktif' => 'admin.konten.*', 'grup' => 'ppdb', 'izin' => ['konten.kelola']],
         ['label' => 'Partnership', 'ikon' => 'handshake', 'route' => 'admin.konten.edit', 'param' => ['kunci' => 'beranda.kemitraan'], 'aktif' => 'admin.konten.*', 'grup' => 'kemitraan', 'izin' => ['konten.kelola']],
+        ['label' => 'Instagram', 'ikon' => 'photo_camera', 'route' => 'admin.instagram.edit', 'aktif' => 'admin.instagram.*', 'izin' => ['pengaturan.kelola']],
         ['label' => 'Pengaturan', 'ikon' => 'settings', 'route' => 'admin.pengaturan.edit', 'aktif' => 'admin.pengaturan.*', 'izin' => ['pengaturan.kelola']],
 
         ['judul' => 'Sistem', 'izin' => ['pengguna.kelola', 'aktivitas.lihat']],
@@ -59,6 +61,7 @@ return [
         'angka' => ['judul' => 'Angka', 'keterangan' => 'Angka dan statistik yang tampil di Homepage dan halaman Sejarah.'],
         'konten' => ['judul' => 'Konten Sekolah', 'keterangan' => 'Teks, visi misi, sejarah, galeri, dan bagian yang tampil di beberapa halaman.'],
         'kemitraan' => ['judul' => 'Partnership', 'keterangan' => 'Daftar kemitraan strategis di Homepage.'],
+        'ppdb' => ['judul' => 'Teks Halaman PPDB', 'keterangan' => 'Judul, teks bantuan, biaya, jadwal gelombang, dan instruksi di formulir PPDB Langkah 1 sampai 3.'],
         'unit' => ['judul' => 'Teks Halaman Unit', 'keterangan' => 'Judul, deskripsi, dan tombol di halaman Home, Profil, Informasi, PPDB, dan Alumni tiap unit. Daftar (guru, misi, fasilitas, dst.) diubah di menu Data Unit.'],
     ],
 
@@ -86,8 +89,14 @@ return [
         'global.banner_ppdb' => ['judul' => 'Banner PPDB (semua halaman)', 'grup' => 'konten', 'halaman' => 'beranda', 'keterangan' => 'Banner di akhir setiap halaman kecuali Halaman 1.'],
         'global.tombol_ppdb' => ['judul' => 'Tombol Banner PPDB', 'grup' => 'konten', 'halaman' => 'beranda'],
         'global.ppdb_mengambang' => ['judul' => 'Kotak PPDB Mengambang', 'grup' => 'konten', 'halaman' => 'beranda', 'keterangan' => 'Kotak kecil di kanan bawah setiap halaman.'],
+        'elearning.login' => ['judul' => 'Kotak Login E-Learning', 'grup' => 'konten', 'halaman' => 'elearning', 'keterangan' => 'Teks kotak login. Alamat LMS dan nama isiannya diatur di menu Pengaturan, bagian E-Learning (LMS).'],
         'global.footer' => ['judul' => 'Tautan Footer', 'grup' => 'konten', 'halaman' => 'beranda'],
         'unit.utama' => ['judul' => 'Halaman Unit Pendidikan (pengelompokan)', 'grup' => 'unit', 'halaman' => 'unit.index'],
+        'ppdb.langkah1' => ['judul' => 'PPDB Langkah 1: Informasi Siswa', 'grup' => 'ppdb', 'halaman' => 'ppdb.daftar', 'keterangan' => 'Judul formulir, teks bantuan, dan nama jenjang di pilihan "Naik ke Jenjang / Kelas". Isian ini juga dipakai di halaman PPDB tiap unit.'],
+        'ppdb.layanan' => ['judul' => 'PPDB: Biaya, Gelombang, Bantuan & Unduhan', 'grup' => 'ppdb', 'halaman' => 'ppdb.daftar', 'keterangan' => 'Kartu di samping formulir Langkah 1. Status gelombang: aktif (sedang dibuka), mendatang, atau akhir.'],
+        'ppdb.langkah2' => ['judul' => 'PPDB Langkah 2: Data Orang Tua / Wali', 'grup' => 'ppdb', 'halaman' => 'ppdb.daftar'],
+        'ppdb.langkah3' => ['judul' => 'PPDB Langkah 3: Unggah Berkas', 'grup' => 'ppdb', 'halaman' => 'ppdb.daftar', 'keterangan' => 'Teks kotak unggah, pernyataan, kartu admisi, dan lokasi verifikasi. Kolom "peta" = alamat yang dibuka di Google Maps.'],
+        'ppdb.selesai' => ['judul' => 'PPDB: Halaman Pendaftaran Terkirim', 'grup' => 'ppdb', 'halaman' => 'ppdb.daftar', 'keterangan' => 'Jadwal observasi dan instruksi pembayaran yang dilihat pendaftar setelah mengirim. Tulis **teks** untuk huruf tebal.'],
     ] + $blokUnit,
 
     /*
@@ -109,6 +118,7 @@ return [
         'tahun_besar' => 'Tahun (angka besar)', 'penanda' => 'Penanda', 'kategori' => 'Kategori', 'lokasi' => 'Lokasi',
         'frekuensi' => 'Frekuensi', 'bar' => 'Batang persentase', 'batang' => 'Batang grafik', 'sumbu' => 'Angka sumbu grafik',
         'kartu_bawah' => 'Kartu bawah', 'tombol' => 'Tombol', 'menu' => 'Menu bawah', 'statistik' => 'Angka statistik',
+        'status' => 'Status (aktif, mendatang, atau akhir)', 'rincian' => 'Rincian', 'daftar' => 'Daftar', 'tanggal' => 'Tanggal',
         'tag' => 'Tag', 'tag_ikon' => 'Ikon tag', 'unit' => 'Tautan unit', 'layanan' => 'Tautan layanan', 'tautan_bawah' => 'Tautan paling bawah',
     ],
 
@@ -140,7 +150,14 @@ return [
             'panduan_daftar_url' => ['label' => 'Panduan daftar online (kosong = ke halaman Daftar)', 'jenis' => 'text'],
             'instagram_username' => ['label' => 'Username Instagram (tanpa @)', 'jenis' => 'text'],
             'instagram_url' => ['label' => 'Alamat profil Instagram', 'jenis' => 'url'],
-            'lms_url' => ['label' => 'Alamat E-Learning (LMS)', 'jenis' => 'url'],
+        ],
+        'E-Learning (LMS)' => [
+            'lms_url' => ['label' => 'Alamat portal E-Learning (dibuka bila alamat login di bawah belum diisi)', 'jenis' => 'url'],
+            'lms_login_url' => ['label' => 'Alamat penerima login LMS (formulir dikirim ke sini dengan metode POST)', 'jenis' => 'url'],
+            'lms_isian_identitas' => ['label' => 'Nama isian username yang diminta LMS', 'jenis' => 'text'],
+            'lms_isian_sandi' => ['label' => 'Nama isian kata sandi yang diminta LMS', 'jenis' => 'text'],
+            'lms_isian_peran' => ['label' => 'Nama isian peran (siswa atau guru) yang diminta LMS', 'jenis' => 'text'],
+            'lms_lupa_url' => ['label' => 'Alamat "Lupa Sandi" LMS (kosong = chat WhatsApp admin)', 'jenis' => 'url'],
         ],
         'Footer' => [
             'footer_deskripsi' => ['label' => 'Deskripsi sekolah di footer', 'jenis' => 'textarea'],

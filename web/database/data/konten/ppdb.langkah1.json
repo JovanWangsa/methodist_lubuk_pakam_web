@@ -1,0 +1,29 @@
+{
+  "judul": "Formulir Pendaftaran Siswa Baru",
+  "deskripsi": "Selamat datang di gerbang pendidikan holistik Perguruan Methodist Lubuk Pakam. Lengkapi formulir pendaftaran calon peserta didik dengan data yang akurat.",
+  "privasi": "Kerahasiaan data terjamin sesuai protokol DAPODIK",
+  "estimasi": "Estimasi waktu: 4-6 menit",
+  "identitas_judul": "Identitas Pribadi Calon Siswa",
+  "identitas_deskripsi": "Pastikan nama lengkap dan tempat tanggal lahir sesuai dengan Akta Kelahiran dan Kartu Keluarga resmi.",
+  "jenjang": [
+    {
+      "jenis": "tk",
+      "teks": "KB - TK Methodist (Kelompok Bermain / TK A / TK B)"
+    },
+    {
+      "jenis": "sd",
+      "teks": "SD Methodist (Kelas 1 SD)"
+    },
+    {
+      "jenis": "smp",
+      "teks": "SMP Methodist (Kelas 7 SMP)"
+    },
+    {
+      "jenis": "sma",
+      "teks": "SMA Methodist (Kelas 10 SMA)"
+    }
+  ],
+  "asal_sekolah_bantuan": "Bila mendaftar jenjang KB/TK A tanpa sekolah sebelumnya, ketikkan: \"Belum Pernah Sekolah\".",
+  "komitmen_judul": "Komitmen Pelayanan Kasih & Disiplin",
+  "komitmen_isi": "Setiap calon siswa dirangkul dalam persekutuan doa, pengembangan talenta, dan pembinaan karakter berbasis nilai-nilai Kristiani."
+}

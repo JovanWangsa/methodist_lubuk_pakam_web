@@ -792,7 +792,6 @@
   },
   "konten": {
     "ringkasan": {
-      "matriks_label": "SMP (Kelas 7-9)",
       "kartu": {
         "label": "SMP Unggulan",
         "ikon": "psychology",
@@ -802,28 +801,6 @@
           "Bilingual Debate Forum",
           "Integrated Science Lab"
         ]
-      },
-      "sorotan": {
-        "lencana": "Inovasi & Eksplorasi (SMP)",
-        "lencana_ikon": "biotech",
-        "judul": "Fase Eksplorasi: Dari Pengetahuan Menuju Penerapan Nyata",
-        "deskripsi": "Jenjang SMP Methodist Lubuk Pakam mendampingi masa transisi remaja dengan kurikulum merdeka yang diperkaya Project-Based Learning (PjBL). Laboratorium sains modern dan ekstrakurikuler robotika memberi ruang leluasa bagi siswa untuk merancang inovasi dan mengasah kemampuan berdebat.",
-        "fitur": [
-          {
-            "ikon": "memory",
-            "judul": "Robotics & IoT Lab",
-            "isi": "Pelatihan mikrokontroler dan otomasi untuk kompetisi sains nasional."
-          },
-          {
-            "ikon": "forum",
-            "judul": "Debate & Public Speaking",
-            "isi": "Membangun retorika, ketangkasan nalar, dan kemahiran berbicara di depan publik."
-          }
-        ],
-        "tombol": "Daftar SMP Methodist",
-        "kartu_ikon": "emoji_events",
-        "kartu_judul": "Juara OSN & FLS2N",
-        "kartu_isi": "Tingkat kabupaten dan provinsi"
       }
     },
     "home": {
@@ -887,18 +864,6 @@
         "label": "Suara Komunitas Keluarga",
         "judul": "Testimoni Orang Tua Siswa SMP",
         "deskripsi": "Pengalaman langsung orang tua mendampingi transformasi kepribadian putra-putri mereka di SMP Methodist Lubuk Pakam."
-      },
-      "cta": {
-        "lencana": "Penerimaan Peserta Didik Baru 2025/2026",
-        "judul": "Siap Mengantarkan Putra-Putri Anda Menuju Remaja Unggul di SMP Methodist?",
-        "deskripsi": "Dapatkan pendampingan personal, fasilitas lab sains lengkap, dan suasana belajar penuh kasih. Gelombang reguler kini terbuka dengan kuota terbatas 24 siswa per kelas.",
-        "poin": [
-          "Pendampingan Personal",
-          "Fasilitas Lab Sains Lengkap"
-        ],
-        "tombol_daftar": "Daftar Online PPDB",
-        "tombol_brosur": "Unduh Brosur (PDF)",
-        "tombol_wa": "WhatsApp Admisi"
       }
     },
     "profil": {
@@ -963,25 +928,6 @@
           "Gaya Hidup Berkelanjutan"
         ],
         "foto": null
-      },
-      "cta": {
-        "lencana": "Penerimaan Peserta Didik Baru (PPDB) 2025/2026 Dibuka",
-        "judul": "Bergabunglah Bersama Keluarga Besar SMP Methodist Lubuk Pakam",
-        "deskripsi": "Dapatkan potongan biaya formulir gelombang dini, fasilitas beasiswa prestasi akademik & non-akademik, serta pendampingan uji potensi siswa.",
-        "poin": [
-          "Diskon Formulir Gelombang Dini",
-          "Beasiswa Prestasi Akademik",
-          "Beasiswa Non-Akademik",
-          "Pendampingan Uji Potensi"
-        ],
-        "kartu_label": "Langkah Cepat Pendaftaran",
-        "kartu_judul": "Admisi Online & Informasi Biaya",
-        "kartu_isi": "Pilih jalur layanan pendaftaran yang paling sesuai dengan kebutuhan Bapak/Ibu:",
-        "tombol_daftar": "Daftar Online PPDB",
-        "tombol_brosur": "Unduh Brosur (PDF)",
-        "tombol_wa": "WhatsApp Admisi",
-        "pesan_wa": "Halo Panitia Admisi SMP Methodist Lubuk Pakam, saya ingin konsultasi pendaftaran",
-        "jam_layanan": "Jam Layanan Kantor: Senin - Jumat (07.30 - 15.30 WIB) & Sabtu (08.00 - 13.00 WIB)"
       }
     },
     "informasi": {
@@ -1023,14 +969,6 @@
         "judul": "Rekam Jejak Prestasi Siswa",
         "deskripsi": "Lebih dari 45 trofi kejuaraan sepanjang 3 tahun terakhir:",
         "satuan": "Trofi"
-      },
-      "cta": {
-        "lencana": "PPDB SMP Gelombang 2 Dibuka",
-        "judul": "Siapkan Pendidikan Remaja Anda di SMP Methodist",
-        "deskripsi": "Dapatkan diskon khusus uang formulir dan prioritas beasiswa bakat bagi pendaftar online awal. Konsultasikan jadwal observasi kelas dan tur lingkungan sekolah bersama staf admisi kami.",
-        "tombol_daftar": "Daftar Online",
-        "tombol_brosur": "Unduh Brosur SMP (PDF)",
-        "pesan_wa": "Halo Admisi SMP Methodist Lubuk Pakam, saya ingin tanya informasi pendaftaran SMP"
       }
     },
     "ppdb": {

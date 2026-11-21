@@ -11,7 +11,13 @@
         {{ $pengaturan['nama_sekolah'] ?? config('app.name') }}
     </title>
     <meta name="description" content="@yield('deskripsi', ($pengaturan['nama_sekolah'] ?? config('app.name')).' — '.($pengaturan['moto'] ?? ''))">
+    {{-- Halaman pribadi (draf PPDB langkah 2-3, bukti pendaftaran) mengisi @section('robots', 'noindex, nofollow'). --}}
+    <meta name="robots" content="@yield('robots', 'index, follow')">
+    <meta name="theme-color" content="#00236f">
     <meta property="og:title" content="@yield('judul', $pengaturan['nama_sekolah'] ?? config('app.name'))">
+    <meta property="og:description" content="@yield('deskripsi', ($pengaturan['nama_sekolah'] ?? config('app.name')).' — '.($pengaturan['moto'] ?? ''))">
+    <meta property="og:site_name" content="{{ $pengaturan['nama_sekolah'] ?? config('app.name') }}">
+    <meta property="og:locale" content="id_ID">
     <meta property="og:type" content="website">
     <meta property="og:url" content="{{ url()->current() }}">
     <link rel="canonical" href="{{ url()->current() }}">

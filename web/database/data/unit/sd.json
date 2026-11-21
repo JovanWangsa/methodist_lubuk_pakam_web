@@ -799,7 +799,6 @@
   },
   "konten": {
     "ringkasan": {
-      "matriks_label": "SD (Kelas 1-6)",
       "kartu": {
         "label": "SD Terpadu",
         "ikon": "menu_book",
@@ -809,28 +808,6 @@
           "Coding & STEM KIds",
           "Daily Christian Devotion"
         ]
-      },
-      "sorotan": {
-        "lencana": "Pondasi Literasi & Logika (SD)",
-        "lencana_ikon": "auto_stories",
-        "judul": "Membangun Fondasi Berpikir Kritis dan Ketahanan Karakter",
-        "deskripsi": "Pendidikan Sekolah Dasar Methodist berfokus pada pendalaman pemahaman konseptual. Melalui metode Singapore CPA (Concrete-Pictorial-Abstract) dalam matematika serta integrasi pengajaran dwibahasa, siswa dipersiapkan menjadi pemecah masalah yang tekun dan berbelas kasih.",
-        "fitur": [
-          {
-            "ikon": "calculate",
-            "judul": "Singapore CPA Math",
-            "isi": "Memahami konsep matematika secara logis melalui representasi visual dan konkret."
-          },
-          {
-            "ikon": "favorite",
-            "judul": "Character Building",
-            "isi": "Penanaman integritas, rasa hormat, kedisiplinan, dan empati sosial sehari-hari."
-          }
-        ],
-        "tombol": "Daftar SD Methodist",
-        "kartu_ikon": "terminal",
-        "kartu_judul": "Scratch Coding Lab",
-        "kartu_isi": "Logika komputasi sejak kelas 3"
       }
     },
     "home": {
@@ -896,18 +873,6 @@
         "label": "Suara Orang Tua Murid",
         "judul": "Cerita Nyata Pertumbuhan Anak",
         "deskripsi": "Kepercayaan Anda adalah amanah terindah kami. Simak penuturan para orang tua tentang transformasi buah hati mereka."
-      },
-      "cta": {
-        "lencana": "Gelombang 1 PPDB SD 2025/2026 Dibuka",
-        "judul": "Investasikan Masa Depan Emas Putra-Putri Anda Bersama SD Methodist Lubuk Pakam",
-        "deskripsi": "Dapatkan keringanan biaya pendaftaran uang gedung untuk 50 pendaftar pertama pada Gelombang I. Kuota kelas terbatas untuk menjamin rasio guru dan murid yang ideal.",
-        "poin": [
-          "Tes Penempatan Minat & Bakat Ramah Anak",
-          "Konsultasi Psikologi Belajar"
-        ],
-        "tombol_daftar": "Daftar Online PPDB SD Sekarang",
-        "tombol_brosur": "Unduh Brosur & Rincian Biaya SD (PDF)",
-        "tombol_wa": "Konsultasi WhatsApp Admisi SD"
       }
     },
     "profil": {
@@ -972,25 +937,6 @@
           "Klinik UKS Terpadu"
         ],
         "foto": null
-      },
-      "cta": {
-        "lencana": "PPDB Tahun Ajaran 2025/2026 Dibuka",
-        "judul": "Daftarkan Putra-Putri Anda di SD Methodist Lubuk Pakam Sekarang",
-        "deskripsi": "Kuota setiap kelas dibatasi maksimal 24 siswa demi memastikan atensi pendidik yang maksimal dan keselamatan setiap anak. Dapatkan potongan biaya pendaftaran gelombang awal serta kemudahan observasi kesiapan sekolah.",
-        "poin": [
-          "Jalur Observasi Non-Tes Tertulis Keras",
-          "Diskon Alumni & Jalur Saudara Kandung",
-          "Konsultasi Psikologi Kesiapan Belajar",
-          "Seragam & Modul Pembelajaran Lengkap"
-        ],
-        "kartu_label": "Langkah Cepat Pendaftaran",
-        "kartu_judul": "Admisi Online & Informasi Biaya",
-        "kartu_isi": "Pilih jalur layanan pendaftaran yang paling sesuai dengan kebutuhan Bapak/Ibu:",
-        "tombol_daftar": "Daftar Online PPDB SD 2025",
-        "tombol_brosur": "Unduh Brosur SD (PDF)",
-        "tombol_wa": "WhatsApp Panitia Admisi",
-        "pesan_wa": "Halo Panitia Admisi SD Methodist Lubuk Pakam, saya ingin konsultasi pendaftaran",
-        "jam_layanan": "Jam Layanan Kantor: Senin - Jumat (07.30 - 15.00 WIB) & Sabtu (07.30 - 13.00 WIB)"
       }
     },
     "informasi": {
@@ -1032,14 +978,6 @@
         "judul": "Capaian Prestasi Siswa SD Methodist",
         "deskripsi": "Rasio sebaran penghargaan kompetisi yang diraih siswa dalam 3 tahun akademik terakhir:",
         "satuan": "Trofi & Medali"
-      },
-      "cta": {
-        "lencana": "PPDB Tahun Ajaran Baru Dibuka",
-        "judul": "Daftarkan Putra-Putri Anda ke SD Methodist Lubuk Pakam",
-        "deskripsi": "Tersedia beasiswa potongan uang pangkal untuk lulusan TK Methodist dan peringkat prestasi akademik. Konsultasikan proses observasi kesiapan sekolah dasar dengan tim panitia kami.",
-        "tombol_daftar": "Daftar Online PPDB SD",
-        "tombol_brosur": "Unduh Brosur & Biaya SD (PDF)",
-        "pesan_wa": "Halo Panitia Admisi SD Methodist Lubuk Pakam, saya ingin tanya informasi pendaftaran SD"
       }
     },
     "ppdb": {

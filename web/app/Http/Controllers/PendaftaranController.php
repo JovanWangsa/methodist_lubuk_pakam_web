@@ -3,7 +3,6 @@
 namespace App\Http\Controllers;
 
 use App\Models\PpdbGelombang;
-use App\Models\PpdbJalur;
 use App\Models\PpdbPendaftar;
 use App\Models\TahunAjaran;
 use App\Models\Unit;
@@ -27,20 +26,49 @@ use Illuminate\View\View;
  */
 class PendaftaranController extends Controller
 {
+    /** Pilihan penghasilan per bulan, sama dengan desain Stitch Hal. 27. "tidak_ada" hanya untuk ibu. */
     public const RENTANG_PENGHASILAN = [
-        'lt_2' => '< Rp 2 juta',
-        '2_5' => 'Rp 2 – 5 juta',
-        '5_10' => 'Rp 5 – 10 juta',
-        '10_20' => 'Rp 10 – 20 juta',
-        'gt_20' => '> Rp 20 juta',
-        'tidak_ada' => 'Tidak berpenghasilan',
+        'tidak_ada' => 'Tidak Berpenghasilan / IRT',
+        'lt_3' => '< Rp 3.000.000',
+        '3_7' => 'Rp 3.000.000 – Rp 7.000.000',
+        '7_15' => 'Rp 7.000.000 – Rp 15.000.000',
+        'gt_15' => '> Rp 15.000.000',
     ];
+
+    /** Kelompok pekerjaan ayah dan ibu (disimpan sebagai teks labelnya). */
+    public const PEKERJAAN = [
+        'ayah' => [
+            'Wiraswasta / Pemilik Usaha', 'Karyawan Swasta', 'Pegawai Negeri Sipil (PNS / ASN)', 'Pegawai BUMN / BUMD',
+            'Profesional (Dokter, Pengacara, Notaris, dll.)', 'TNI / POLRI', 'Pendidik / Guru / Dosen', 'Lainnya',
+        ],
+        'ibu' => [
+            'Ibu Rumah Tangga (IRT)', 'Karyawan Swasta', 'Wiraswasta / Usaha Mandiri', 'Pegawai Negeri Sipil (PNS / ASN)',
+            'Profesional (Dokter, Notaris, dll.)', 'Pendidik / Dosen / Guru', 'Lainnya',
+        ],
+    ];
+
+    /** Hubungan wali dengan calon siswa. */
+    public const HUBUNGAN_WALI = [
+        'kakek_nenek' => 'Kakek / Nenek',
+        'paman_bibi' => 'Paman / Bibi',
+        'kakak_kandung' => 'Kakak Kandung',
+        'kerabat' => 'Kerabat Keluarga',
+        'lainnya' => 'Wali Hukum / Lainnya',
+    ];
+
+    /** Berkas Langkah 3. Ijazah/SKL dan sertifikat prestasi tidak wajib. */
+    /** Nomor HP Indonesia setelah dinormalisasi: 08 lalu 8 sampai 11 angka. */
+    public const POLA_HP = '/^08[0-9]{8,11}$/';
+
+    public const BERKAS = ['kk' => true, 'akta' => true, 'ijazah' => false, 'sertifikat' => false];
+
+    /** Batas ukuran tiap berkas dalam KB (5 MB, sesuai desain). */
+    public const MAKS_BERKAS_KB = 5120;
 
     public function langkah1(Request $request): View
     {
-        return view('pages.ppdb.langkah1', [
+        return view('pages.ppdb.langkah1', $this->dataBersama() + [
             'units' => $this->unitAktif(),
-            'jalur' => PpdbJalur::query()->where('aktif', true)->with('unit')->orderBy('unit_id')->orderBy('urutan')->get(),
             'pendaftar' => $this->draf($request),
             'unitTerkunci' => null,
         ]);
@@ -56,46 +84,45 @@ class PendaftaranController extends Controller
             $request->merge(['naik_ke_kelas' => $terkunci]);
         }
 
+        $request->merge(['no_hp' => self::nomorHp($request->input('no_hp'))]);
+
+        // Isian sama persis dengan desain Stitch Hal. 26 (semua bertanda * wajib).
         $data = $request->validate([
             'email' => ['required', 'email', 'max:150'],
             'nama_depan' => ['required', 'string', 'max:100'],
-            'nama_belakang' => ['nullable', 'string', 'max:100'],
+            'nama_belakang' => ['required', 'string', 'max:100'],
             'tempat_lahir' => ['required', 'string', 'max:100'],
             'tanggal_lahir' => ['required', 'date', 'before:today', 'after:'.now()->subYears(25)->format('Y-m-d')],
             'alamat' => ['required', 'string', 'max:500'],
-            'no_hp' => ['required', 'regex:/^(\+62|62|0)8[0-9]{7,11}$/'],
+            'no_hp' => ['required', 'regex:'.self::POLA_HP],
             'golongan_darah' => ['nullable', Rule::in(['A', 'B', 'AB', 'O'])],
-            'tinggi_cm' => ['nullable', 'integer', 'between:50,220'],
-            'berat_kg' => ['nullable', 'integer', 'between:10,150'],
+            'tinggi_cm' => ['nullable', 'integer', 'between:50,230'],
+            'berat_kg' => ['nullable', 'integer', 'between:10,180'],
             'tinggal_bersama' => ['required', Rule::in(['orang_tua', 'wali', 'lainnya'])],
-            'tinggal_bersama_ket' => ['nullable', 'required_if:tinggal_bersama,lainnya', 'string', 'max:150'],
             'naik_ke_kelas' => ['required', Rule::in($kodeUnit)],
-            'jalur_id' => ['required', 'integer'],
-            'asal_sekolah' => ['nullable', 'string', 'max:150'],
+            'asal_sekolah' => ['required', 'string', 'max:150'],
         ], [
-            'no_hp.regex' => 'Nomor HP harus diawali 08 atau +62 dan berisi 10 sampai 13 angka.',
+            'no_hp.regex' => 'Nomor HP diawali 8 (setelah +62) dan berisi 9 sampai 12 angka, contoh 812-3456-7890.',
             'tanggal_lahir.after' => 'Tanggal lahir tidak wajar. Periksa kembali tahunnya.',
-            'tinggal_bersama_ket.required_if' => 'Keterangan wajib diisi bila tinggal bersama pihak lain.',
+            'asal_sekolah.required' => 'Isi sekolah asal, atau ketik "Belum Pernah Sekolah".',
+        ], [
+            'naik_ke_kelas' => 'jenjang / kelas', 'asal_sekolah' => 'sekolah asal', 'no_hp' => 'nomor HP / WhatsApp',
         ]);
 
         $unit = Unit::query()->where('kode', $data['naik_ke_kelas'])->firstOrFail();
-        $jalur = $unit->ppdbJalur()->where('aktif', true)->find($data['jalur_id']);
-        if (! $jalur) {
-            return back()->withInput()->withErrors(['jalur_id' => 'Pilih jalur pendaftaran milik jenjang '.$unit->nama.'.']);
-        }
 
         $tahunAjaran = TahunAjaran::aktif();
         $gelombang = PpdbGelombang::query()->where('unit_id', $unit->id)
             ->whereDate('mulai', '<=', today())->whereDate('selesai', '>=', today())->orderBy('urutan')->first();
 
-        $isian = collect($data)->except('naik_ke_kelas', 'jalur_id')->all() + [
+        // Jalur tidak dipilih di formulir (desain Stitch tidak memuatnya); panitia menetapkannya saat verifikasi.
+        $isian = collect($data)->except('naik_ke_kelas')->all() + [
             'unit_id' => $unit->id,
             'naik_ke_kelas' => $unit->kode,
-            'jalur_id' => $jalur->id,
             'tahun_ajaran_id' => $tahunAjaran?->id,
             'gelombang_id' => $gelombang?->id,
             'sumber' => $terkunci ? 'unit' : 'utama',
-            'tinggal_bersama_ket' => $data['tinggal_bersama'] === 'lainnya' ? $data['tinggal_bersama_ket'] : null,
+            'tinggal_bersama_ket' => null,
         ];
 
         $pendaftar = $this->draf($request);
@@ -120,9 +147,11 @@ class PendaftaranController extends Controller
             return $this->kembaliKeAwal();
         }
 
-        return view('pages.ppdb.langkah2', [
-            'pendaftar' => $pendaftar->load('orangTua', 'unit'),
+        return view('pages.ppdb.langkah2', $this->dataBersama() + [
+            'pendaftar' => $pendaftar->load('orangTua', 'unit', 'tahunAjaran'),
             'penghasilan' => self::RENTANG_PENGHASILAN,
+            'pekerjaan' => self::PEKERJAAN,
+            'hubunganWali' => self::HUBUNGAN_WALI,
         ]);
     }
 
@@ -133,38 +162,55 @@ class PendaftaranController extends Controller
             return $this->kembaliKeAwal();
         }
 
-        // Data wali wajib hanya bila calon siswa tinggal bersama wali.
-        $wajibWali = $pendaftar->tinggal_bersama === 'wali';
+        foreach (['ayah', 'ibu', 'wali'] as $hubungan) {
+            if (is_array($request->input($hubungan))) {
+                $request->merge([$hubungan => ['no_hp' => self::nomorHp($request->input("{$hubungan}.no_hp"))] + $request->input($hubungan)]);
+            }
+        }
+
+        // Ayah dan ibu wajib lengkap. Wali diisi bila sakelar "Tinggal bersama wali" aktif
+        // (otomatis aktif bila di Langkah 1 memilih tinggal bersama wali).
+        $adaWali = $request->boolean('ada_wali') || $pendaftar->tinggal_bersama === 'wali';
         $aturan = [];
-        foreach (['ayah' => true, 'ibu' => true, 'wali' => $wajibWali] as $hubungan => $wajib) {
-            $syarat = $wajib ? 'required' : 'nullable';
+        foreach (['ayah', 'ibu'] as $hubungan) {
+            $penghasilan = array_keys(self::RENTANG_PENGHASILAN);
+            if ($hubungan === 'ayah') {
+                $penghasilan = array_values(array_diff($penghasilan, ['tidak_ada']));
+            }
             $aturan += [
-                "{$hubungan}.nama" => [$syarat, 'string', 'max:150'],
-                "{$hubungan}.alamat" => ['nullable', 'string', 'max:500'],
-                "{$hubungan}.pekerjaan" => [$syarat, 'string', 'max:100'],
-                "{$hubungan}.rentang_penghasilan" => [$syarat, Rule::in(array_keys(self::RENTANG_PENGHASILAN))],
-                "{$hubungan}.no_hp" => [$syarat, 'regex:/^(\+62|62|0)8[0-9]{7,11}$/'],
+                "{$hubungan}.nama" => ['required', 'string', 'max:150'],
+                "{$hubungan}.alamat" => ['required', 'string', 'max:500'],
+                "{$hubungan}.pekerjaan" => ['required', Rule::in(self::PEKERJAAN[$hubungan])],
+                "{$hubungan}.rentang_penghasilan" => ['required', Rule::in($penghasilan)],
+                "{$hubungan}.no_hp" => ['required', 'regex:'.self::POLA_HP],
             ];
         }
-        $data = $request->validate($aturan + ['alamat_sama' => ['nullable', 'boolean']], [
-            '*.no_hp.regex' => 'Nomor HP harus diawali 08 atau +62 dan berisi 10 sampai 13 angka.',
-        ], [
-            'ayah.nama' => 'nama ayah', 'ibu.nama' => 'nama ibu', 'wali.nama' => 'nama wali',
-            'ayah.pekerjaan' => 'pekerjaan ayah', 'ibu.pekerjaan' => 'pekerjaan ibu', 'wali.pekerjaan' => 'pekerjaan wali',
-            'ayah.rentang_penghasilan' => 'penghasilan ayah', 'ibu.rentang_penghasilan' => 'penghasilan ibu', 'wali.rentang_penghasilan' => 'penghasilan wali',
-            'ayah.no_hp' => 'nomor HP ayah', 'ibu.no_hp' => 'nomor HP ibu', 'wali.no_hp' => 'nomor HP wali',
-        ]);
+        $wajibWali = $adaWali ? 'required' : 'nullable';
+        $aturan += [
+            'wali.nama' => [$wajibWali, 'string', 'max:150'],
+            'wali.hubungan_keluarga' => [$wajibWali, Rule::in(array_keys(self::HUBUNGAN_WALI))],
+            'wali.pekerjaan' => ['nullable', 'string', 'max:100'],
+            'wali.alamat' => ['nullable', 'string', 'max:500'],
+            'wali.rentang_penghasilan' => ['nullable', Rule::in(array_keys(self::RENTANG_PENGHASILAN))],
+            'wali.no_hp' => [$wajibWali, 'regex:'.self::POLA_HP],
+        ];
 
-        DB::transaction(function () use ($pendaftar, $data, $request) {
+        $nama = [];
+        foreach (['ayah', 'ibu', 'wali'] as $h) {
+            $nama += ["{$h}.nama" => "nama {$h}", "{$h}.alamat" => "alamat {$h}", "{$h}.pekerjaan" => "pekerjaan {$h}",
+                "{$h}.rentang_penghasilan" => "penghasilan {$h}", "{$h}.no_hp" => "nomor HP {$h}"];
+        }
+        $data = $request->validate($aturan, [
+            '*.no_hp.regex' => 'Nomor HP diawali 8 (setelah +62) dan berisi 9 sampai 12 angka.',
+        ], $nama + ['wali.hubungan_keluarga' => 'hubungan wali']);
+
+        DB::transaction(function () use ($pendaftar, $data, $adaWali) {
             foreach (['ayah', 'ibu', 'wali'] as $hubungan) {
                 $isian = $data[$hubungan] ?? [];
-                if (empty($isian['nama'])) {
+                if (($hubungan === 'wali' && ! $adaWali) || empty($isian['nama'])) {
                     $pendaftar->orangTua()->where('hubungan', $hubungan)->delete();
 
                     continue;
-                }
-                if ($request->boolean('alamat_sama')) {
-                    $isian['alamat'] = $pendaftar->alamat;
                 }
                 $pendaftar->orangTua()->updateOrCreate(['hubungan' => $hubungan], $isian);
             }
@@ -184,7 +230,11 @@ class PendaftaranController extends Controller
             return redirect()->route('ppdb.langkah2');
         }
 
-        return view('pages.ppdb.langkah3', ['pendaftar' => $pendaftar->load('dokumen', 'unit', 'jalur')]);
+        return view('pages.ppdb.langkah3', $this->dataBersama() + [
+            'pendaftar' => $pendaftar->load('dokumen', 'unit', 'orangTua'),
+            'berkas' => self::BERKAS,
+            'maksKb' => self::MAKS_BERKAS_KB,
+        ]);
     }
 
     public function kirim(Request $request): RedirectResponse
@@ -197,19 +247,15 @@ class PendaftaranController extends Controller
             return redirect()->route('ppdb.langkah2');
         }
 
-        $sudah = $pendaftar->dokumen()->pluck('jenis')->all();
-        $berkas = ['file', 'mimes:pdf,jpg,jpeg,png', 'max:2048'];
-        $request->validate([
-            'kk' => [in_array('kk', $sudah, true) ? 'nullable' : 'required', ...$berkas],
-            'akta' => [in_array('akta', $sudah, true) ? 'nullable' : 'required', ...$berkas],
-            'setuju' => ['accepted'],
-        ], [
-            'kk.required' => 'Unggah Kartu Keluarga (KK).',
-            'akta.required' => 'Unggah akta kelahiran.',
-            'setuju.accepted' => 'Centang pernyataan kebenaran data untuk mengirim pendaftaran.',
-        ], ['kk' => 'Kartu Keluarga', 'akta' => 'akta kelahiran']);
+        // 1. Berkas diperiksa dan disimpan lebih dulu. Dengan begitu, bila pernyataan belum dicentang,
+        //    berkas yang sudah dipilih tidak perlu diunggah ulang (statusnya "Sudah Diunggah").
+        $aturanBerkas = ['file', 'mimes:pdf,jpg,jpeg,png', 'max:'.self::MAKS_BERKAS_KB];
+        $request->validate(array_fill_keys(array_keys(self::BERKAS), ['nullable', ...$aturanBerkas]), [
+            '*.max' => 'Ukuran berkas maksimal 5 MB.',
+            '*.mimes' => 'Format berkas harus PDF, JPG, JPEG, atau PNG.',
+        ], ['kk' => 'Kartu Keluarga', 'akta' => 'akta kelahiran', 'ijazah' => 'ijazah / SKL', 'sertifikat' => 'sertifikat prestasi']);
 
-        foreach (['kk', 'akta'] as $jenis) {
+        foreach (array_keys(self::BERKAS) as $jenis) {
             $file = $request->file($jenis);
             if (! $file) {
                 continue;
@@ -226,6 +272,26 @@ class PendaftaranController extends Controller
             ]);
         }
 
+        // 2. KK dan akta wajib ada (baru diunggah atau dari kiriman sebelumnya), lalu dua pernyataan.
+        $sudah = $pendaftar->dokumen()->pluck('jenis')->all();
+        $galat = [];
+        foreach (self::BERKAS as $jenis => $wajib) {
+            if ($wajib && ! in_array($jenis, $sudah, true)) {
+                $galat[$jenis] = $jenis === 'kk'
+                    ? 'Mohon unggah dokumen Kartu Keluarga (KK) terlebih dahulu.'
+                    : 'Mohon unggah dokumen Akta Kelahiran Siswa terlebih dahulu.';
+            }
+        }
+        if (! $request->boolean('setuju_data')) {
+            $galat['setuju_data'] = 'Centang pernyataan bahwa data dan dokumen asli, benar, dan sah.';
+        }
+        if (! $request->boolean('setuju_tata_tertib')) {
+            $galat['setuju_tata_tertib'] = 'Centang kesediaan mendukung tata tertib dan pembinaan karakter Kristiani.';
+        }
+        if ($galat) {
+            return back()->withErrors($galat)->withInput($request->only('setuju_data', 'setuju_tata_tertib'));
+        }
+
         DB::transaction(function () use ($pendaftar) {
             $pendaftar->refresh();
             $pendaftar->update([
@@ -233,6 +299,7 @@ class PendaftaranController extends Controller
                 'status' => PpdbPendaftar::TERKIRIM,
                 'langkah' => 3,
                 'submitted_at' => now(),
+                'pernyataan_at' => now(),
             ]);
         });
 
@@ -245,12 +312,15 @@ class PendaftaranController extends Controller
     public function selesai(Request $request): View|RedirectResponse
     {
         $nomor = $request->session()->get('ppdb_selesai');
-        $pendaftar = $nomor ? PpdbPendaftar::query()->with('unit')->where('no_pendaftaran', $nomor)->first() : null;
+        $pendaftar = $nomor ? PpdbPendaftar::query()->with('unit', 'gelombang')->where('no_pendaftaran', $nomor)->first() : null;
         if (! $pendaftar) {
             return redirect()->route('ppdb.daftar');
         }
 
-        return view('pages.ppdb.selesai', ['pendaftar' => $pendaftar]);
+        return view('pages.ppdb.selesai', $this->dataBersama() + [
+            'pendaftar' => $pendaftar,
+            'k' => KontenPublik::blok('ppdb.selesai'),
+        ]);
     }
 
     /**
@@ -266,6 +336,50 @@ class PendaftaranController extends Controller
         $urut = $terakhir ? ((int) substr($terakhir, -4)) + 1 : 1;
 
         return $awalan.str_pad((string) $urut, 4, '0', STR_PAD_LEFT);
+    }
+
+    /**
+     * Isi kotak "+62" di formulir: 812-3456-7890, 0812..., 62812..., atau +62812... semuanya disimpan
+     * sebagai 0812xxxxxxx. Isian kosong tetap kosong supaya pesan "wajib diisi" yang muncul.
+     */
+    public static function nomorHp(mixed $nilai): ?string
+    {
+        $angka = preg_replace('/\D/', '', (string) $nilai);
+        if ($angka === '') {
+            return null;
+        }
+        if (str_starts_with($angka, '62')) {
+            $angka = substr($angka, 2);
+        }
+
+        return '0'.ltrim($angka, '0');
+    }
+
+    /** Nomor HP tersimpan (0812...) tanpa angka 0 depan, untuk diisi kembali ke kotak "+62". */
+    public static function tanpaKodeNegara(?string $nomor): string
+    {
+        return $nomor ? ltrim($nomor, '0') : '';
+    }
+
+    /**
+     * Teks dan data yang sama di semua langkah: tahun ajaran aktif, gelombang yang sedang dibuka,
+     * dan kartu layanan (biaya, gelombang, bantuan, foto kampus, unduhan) dari blok konten.
+     *
+     * @return array<string, mixed>
+     */
+    private function dataBersama(): array
+    {
+        $layanan = KontenPublik::blok('ppdb.layanan');
+        $gelombangAktif = collect($layanan['gelombang']['daftar'] ?? [])->firstWhere('status', 'aktif');
+
+        return [
+            'layanan' => $layanan,
+            'tahunAjaran' => TahunAjaran::aktif()?->nama,
+            'gelombangAktif' => $gelombangAktif['singkat'] ?? null,
+            'k1' => KontenPublik::blok('ppdb.langkah1'),
+            'k2' => KontenPublik::blok('ppdb.langkah2'),
+            'k3' => KontenPublik::blok('ppdb.langkah3'),
+        ];
     }
 
     private function draf(Request $request): ?PpdbPendaftar

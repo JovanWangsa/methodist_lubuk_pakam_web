@@ -18,7 +18,6 @@
     $pg = $k['program'] ?? [];
     $pilar = $pg['pilar'] ?? [];
     $ss = $k['sensus'] ?? [];
-    $cta = $k['cta'] ?? [];
 
     $warnaStat = ['primary' => 'text-on-primary', 'secondary' => 'text-secondary-fixed', 'tertiary' => 'text-tertiary-fixed'];
     $warnaBidang = ['tertiary' => 'text-tertiary-container', 'primary' => 'text-primary', 'secondary' => 'text-secondary'];
@@ -351,39 +350,6 @@
 <span>{{ $ss['tombol'] ?? 'Kirimkan Data Sensus' }}</span>
 </button>
 </form>
-</div>
-</div>
-</div>
-</section>
-<!-- CTA PPDB Unit -->
-<section class="w-full py-space-lg">
-<div class="bg-gradient-to-r from-primary to-primary-container text-on-primary rounded-xl p-space-lg shadow-lg">
-<div class="flex flex-col lg:flex-row items-center justify-between gap-space-lg">
-<div class="space-y-space-xs max-w-2xl text-center lg:text-left">
-<div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-secondary text-on-secondary font-label-sm text-label-sm">
-<span class="material-symbols-outlined text-[16px]">how_to_vote</span>
-<span>{{ $cta['lencana'] ?? '' }}</span>
-</div>
-<h3 class="font-headline-md text-headline-md font-bold text-on-primary">
- {{ $cta['judul'] ?? '' }}
- </h3>
-<p class="font-body-sm text-body-sm text-primary-fixed leading-relaxed">
- {{ $cta['deskripsi'] ?? '' }}
- </p>
-</div>
-<div class="flex flex-wrap items-center justify-center gap-space-sm min-w-max">
-<a class="px-space-md py-3 rounded-lg bg-secondary text-on-secondary font-label-md text-label-md hover:bg-on-secondary-container transition-all shadow-md flex items-center gap-1.5" href="{{ route('unit.ppdb', $unit) }}">
-<span class="material-symbols-outlined text-[18px]">app_registration</span>
-<span>{{ $cta['tombol_daftar'] ?? 'Daftar PPDB' }}</span>
-</a>
-<a class="px-space-md py-3 rounded-lg bg-surface text-primary font-label-md text-label-md hover:bg-surface-container transition-all flex items-center gap-1.5" href="{{ Tautan::katalog() }}" target="_blank" rel="noopener">
-<span class="material-symbols-outlined text-[18px]">download_for_offline</span>
-<span>{{ $cta['tombol_brosur'] ?? 'Unduh Brosur PDF' }}</span>
-</a>
-<a class="px-space-md py-3 rounded-lg bg-tertiary-container text-on-tertiary-container font-label-md text-label-md hover:bg-tertiary transition-all flex items-center gap-1.5" href="{{ Tautan::whatsapp($unit->nomorWhatsapp()) }}" target="_blank" rel="noopener">
-<span class="material-symbols-outlined text-[18px]">chat</span>
-<span>{{ $cta['tombol_wa'] ?? 'WhatsApp Admisi' }}</span>
-</a>
 </div>
 </div>
 </div>

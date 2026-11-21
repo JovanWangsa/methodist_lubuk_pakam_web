@@ -1,0 +1,79 @@
+{
+  "biaya": {
+    "judul": "Rincian Estimasi Biaya PPDB",
+    "rincian": [
+      {
+        "label": "Formulir & Tes Bakat",
+        "nilai": "Rp 150.000"
+      },
+      {
+        "label": "Biaya Observasi / Matrikulasi",
+        "nilai": "Rp 100.000"
+      },
+      {
+        "label": "Uang Pangkal / Pembangunan",
+        "nilai": "Sesuai Jenjang"
+      }
+    ],
+    "catatan": "Pembayaran formulir dilakukan setelah validasi berkas pada Langkah 3 via Virtual Account resmi sekolah."
+  },
+  "gelombang": {
+    "judul": "Jadwal Gelombang PPDB",
+    "daftar": [
+      {
+        "nama": "Gelombang I (Early Bird)",
+        "singkat": "Gelombang I",
+        "label": "Sedang Dibuka",
+        "tanggal": "02 Januari - 31 Maret 2025",
+        "catatan": "Potongan Uang Pembangunan s/d 25%",
+        "status": "aktif"
+      },
+      {
+        "nama": "Gelombang II (Reguler)",
+        "singkat": "Gelombang II",
+        "label": "Mendatang",
+        "tanggal": "01 April - 31 Mei 2025",
+        "catatan": "",
+        "status": "mendatang"
+      },
+      {
+        "nama": "Gelombang III (Penutupan)",
+        "singkat": "Gelombang III",
+        "label": "Khusus Sisa Kuota",
+        "tanggal": "01 Juni - 10 Juli 2025",
+        "catatan": "",
+        "status": "akhir"
+      }
+    ]
+  },
+  "bantuan": {
+    "judul": "Pusat Bantuan Panitia PPDB",
+    "deskripsi": "Mengalami kendala input data NISN, sekolah asal, atau sinkronisasi dokumen keluarga? Hubungi tim admisi kami:",
+    "telepon_label": "Telepon Kantor Admisi",
+    "telepon": "(061) 795-1234 ext. 102",
+    "wa_label": "WhatsApp Chat Panitia",
+    "jam_label": "Jam Layanan Tatap Muka di Sekretariat:",
+    "jam": "Senin - Jumat • 07.30 - 15.00 WIB"
+  },
+  "kampus": {
+    "foto": null,
+    "keterangan": "Kampus Perguruan Methodist Lubuk Pakam",
+    "deskripsi": "Fasilitas laboratorium terintegrasi, perpustakaan digital, serta lapangan olahraga berstandar nasional."
+  },
+  "unduhan": {
+    "label": "Unduhan Resmi PPDB 2025",
+    "judul": "Katalog & Panduan Lengkap Penerimaan Siswa Baru",
+    "deskripsi": "Dapatkan informasi kurikulum terpadu Cambridge & Merdeka, daftar ekstrakurikuler, beasiswa prestasi, dan syarat berkas fisik dalam format digital (PDF).",
+    "tombol_katalog": "Unduh Katalog PDF",
+    "tombol_wa": "Chat Admin WA",
+    "pesan_wa": "Halo Panitia PPDB Methodist Lubuk Pakam, saya ingin konsultasi pendaftaran"
+  },
+  "ayat": {
+    "teks": "\"Didiklah orang muda menurut jalan yang patut baginya, maka pada masa tuanyapun ia tidak akan menyimpang dari pada jalan itu.\" — Amsal 22:6",
+    "nilai": [
+      "Iman Teguh",
+      "Karakter Mulia",
+      "Prestasi Unggul"
+    ]
+  }
+}

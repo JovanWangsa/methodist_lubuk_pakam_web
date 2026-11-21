@@ -61,27 +61,3 @@ document.querySelectorAll('[data-geser-aktif]').forEach((baris) => {
         baris.scrollLeft = posisi - (baris.clientWidth - aktif.offsetWidth) / 2;
     }
 });
-
-// Formulir PPDB: isian keterangan muncul bila "Tinggal Bersama" = Lainnya,
-// dan daftar jalur hanya menampilkan jalur milik jenjang yang dipilih.
-document.querySelectorAll('[data-form-ppdb]').forEach((form) => {
-    const tinggal = form.querySelector('[data-tinggal-bersama]');
-    const lainnya = form.querySelector('[data-tinggal-lainnya]');
-    if (tinggal && lainnya) {
-        tinggal.addEventListener('change', () => lainnya.classList.toggle('hidden', tinggal.value !== 'lainnya'));
-    }
-
-    const jenjang = form.querySelector('[data-pilih-jenjang]');
-    const jalur = form.querySelector('[data-pilih-jalur]');
-    if (jenjang && jalur && !jenjang.disabled) {
-        jenjang.addEventListener('change', () => {
-            [...jalur.options].forEach((opsi) => {
-                if (!opsi.value) return;
-                const cocok = !jenjang.value || opsi.dataset.unit === jenjang.value;
-                opsi.hidden = !cocok;
-                opsi.disabled = !cocok;
-            });
-            if (jalur.selectedOptions[0]?.disabled) jalur.value = '';
-        });
-    }
-});

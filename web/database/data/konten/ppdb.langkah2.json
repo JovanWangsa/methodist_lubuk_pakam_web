@@ -1,0 +1,29 @@
+{
+  "lencana": "Penerimaan Peserta Didik Baru (PPDB)",
+  "judul": "Formulir Data Orang Tua & Wali",
+  "deskripsi": "Lengkapi profil orang tua atau wali calon siswa secara cermat untuk verifikasi administrasi dan pendataan resmi sekolah Methodist Lubuk Pakam.",
+  "kode_label": "Kode Registrasi Sementara",
+  "wali_keterangan": "Aktifkan dan isi bagian ini hanya bila calon siswa diasuh atau tinggal di bawah perwalian keluarga/kerabat selain kedua orang tua kandung.",
+  "keabsahan": {
+    "judul": "Keabsahan & Perlindungan Data",
+    "isi": "Data orang tua yang diserahkan dilindungi berdasarkan UU Pelindungan Data Pribadi (UU PDP No. 27/2022). Seluruh rincian hanya digunakan demi kepentingan akademis resmi, komunikasi darurat, serta verifikasi kelayakan administratif perguruan.",
+    "catatan": "Tersertifikasi Enkripsi SSL 256-Bit"
+  },
+  "sekretariat": {
+    "foto": null,
+    "judul": "Sekretariat Panitia PPDB",
+    "isi": "Gedung Administrasi Pusat Lt. 1, Jl. Gereja No. 17, Lubuk Pakam. Buka Senin – Jumat, 08.00 – 15.30 WIB."
+  },
+  "admisi": {
+    "label": "Butuh Bantuan Pengisian?",
+    "judul": "Admin Admisi PPDB",
+    "isi": "Mengalami kesulitan verifikasi KK atau nomor kontak? Tim PPDB siap membantu langsung melalui pesan instan.",
+    "tombol": "WhatsApp Call Center PPDB"
+  },
+  "brosur": {
+    "judul": "Brosur & Pedoman PPDB 2025/2026",
+    "deskripsi": "Unduh rincian biaya SPP, seragam, jadwal tes wawancara, dan beasiswa prestasi.",
+    "tombol_brosur": "Unduh Brosur (PDF)",
+    "tombol_panduan": "Panduan Alur Sistem"
+  }
+}

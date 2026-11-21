@@ -682,7 +682,6 @@
   },
   "konten": {
     "ringkasan": {
-      "matriks_label": "TK (Usia 3-6)",
       "kartu": {
         "label": "KB - TK",
         "ikon": "child_care",
@@ -692,28 +691,6 @@
           "Motorik Kasar & Halus",
           "Social-Emotional Guidance"
         ]
-      },
-      "sorotan": {
-        "lencana": "Pendidikan Usia Emas (KB & TK)",
-        "lencana_ikon": "toys",
-        "judul": "Menumbuhkan Rasa Ingin Tahu dan Hati yang Penuh Kasih",
-        "deskripsi": "Di TK Methodist Lubuk Pakam, kami meyakini bahwa pembelajaran terbaik terjadi saat anak merasa aman, dicintai, dan didorong untuk bereksplorasi. Ruang kelas kami dirancang interaktif dengan sentuhan pendekatan Reggio Emilia untuk menumbuhkan imajinasi, kemandirian motorik, serta pondasi spiritual yang kuat.",
-        "fitur": [
-          {
-            "ikon": "translate",
-            "judul": "Bilingual Jolly Phonics",
-            "isi": "Metode fonik terstruktur untuk mengenalkan bahasa Inggris secara natural sejak usia 3 tahun."
-          },
-          {
-            "ikon": "draw",
-            "judul": "Sensory & Atelier",
-            "isi": "Stimulasi kinestetik dan eksplorasi warna guna memicu kreativitas multi-dimensi."
-          }
-        ],
-        "tombol": "Daftar KB / TK Sekarang",
-        "kartu_ikon": "diversity_3",
-        "kartu_judul": "Rasio 1:12 Guru-Siswa",
-        "kartu_isi": "Perhatian individual optimal"
       }
     },
     "home": {
@@ -778,19 +755,6 @@
         "label": "Suara Keluarga Methodist",
         "judul": "Kisah Perubahan Positif Buah Hati",
         "deskripsi": "Bagaimana pendampingan penuh kasih guru-guru TK Methodist membentuk kemandirian dan rasa percaya diri siswa sejak dini."
-      },
-      "cta": {
-        "lencana": "Penerimaan Siswa Baru TK TP 2025/2026",
-        "judul": "Amankan Kuota Kelas Kecil TK Methodist Sekarang!",
-        "deskripsi": "Kuota terbatas maksimal 16 siswa per kelas untuk menjaga kualitas interaksi 1:8 rasio guru-murid. Dapatkan keringanan biaya uang pangkal bagi pendaftar gelombang pertama.",
-        "poin": [
-          "Trial Class Gratis",
-          "Konsultasi Kesiapan Sekolah",
-          "Tanpa Biaya Formulir Awal"
-        ],
-        "tombol_daftar": "Daftar Online PPDB TK",
-        "tombol_brosur": "Unduh Brosur TK (PDF)",
-        "tombol_wa": "Chat WA Panitia Admisi"
       }
     },
     "profil": {
@@ -854,25 +818,6 @@
           "Taman Bermain Tertutup"
         ],
         "foto": null
-      },
-      "cta": {
-        "lencana": "Penerimaan Siswa Baru TK Methodist",
-        "judul": "Mari Bertumbuh Bersama Keluarga TK Methodist Lubuk Pakam",
-        "deskripsi": "Kunjungi kampus kami untuk merasakan langsung kehangatan kelas, fasilitas ramah anak, dan berbincang dengan kepala sekolah serta para guru.",
-        "poin": [
-          "Free Trial Class Gratis",
-          "Observasi Tanpa Tes Calistung",
-          "Keringanan Uang Pembangunan s/d 20%",
-          "Voucher Seragam 30 Pendaftar Pertama"
-        ],
-        "kartu_label": "Langkah Cepat Pendaftaran",
-        "kartu_judul": "Admisi Online & Informasi Biaya",
-        "kartu_isi": "Pilih jalur layanan pendaftaran yang paling sesuai dengan kebutuhan Bapak/Ibu:",
-        "tombol_daftar": "Daftar Online PPDB TK",
-        "tombol_brosur": "Unduh Brosur TK (PDF)",
-        "tombol_wa": "WhatsApp Admisi TK",
-        "pesan_wa": "Halo Panitia Admisi TK Methodist Lubuk Pakam, saya ingin konsultasi pendaftaran",
-        "jam_layanan": "Jam Layanan Kantor: Senin - Jumat (07.30 - 15.00 WIB)"
       }
     },
     "informasi": {
@@ -912,14 +857,6 @@
         "label": "",
         "judul": "",
         "deskripsi": ""
-      },
-      "cta": {
-        "lencana": "Kuota Terbatas • 2 Rombongan Belajar",
-        "judul": "Daftarkan Putra-Putri Anda di TK Methodist Sekarang",
-        "deskripsi": "Dapatkan pengalaman masa kecil yang gembira, berkarakter jujur, dan berlandaskan kasih Kristus. Unduh rincian biaya atau hubungi panitia pendaftaran sekarang juga.",
-        "tombol_daftar": "Daftar Online PPDB TK",
-        "tombol_brosur": "Unduh Brosur TK (PDF)",
-        "pesan_wa": "Halo Panitia Admisi TK Methodist Lubuk Pakam, saya ingin tanya informasi pendaftaran TK"
       }
     },
     "ppdb": {

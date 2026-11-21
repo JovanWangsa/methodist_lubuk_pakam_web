@@ -11,6 +11,14 @@ class PpdbDokumen extends Model
 
     protected $guarded = ['id'];
 
+    /** Jenis berkas Langkah 3 PPDB dan namanya. */
+    public const NAMA_JENIS = [
+        'kk' => 'Kartu Keluarga',
+        'akta' => 'Akta Kelahiran',
+        'ijazah' => 'Ijazah / SKL',
+        'sertifikat' => 'Sertifikat Prestasi',
+    ];
+
     public function pendaftar(): BelongsTo
     {
         return $this->belongsTo(PpdbPendaftar::class, 'pendaftar_id');

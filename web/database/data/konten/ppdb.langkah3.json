@@ -1,0 +1,63 @@
+{
+  "judul": "Unggah Berkas & Konfirmasi Akhir",
+  "deskripsi": "Langkah terakhir pendaftaran calon siswa Perguruan Methodist Lubuk Pakam. Silakan unggah dokumen persyaratan dalam format digital dengan jelas.",
+  "enkripsi_1": "Sistem Enkripsi Dokumen",
+  "enkripsi_2": "SSL 256-Bit Terproteksi",
+  "kk": {
+    "judul": "1. Kartu Keluarga (KK)",
+    "deskripsi": "Pastikan scan atau foto seluruh halaman KK terbaca jelas dan NIK terbaca tajam.",
+    "tarik": "Tarik & Lepaskan berkas KK ke sini",
+    "sub": "atau klik untuk memilih dokumen dari perangkat",
+    "tombol": "Pilih File KK (PDF, JPG, PNG maks 5MB)",
+    "catatan": "NIK Kepala Keluarga & Siswa harus cocok dengan Formulir Langkah 1"
+  },
+  "akta": {
+    "judul": "2. Akta Kelahiran Siswa",
+    "deskripsi": "Digunakan untuk validasi tanggal lahir pada registrasi Nomor Induk Siswa Nasional (NISN).",
+    "tarik": "Tarik & Lepaskan Akta Kelahiran ke sini",
+    "sub": "lampirkan scan akta berstempel Disdukcapil resmi",
+    "tombol": "Pilih File Akta Lahir (PDF, JPG, PNG maks 5MB)",
+    "catatan": "Nama siswa pada akta harus identik dengan rapor jenjang sebelumnya"
+  },
+  "tambahan": {
+    "judul": "3. Rapor & Sertifikat Prestasi",
+    "deskripsi": "Khusus pendaftar jalur prestasi akademik (OSN), seni (FLS2N), atau keolahragaan.",
+    "ijazah_judul": "Ijazah / Surat Keterangan Lulus (SKL)",
+    "ijazah_isi": "Bisa disusulkan jika belum diterbitkan sekolah asal.",
+    "ijazah_tombol": "Unggah SKL / Ijazah",
+    "sertifikat_judul": "Piagam / Sertifikat Prestasi",
+    "sertifikat_isi": "Maksimal tingkat Kecamatan / Kab. Deli Serdang ke atas.",
+    "sertifikat_tombol": "Unggah Sertifikat Piagam"
+  },
+  "pernyataan": {
+    "judul": "Pernyataan Etika & Integritas Kristiani",
+    "deskripsi": "Perguruan Methodist Lubuk Pakam mendidik setiap siswa berdasarkan prinsip iman Kristiani yang teguh, disiplin moral, kesantunan budi pekerti, serta keteladanan cinta kasih sesama.",
+    "poin_1": "Saya menyatakan dengan penuh kesadaran bahwa seluruh data dan dokumen yang saya unggah adalah **asli, benar, dan sah menurut hukum**.",
+    "poin_2": "Bersedia mendukung penuh seluruh tata tertib, kurikulum kerohanian, dan kegiatan pembinaan karakter Kristiani di Perguruan Methodist Lubuk Pakam."
+  },
+  "kelengkapan": {
+    "judul": "Status Kelengkapan",
+    "tips_judul": "Format Foto yang Disarankan",
+    "tips_isi": "Pastikan tulisan tidak buram, hindari pantulan cahaya flash kamera, dan orientasi dokumen tidak miring agar verifikasi otomatis berlangsung cepat."
+  },
+  "admisi": {
+    "label": "Registrasi Resmi",
+    "judul": "Admisi Methodist LP",
+    "isi": "Pusat Layanan Terpadu Penerimaan Peserta Didik Baru.",
+    "hotline_label": "Hotline WhatsApp PPDB",
+    "jam": "Senin - Sabtu: 07.30 - 15.30 WIB",
+    "tombol": "Tanya Panitia via WA"
+  },
+  "lokasi": {
+    "judul": "Lokasi Verifikasi Fisik / Wawancara",
+    "isi": "Gedung Pusat Administrasi Perguruan Methodist Lubuk Pakam Lantai 1, Jl. Gereja No. 17 Lubuk Pakam.",
+    "foto": null,
+    "peta": "Perguruan Methodist Lubuk Pakam, Jl. Gereja No. 17, Lubuk Pakam"
+  },
+  "unduhan": {
+    "judul": "Unduh Panduan Lengkap & Rincian Biaya PPDB 2025",
+    "deskripsi": "Brosur akademik, jadwal tes observasi kesiapan belajar, dan skema beasiswa prestasi.",
+    "tombol_brosur": "Brosur PDF (4.2 MB)",
+    "tombol_faq": "FAQ PPDB"
+  }
+}

@@ -28,14 +28,33 @@ class PengolahGambar
 
     public static function simpan(UploadedFile $berkas, string $folder): string
     {
-        $sumber = self::buka($berkas);
+        return self::tulis(self::buka($berkas), $folder, (string) Str::uuid());
+    }
+
+    /**
+     * Menyimpan gambar dari isi file mentah (misalnya hasil unduhan dari Instagram) dengan nama tetap,
+     * sehingga sinkron berulang menimpa file yang sama. Mengembalikan path versi 1920, atau null bila
+     * isinya bukan gambar.
+     */
+    public static function simpanBiner(string $biner, string $folder, string $nama): ?string
+    {
+        $gambar = @imagecreatefromstring($biner);
+        if (! $gambar instanceof GdImage) {
+            return null;
+        }
+        imagepalettetotruecolor($gambar);
+
+        return self::tulis($gambar, $folder, Str::slug($nama) ?: (string) Str::uuid());
+    }
+
+    private static function tulis(GdImage $sumber, string $folder, string $nama): string
+    {
         $lebarAsli = imagesx($sumber);
         $tinggiAsli = imagesy($sumber);
 
         $folder = trim(Str::slug($folder), '/') ?: 'umum';
         $direktori = public_path('unggahan/'.$folder);
         File::ensureDirectoryExists($direktori);
-        $nama = (string) Str::uuid();
 
         foreach (self::LEBAR as $lebar) {
             $target = min($lebar, $lebarAsli);

@@ -2,6 +2,7 @@
 
 {{-- Halaman 2: Homepage. Markup persis desain Stitch "Hal. 2: Homepage". --}}
 @section('judul', 'Beranda')
+@section('deskripsi', $pengaturan['footer_deskripsi'] ?? 'Perguruan Methodist Lubuk Pakam: KB-TK, SD, SMP, dan SMA.')
 @section('main_kelas', 'w-full pt-20 bg-surface min-h-[calc(100vh-80px)]')
 
 @use('App\Support\Tautan')
@@ -105,7 +106,10 @@
 <!-- 5 Instagram Feed Cards Grid -->
 <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-space-md">
 @foreach ($postInstagram as $post)
-<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col group">
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col group relative">
+@if (! empty($post['url']))
+<a aria-label="Buka postingan di Instagram" class="absolute inset-0 z-10 rounded-xl focus-visible:ring-2 focus-visible:ring-primary" href="{{ $post['url'] }}" rel="noopener" target="_blank"></a>
+@endif
 <div class="relative w-full aspect-square overflow-hidden">
 <x-foto :src="$post['gambar']" :alt="\Illuminate\Support\Str::limit($post['caption'], 80)" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
 @if (! empty($post['tag']))

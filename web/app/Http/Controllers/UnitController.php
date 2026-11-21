@@ -3,8 +3,6 @@
 namespace App\Http\Controllers;
 
 use App\Models\Alumni;
-use App\Models\Fasilitas;
-use App\Models\KurikulumDimensi;
 use App\Models\PpdbPendaftar;
 use App\Models\ProgramPembelajaran;
 use App\Models\Unit;
@@ -30,8 +28,6 @@ class UnitController extends Controller
             'k' => KontenPublik::blok('unit.utama'),
             'units' => $units,
             'ringkasan' => $units->mapWithKeys(fn (Unit $u) => [$u->kode => KontenPublik::blok("unit.{$u->kode}.ringkasan")])->all(),
-            'dimensi' => KurikulumDimensi::query()->with('capaian')->orderBy('urutan')->get(),
-            'fasilitas' => Fasilitas::query()->whereNull('unit_id')->where('tampil', true)->orderBy('urutan')->get(),
         ]);
     }
 
@@ -94,7 +90,8 @@ class UnitController extends Controller
             'gelombang' => $unit->ppdbGelombang()->get(),
             'biaya' => $unit->ppdbBiaya()->get(),
             'syarat' => $unit->ppdbSyarat()->get(),
-            // Isian Langkah 1
+            // Isian Langkah 1 (sama dengan PPDB umum)
+            'k1' => KontenPublik::blok('ppdb.langkah1'),
             'units' => $this->unitAktif(),
             'pendaftar' => $this->drafDariSesi($request, $unit),
         ]);

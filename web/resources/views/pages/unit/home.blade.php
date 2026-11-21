@@ -15,7 +15,6 @@
 @php
     $h = $k['hero'] ?? [];
     $sb = $k['sambutan'] ?? [];
-    $cta = $k['cta'] ?? [];
     $wa = Tautan::whatsapp($unit->nomorWhatsapp());
 
     $warnaStat = [
@@ -271,56 +270,6 @@
 </div>
 </div>
 @endforeach
-</div>
-</div>
-</section>
-<!-- Komponen PPDB Bawah Terpadu Khusus Unit -->
-<section class="w-full py-space-xl bg-surface-container-lowest">
-<div class="max-w-7xl mx-auto px-margin-mobile md:px-margin-tablet lg:px-margin">
-<div class="p-space-lg md:p-space-xl bg-primary text-on-primary rounded-2xl shadow-xl relative overflow-hidden">
-<div class="absolute -right-16 -top-16 w-80 h-80 rounded-full bg-primary-container opacity-30 pointer-events-none"></div>
-<div class="absolute -left-12 -bottom-12 w-64 h-64 rounded-full bg-secondary opacity-15 pointer-events-none"></div>
-<div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center">
-<div class="lg:col-span-7 flex flex-col">
-<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-bold uppercase tracking-wider w-fit mb-space-sm">
-<span class="material-symbols-outlined text-[16px]">notifications_active</span> {{ $cta['lencana'] ?? '' }}
- </div>
-<h2 class="font-headline-lg text-headline-lg text-on-primary font-extrabold leading-tight">
- {{ $cta['judul'] ?? '' }}
- </h2>
-<p class="font-body-md text-body-md text-primary-fixed mt-space-sm max-w-xl leading-relaxed">
- {{ $cta['deskripsi'] ?? '' }}
- </p>
-<div class="flex flex-wrap items-center gap-space-md mt-space-md font-label-sm text-label-sm text-primary-fixed">
-@foreach ($cta['poin'] ?? [] as $poin)
-<span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px] text-secondary-container">check_circle</span> {{ $poin }}</span>
-@endforeach
-</div>
-</div>
-<div class="lg:col-span-5 flex flex-col gap-space-sm w-full">
-<a class="w-full inline-flex items-center justify-between px-space-lg py-4 rounded-xl bg-secondary-container text-on-secondary-container font-label-lg text-label-lg font-bold shadow-md hover:brightness-105 active:scale-95 transition-all" href="{{ route('unit.ppdb', $unit) }}">
-<span class="flex items-center gap-2">
-<span class="material-symbols-outlined text-2xl">app_registration</span>
- {{ $cta['tombol_daftar'] ?? '' }}
- </span>
-<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
-</a>
-<a class="w-full inline-flex items-center justify-between px-space-lg py-3.5 rounded-xl bg-primary-container text-on-primary font-label-lg text-label-lg font-semibold hover:bg-opacity-90 transition-all" href="{{ Tautan::katalog() }}" target="_blank" rel="noopener">
-<span class="flex items-center gap-2">
-<span class="material-symbols-outlined text-xl">picture_as_pdf</span>
- {{ $cta['tombol_brosur'] ?? '' }}
- </span>
-<span class="material-symbols-outlined text-[20px]">download</span>
-</a>
-<a class="w-full inline-flex items-center justify-between px-space-lg py-3.5 rounded-xl bg-surface-container-lowest text-primary font-label-lg text-label-lg font-bold hover:bg-surface-container transition-all" href="{{ $wa }}" target="_blank" rel="noopener">
-<span class="flex items-center gap-2">
-<span class="material-symbols-outlined text-xl text-secondary">chat</span>
- {{ $cta['tombol_wa'] ?? '' }}
- </span>
-<span class="font-label-sm text-label-sm text-on-surface-variant font-normal">{{ Tautan::nomorTampil($unit->nomorWhatsapp()) }}</span>
-</a>
-</div>
-</div>
 </div>
 </div>
 </section>

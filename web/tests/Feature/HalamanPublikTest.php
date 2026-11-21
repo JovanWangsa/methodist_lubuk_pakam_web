@@ -82,9 +82,48 @@ class HalamanPublikTest extends TestCase
         $this->get('/sejarah')->assertSee('aria-current="page" class="px-space-md py-space-sm transition-colors bg-primary-container', false);
     }
 
-    public function test_menu_yang_belum_dibangun_tidak_404(): void
+    public function test_sitemap_memuat_halaman_publik_dan_unit(): void
     {
-        $this->get('/e-learning')->assertOk()->assertSee('sedang dibangun');
+        $xml = $this->get('/sitemap.xml')->assertOk()->assertHeader('Content-Type', 'application/xml; charset=UTF-8')->getContent();
+
+        foreach (['/beranda', '/sejarah', '/unit-pendidikan', '/unit-pendidikan/tk', '/unit-pendidikan/sd/profil', '/unit-pendidikan/smp/informasi', '/unit-pendidikan/sma/ppdb', '/unit-pendidikan/sma/alumni', '/daftar', '/e-learning'] as $jalur) {
+            $this->assertStringContainsString('<loc>'.url($jalur).'</loc>', $xml);
+        }
+        $this->assertStringNotContainsString('/unit-pendidikan/sd/alumni', $xml);
+        $this->assertStringNotContainsString('/admin', $xml);
+        $this->assertStringNotContainsString('langkah-2', $xml);
+    }
+
+    public function test_meta_seo_tiap_halaman(): void
+    {
+        $this->get('/beranda')->assertSee('<meta name="robots" content="index, follow">', false)
+            ->assertSee('<meta property="og:description" content="Lembaga pendidikan Kristen', false)
+            ->assertSee('<link rel="canonical" href="'.url('/beranda').'">', false);
+        $this->get('/unit-pendidikan/sd/profil')->assertSee('<meta name="description" content="Profil, visi misi', false);
+    }
+
+    public function test_elearning_hanya_kotak_login_dan_belum_tersambung_ke_lms(): void
+    {
+        $this->get('/e-learning')->assertOk()
+            ->assertSee('Akses Portal Belajar')->assertSee('Username Siswa')->assertSee('data-peran="guru"', false)
+            ->assertDontSee('data-peran="ortu"', false)->assertDontSee('Orang Tua</button>', false)
+            ->assertDontSee('Google Workspace')->assertDontSee('Microsoft 365')
+            ->assertSee('Username dan kata sandi diberikan oleh sekolah')
+            ->assertSee('Portal E-Learning sedang disiapkan')
+            ->assertDontSee('Modul &amp; Fitur Unggulan E-Learning', false)
+            ->assertSee('name="password"', false)->assertSee('disabled type="button"', false);
+    }
+
+    public function test_elearning_mengirim_login_langsung_ke_lms(): void
+    {
+        Setting::query()->updateOrCreate(['key' => 'lms_login_url'], ['value' => 'https://lms.contoh.sch.id/login']);
+        Setting::query()->updateOrCreate(['key' => 'lms_isian_identitas'], ['value' => 'user']);
+
+        $this->get('/e-learning')->assertOk()
+            ->assertSee('action="https://lms.contoh.sch.id/login" method="post"', false)
+            ->assertSee('name="user"', false)->assertSee('name="password"', false)
+            ->assertSee('autocomplete="username"', false)
+            ->assertDontSee('Portal E-Learning sedang disiapkan');
     }
 
     public function test_nomor_whatsapp_dan_konten_diambil_dari_database(): void

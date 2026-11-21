@@ -14,6 +14,8 @@ class InstagramPost extends Model
     {
         return [
             'posted_at' => 'datetime',
+            'suka' => 'integer',
+            'komentar' => 'integer',
         ];
     }
 }

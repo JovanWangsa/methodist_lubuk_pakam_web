@@ -42,6 +42,7 @@ class PendaftarController extends Controller
         return view('admin.ppdb.show', [
             'p' => $pendaftar->load(['unit', 'jalur', 'gelombang', 'tahunAjaran', 'orangTua', 'dokumen', 'user']),
             'penghasilan' => PendaftaranController::RENTANG_PENGHASILAN,
+            'jalur' => $pendaftar->unit?->ppdbJalur()->orderBy('urutan')->get() ?? collect(),
         ]);
     }
 
@@ -53,7 +54,8 @@ class PendaftarController extends Controller
         $data = $request->validate([
             'status' => ['required', Rule::in([PpdbPendaftar::TERKIRIM, PpdbPendaftar::DIVERIFIKASI, PpdbPendaftar::DITERIMA, PpdbPendaftar::DITOLAK])],
             'catatan_admin' => ['nullable', 'string', 'max:1000'],
-        ]);
+            'jalur_id' => ['nullable', 'integer', Rule::exists('ppdb_jalur', 'id')->where('unit_id', $pendaftar->unit_id)],
+        ], [], ['jalur_id' => 'jalur pendaftaran']);
 
         $akunBaru = false;
         DB::transaction(function () use ($pendaftar, $data, &$akunBaru) {

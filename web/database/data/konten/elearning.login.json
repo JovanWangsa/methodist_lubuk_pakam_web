@@ -1,0 +1,26 @@
+{
+  "label": "Autentikasi Aman",
+  "judul": "Akses Portal Belajar",
+  "peran": [
+    {
+      "jenis": "siswa",
+      "label": "Siswa",
+      "identitas": "Username Siswa",
+      "contoh": "Masukkan username dari sekolah..."
+    },
+    {
+      "jenis": "guru",
+      "label": "Guru",
+      "identitas": "Username Guru",
+      "contoh": "Masukkan username dari sekolah..."
+    }
+  ],
+  "sandi_label": "Kata Sandi",
+  "lupa": "Lupa Sandi?",
+  "ingat": "Ingat akun saya di peramban ini",
+  "keamanan": "SSL v3",
+  "tombol": "Masuk Portal Belajar",
+  "catatan": "Username dan kata sandi diberikan oleh sekolah. Belum menerima akun atau lupa sandi? Hubungi wali kelas atau admin sekolah.",
+  "belum_tersambung": "Portal E-Learning sedang disiapkan bersama pengembang LMS sekolah. Hubungi admin bila membutuhkan akses.",
+  "hanya_portal": "Login dilakukan di halaman portal E-Learning. Tekan tombol di bawah untuk membukanya."
+}

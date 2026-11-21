@@ -18,7 +18,6 @@
     $ek = $k['ekstrakurikuler'] ?? [];
     $ag = $k['agenda'] ?? [];
     $pr = $k['prestasi'] ?? [];
-    $cta = $k['cta'] ?? [];
 
     $warnaStat = ['primary' => 'text-primary', 'secondary' => 'text-secondary', 'tertiary' => 'text-tertiary-container text-tertiary'];
     $warnaJadwal = [
@@ -339,43 +338,6 @@
 @endif
 </div>
 @endif
-</div>
-</div>
-</section>
-<!-- CTA PPDB Unit -->
-<section class="w-full py-space-xl bg-surface-container-lowest">
-<div class="max-w-7xl mx-auto px-margin-mobile md:px-margin-tablet lg:px-margin">
-<div class="bg-gradient-to-r from-primary to-primary-container text-on-primary rounded-xl p-space-lg md:p-space-xl shadow-lg relative overflow-hidden">
-<div class="absolute -right-10 -bottom-10 opacity-10 pointer-events-none">
-<span class="material-symbols-outlined text-[240px]">school</span>
-</div>
-<div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-center">
-<div class="lg:col-span-7">
-<span class="inline-flex items-center gap-1.5 px-space-sm py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-bold uppercase mb-space-sm">
-<span class="material-symbols-outlined text-[15px]">verified</span> {{ $cta['lencana'] ?? '' }}
-</span>
-<h2 class="font-headline-md text-headline-md text-on-primary tracking-tight">
- {{ $cta['judul'] ?? '' }}
- </h2>
-<p class="font-body-sm text-body-sm text-primary-fixed mt-space-xs max-w-xl">
- {{ $cta['deskripsi'] ?? '' }}
- </p>
-</div>
-<div class="lg:col-span-5 flex flex-col sm:flex-row lg:flex-col gap-space-sm w-full">
-<a class="inline-flex items-center justify-center gap-2 px-space-lg py-3 rounded-lg bg-secondary-container text-on-secondary-container font-label-lg text-label-lg font-bold shadow-md hover:brightness-105 active:scale-95 transition-all text-center" href="{{ route('unit.ppdb', $unit) }}">
-<span class="material-symbols-outlined text-[20px]">how_to_reg</span>
-<span>{{ $cta['tombol_daftar'] ?? '' }}</span>
-</a>
-<a class="inline-flex items-center justify-center gap-2 px-space-lg py-3 rounded-lg bg-surface-container-lowest/15 backdrop-blur-md text-on-primary font-label-lg text-label-lg font-semibold hover:bg-surface-container-lowest/25 transition-all text-center" href="{{ Tautan::katalog() }}" target="_blank" rel="noopener">
-<span class="material-symbols-outlined text-[20px]">picture_as_pdf</span>
-<span>{{ $cta['tombol_brosur'] ?? '' }}</span>
-</a>
-<a class="inline-flex items-center justify-center gap-2 px-space-lg py-3 rounded-lg bg-tertiary-fixed text-on-tertiary-fixed font-label-lg text-label-lg font-bold hover:brightness-105 transition-all text-center" href="{{ Tautan::whatsapp($unit->nomorWhatsapp(), $cta['pesan_wa'] ?? null) }}" target="_blank" rel="noopener">
-<span class="material-symbols-outlined text-[20px]">chat</span>
-<span>WhatsApp Admisi: {{ Tautan::nomorTampil($unit->nomorWhatsapp()) }}</span>
-</a>
-</div>
-</div>
 </div>
 </div>
 </section>

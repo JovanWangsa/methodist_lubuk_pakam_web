@@ -3,6 +3,7 @@
 use App\Http\Controllers\Admin\LupaPasswordController;
 use App\Http\Controllers\HalamanPublikController;
 use App\Http\Controllers\PendaftaranController;
+use App\Http\Controllers\SitemapController;
 use App\Http\Controllers\UnitController;
 use Illuminate\Support\Facades\Route;
 
@@ -33,9 +34,11 @@ Route::prefix('daftar')->name('ppdb.')->controller(PendaftaranController::class)
     Route::get('selesai', 'selesai')->name('selesai');
 });
 
-// Menu yang halamannya dibangun di sprint berikutnya. Diganti saat fiturnya selesai.
-Route::get('/e-learning', [HalamanPublikController::class, 'segera'])
-    ->defaults('judul', 'E-Learning')->defaults('sprint', 'Sprint 4')->name('elearning');
+// Peta situs untuk mesin pencari (robots.txt menunjuk ke sini).
+Route::get('/sitemap.xml', SitemapController::class)->name('sitemap');
+
+// Halaman 26: kotak login E-Learning. Formulir dikirim langsung ke LMS sekolah (alamat di Pengaturan).
+Route::get('/e-learning', [HalamanPublikController::class, 'elearning'])->name('elearning');
 
 // Panel admin (Sprint 2). Tautan di email lupa password harus bernama password.reset.
 Route::prefix('admin')->name('admin.')->group(base_path('routes/admin.php'));

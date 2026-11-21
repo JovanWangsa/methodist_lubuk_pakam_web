@@ -1,2 +1,8 @@
+# Dasbor dan langkah lanjutan PPDB (data pribadi pendaftar) tidak perlu diindeks.
 User-agent: *
-Disallow:
+Disallow: /admin
+Disallow: /daftar/langkah-2
+Disallow: /daftar/langkah-3
+Disallow: /daftar/selesai
+
+Sitemap: https://methodistpakam.sch.id/sitemap.xml

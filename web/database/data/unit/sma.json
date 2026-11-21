@@ -843,7 +843,6 @@
   },
   "konten": {
     "ringkasan": {
-      "matriks_label": "SMA (Kelas 10-12)",
       "kartu": {
         "label": "SMA Akselerasi",
         "ikon": "school",
@@ -853,28 +852,6 @@
           "Olimpiade Sains (OSN) Lab",
           "Leadership & Career Fair"
         ]
-      },
-      "sorotan": {
-        "lencana": "Akselerasi Masa Depan (SMA)",
-        "lencana_ikon": "military_tech",
-        "judul": "Gerbang Menuju Perguruan Tinggi Terkemuka dan Kepemimpinan Global",
-        "deskripsi": "SMA Methodist Lubuk Pakam memadukan kurikulum nasional bereputasi tinggi dengan bimbingan intensif persiapan universitas. Jalur peminatan Saintek, Soshum, serta inkubasi Kedokteran dan Teknik didukung pengajar berkualifikasi master dan praktisi berpengalaman.",
-        "fitur": [
-          {
-            "ikon": "cardiology",
-            "judul": "Medical & STEM Track",
-            "isi": "Matrikulasi khusus bagi calon mahasiswa kedokteran, farmasi, dan teknik."
-          },
-          {
-            "ikon": "flight_takeoff",
-            "judul": "Global University Desk",
-            "isi": "Konsultasi beasiswa luar negeri, IELTS/TOEFL preparation, dan esai aplikasi."
-          }
-        ],
-        "tombol": "Daftar SMA Methodist",
-        "kartu_ikon": "workspace_premium",
-        "kartu_judul": "94% Lolos PTN & Top Univ",
-        "kartu_isi": "Melalui SNBP, SNBT, dan Beasiswa"
       }
     },
     "home": {
@@ -938,18 +915,6 @@
         "label": "Kisah Sukses Alumnus & Siswa",
         "judul": "Jejak Prestasi Menembus Kampus Idaman",
         "deskripsi": "Cerita lulusan SMA Methodist Lubuk Pakam yang menembus kampus impian di dalam dan luar negeri."
-      },
-      "cta": {
-        "lencana": "Gelombang I Dibuka Hingga 30 April 2025",
-        "judul": "Penerimaan Peserta Didik Baru (PPDB) SMA Methodist Lubuk Pakam",
-        "deskripsi": "Ambil langkah terencana menuju masa depan cemerlang. Dapatkan keringanan uang pembangunan bagi peraih peringkat paralel kelas IX dan jalur prestasi OSN/FLS2N.",
-        "poin": [
-          "Beasiswa Jalur Prestasi OSN",
-          "Keringanan Peringkat Paralel"
-        ],
-        "tombol_daftar": "Daftar PPDB SMA",
-        "tombol_brosur": "Unduh Brosur (PDF)",
-        "tombol_wa": "WhatsApp Admisi"
       }
     },
     "profil": {
@@ -1013,25 +978,6 @@
           "Digital Library"
         ],
         "foto": null
-      },
-      "cta": {
-        "lencana": "PPDB T.A. 2025/2026 Gelombang I Dibuka",
-        "judul": "Bergabunglah Menjadi Generasi Unggul dan Berdampak",
-        "deskripsi": "Dapatkan fasilitas beasiswa prestasi akademik rapor, jalur medali sains, dan jalur khusus alumni SMP Methodist. Kuota kelas peminatan MIPA & IPS terbatas.",
-        "poin": [
-          "Beasiswa Prestasi Akademik Rapor",
-          "Jalur Medali Sains",
-          "Jalur Khusus Alumni SMP Methodist",
-          "Kuota MIPA & IPS Terbatas"
-        ],
-        "kartu_label": "Langkah Cepat Pendaftaran",
-        "kartu_judul": "Admisi Online & Informasi Biaya",
-        "kartu_isi": "Pilih jalur layanan pendaftaran yang paling sesuai dengan kebutuhan Bapak/Ibu:",
-        "tombol_daftar": "Daftar PPDB Online SMA",
-        "tombol_brosur": "Unduh Brosur SMA (PDF)",
-        "tombol_wa": "WhatsApp Admisi SMA",
-        "pesan_wa": "Halo Admisi SMA Methodist Lubuk Pakam, saya ingin konsultasi pendaftaran",
-        "jam_layanan": "Jam Layanan Kantor: Senin - Jumat (07.30 - 15.30 WIB)"
       }
     },
     "informasi": {
@@ -1073,14 +1019,6 @@
         "judul": "Capaian Prestasi Siswa SMA Methodist",
         "deskripsi": "Sebaran 38 medali OSN, DBL & Debat Bahasa Inggris tahun 2024:",
         "satuan": "Medali"
-      },
-      "cta": {
-        "lencana": "PPDB 2025/2026 Gelombang I",
-        "judul": "Daftarkan Putra-Putri Anda di Unit SMA Methodist Lubuk Pakam",
-        "deskripsi": "Tersedia beasiswa jalur prestasi akademik (Juara OSN/Olimpiade) dan non-akademik (Olahraga DBL/Seni Musik). Konsultasikan minat bakat bersama tim admisi kami.",
-        "tombol_daftar": "Daftar PPDB SMA",
-        "tombol_brosur": "Unduh Brosur SMA (PDF)",
-        "pesan_wa": "Halo Admisi SMA Methodist Lubuk Pakam, saya ingin tanya informasi pendaftaran SMA"
       }
     },
     "ppdb": {
@@ -1249,14 +1187,6 @@
         "opsi_buletin": "Dapatkan buletin kuartalan kabar almamater dan informasi kegiatan reuni akbar lintas angkatan.",
         "tombol": "Kirimkan Data Sensus IKAM SMA",
         "pesan_berhasil": "Data sensus Anda telah tercatat di basis data IKAM SMA Methodist Lubuk Pakam dan akan diverifikasi pengurus."
-      },
-      "cta": {
-        "lencana": "Penerimaan Peserta Didik Baru (PPDB) 2025/2026",
-        "judul": "Siapkan Putera-Puteri Anda Menjadi Bagian dari Generasi Unggul Methodist",
-        "deskripsi": "Pendaftaran gelombang khusus SMA Methodist Lubuk Pakam telah dibuka. Dapatkan jalur beasiswa prestasi akademik & potongan khusus bagi keluarga alumni IKAM.",
-        "tombol_daftar": "Daftar PPDB SMA",
-        "tombol_brosur": "Unduh Brosur PDF",
-        "tombol_wa": "WhatsApp Admisi"
       }
     }
   }

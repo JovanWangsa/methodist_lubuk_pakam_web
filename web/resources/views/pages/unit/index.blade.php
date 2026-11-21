@@ -1,45 +1,32 @@
 @extends('layouts.situs')
 
 {{--
-    Halaman Unit Pendidikan (pengelompokan 4 unit). Markup persis desain Stitch "Unit Pendidikan Utama".
-    Kartu tiap unit menuju Home unit tersebut. Banner PPDB di bawah memakai model Homepage (sama di semua halaman).
+    Halaman Unit Pendidikan (pengelompokan 4 unit): hero dan 4 kotak unit dari desain Stitch "Unit Pendidikan Utama".
+    Kartu tiap unit menuju Home unit tersebut. Bagian sorotan, matriks kurikulum, dan fasilitas dihapus atas permintaan tim;
+    banner PPDB di bawah tetap memakai model Homepage (sama di semua halaman).
 --}}
 @section('judul', 'Unit Pendidikan')
 @section('deskripsi', $k['hero']['deskripsi'] ?? 'Unit pendidikan TK, SD, SMP, dan SMA')
 
 @php
     $h = $k['hero'] ?? [];
-    $mt = $k['matriks'] ?? [];
-    $fs = $k['fasilitas'] ?? [];
 
     $tema = [
         'tk' => [
             'garis' => 'bg-tertiary-fixed-dim', 'label' => 'text-tertiary bg-tertiary-fixed', 'ikon' => 'text-tertiary',
             'masuk' => 'hover:bg-tertiary-fixed hover:text-tertiary',
-            'lencana' => 'text-tertiary bg-tertiary-fixed', 'fitur' => 'text-tertiary',
-            'tombol' => 'bg-tertiary text-on-tertiary font-label-lg text-label-lg hover:brightness-110',
-            'kartu' => 'bg-tertiary-fixed flex items-center justify-center text-tertiary', 'kolom' => 'bg-tertiary-container text-on-tertiary',
         ],
         'sd' => [
             'garis' => 'bg-secondary-container', 'label' => 'text-on-secondary-container bg-secondary-fixed', 'ikon' => 'text-secondary',
             'masuk' => 'hover:bg-secondary-fixed hover:text-on-secondary-fixed',
-            'lencana' => 'text-on-secondary-container bg-secondary-fixed', 'fitur' => 'text-secondary',
-            'tombol' => 'bg-secondary-container text-on-secondary font-label-lg text-label-lg hover:brightness-105',
-            'kartu' => 'bg-secondary-fixed flex items-center justify-center text-secondary', 'kolom' => 'bg-secondary text-on-secondary',
         ],
         'smp' => [
             'garis' => 'bg-primary-container', 'label' => 'text-primary bg-surface-container-high', 'ikon' => 'text-primary',
             'masuk' => 'hover:bg-primary-container hover:text-on-primary',
-            'lencana' => 'text-primary bg-surface-container-high', 'fitur' => 'text-primary',
-            'tombol' => 'bg-primary-container text-on-primary font-label-lg text-label-lg hover:brightness-110',
-            'kartu' => 'bg-surface-container-highest flex items-center justify-center text-primary', 'kolom' => 'bg-primary-container text-on-primary',
         ],
         'sma' => [
             'garis' => 'bg-primary', 'label' => 'text-on-primary bg-primary', 'ikon' => 'text-primary',
             'masuk' => 'hover:bg-primary hover:text-on-primary',
-            'lencana' => 'text-on-primary bg-primary', 'fitur' => 'text-primary',
-            'tombol' => 'bg-primary text-on-primary font-label-lg text-label-lg hover:brightness-110',
-            'kartu' => 'bg-primary flex items-center justify-center text-on-primary', 'kolom' => 'bg-primary text-on-primary',
         ],
     ];
 @endphp
@@ -107,141 +94,6 @@
 <span>Masuk ke Unit {{ strtoupper($u->kode) }}</span>
 <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
 </a>
-</div>
-</div>
-@endforeach
-</div>
-</section>
-<!-- Sorotan Tiap Unit (posisi gambar berselang-seling) -->
-<section class="max-w-7xl mx-auto px-gutter-mobile md:px-margin-tablet lg:px-margin py-space-xl space-y-24">
-@foreach ($units as $i => $u)
-@php $t = $tema[$u->kode] ?? $tema['sma']; $s = $ringkasan[$u->kode]['sorotan'] ?? []; $kanan = $i % 2 === 0; @endphp
-<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center scroll-mt-24" id="unit-{{ $u->kode }}">
-@unless ($kanan)
-<div class="lg:col-span-6 relative">
-<div class="w-full aspect-[4/3] rounded-2xl overflow-hidden shadow-lg bg-surface-container">
-<x-foto class="w-full h-full object-cover" :src="$s['foto'] ?? $u->gambar" :alt="$s['judul'] ?? $u->nama" />
-</div>
-<div class="absolute -bottom-6 -right-4 bg-surface-container-lowest p-space-md rounded-xl shadow-lg flex items-center gap-space-md max-w-xs">
-<div class="w-12 h-12 rounded-lg {{ $t['kartu'] }}">
-<span class="material-symbols-outlined text-[24px]">{{ $s['kartu_ikon'] ?? 'star' }}</span>
-</div>
-<div>
-<p class="font-label-lg text-label-lg text-primary">{{ $s['kartu_judul'] ?? '' }}</p>
-<p class="font-body-sm text-body-sm text-on-surface-variant">{{ $s['kartu_isi'] ?? '' }}</p>
-</div>
-</div>
-</div>
-@endunless
-<div @class(['lg:col-span-6 space-y-space-md', 'order-2 lg:order-1' => $kanan])>
-<div class="inline-flex items-center gap-space-xs {{ $t['lencana'] }} px-space-md py-space-xs rounded-full font-label-md text-label-md">
-<span class="material-symbols-outlined text-[16px]">{{ $s['lencana_ikon'] ?? 'school' }}</span>
-<span>{{ $s['lencana'] ?? '' }}</span>
-</div>
-<h3 class="font-headline-lg text-headline-lg text-primary">
- {{ $s['judul'] ?? '' }}
- </h3>
-<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
- {{ $s['deskripsi'] ?? '' }}
- </p>
-<div class="grid grid-cols-2 gap-space-md pt-space-xs">
-@foreach ($s['fitur'] ?? [] as $f)
-<div class="p-space-md rounded-xl bg-surface-container-low">
-<span class="material-symbols-outlined {{ $t['fitur'] }} text-[28px] mb-space-xs">{{ $f['ikon'] }}</span>
-<h4 class="font-headline-sm text-headline-sm text-primary mb-1">{{ $f['judul'] }}</h4>
-<p class="font-body-sm text-body-sm text-on-surface-variant">{{ $f['isi'] }}</p>
-</div>
-@endforeach
-</div>
-<div class="pt-space-sm">
-<a class="inline-flex items-center gap-space-xs px-space-lg py-space-sm rounded-lg {{ $t['tombol'] }} transition-all" href="{{ route('unit.ppdb', $u) }}">
-<span>{{ $s['tombol'] ?? 'Daftar '.$u->nama_singkat }}</span>
-<span class="material-symbols-outlined text-[18px]">east</span>
-</a>
-</div>
-</div>
-@if ($kanan)
-<div class="lg:col-span-6 relative order-1 lg:order-2">
-<div class="w-full aspect-[4/3] rounded-2xl overflow-hidden shadow-lg bg-surface-container">
-<x-foto class="w-full h-full object-cover" :src="$s['foto'] ?? $u->gambar" :alt="$s['judul'] ?? $u->nama" />
-</div>
-<div class="absolute -bottom-6 -left-4 bg-surface-container-lowest p-space-md rounded-xl shadow-lg flex items-center gap-space-md max-w-xs">
-<div class="w-12 h-12 rounded-lg {{ $t['kartu'] }}">
-<span class="material-symbols-outlined text-[24px]">{{ $s['kartu_ikon'] ?? 'star' }}</span>
-</div>
-<div>
-<p class="font-label-lg text-label-lg text-primary">{{ $s['kartu_judul'] ?? '' }}</p>
-<p class="font-body-sm text-body-sm text-on-surface-variant">{{ $s['kartu_isi'] ?? '' }}</p>
-</div>
-</div>
-</div>
-@endif
-</div>
-@endforeach
-</section>
-<!-- Matriks Kontinum Kurikulum -->
-<section class="w-full bg-surface-container-low py-space-xl">
-<div class="max-w-7xl mx-auto px-gutter-mobile md:px-margin-tablet lg:px-margin">
-<div class="text-center max-w-3xl mx-auto mb-space-xl">
-<span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest block mb-2">{{ $mt['label'] ?? '' }}</span>
-<h2 class="font-headline-lg text-headline-lg text-primary mb-space-sm">
- {{ $mt['judul'] ?? '' }}
- </h2>
-<p class="font-body-md text-body-md text-on-surface-variant">
- {{ $mt['deskripsi'] ?? '' }}
- </p>
-</div>
-<div class="overflow-x-auto rounded-xl shadow-md bg-surface-container-lowest">
-<table class="w-full text-left border-collapse">
-<thead>
-<tr class="bg-primary text-on-primary">
-<th class="p-space-md font-headline-sm text-headline-sm w-1/5" scope="col">Dimensi Capaian</th>
-@foreach ($units as $u)
-<th class="p-space-md font-headline-sm text-headline-sm w-1/5 {{ ($tema[$u->kode] ?? $tema['sma'])['kolom'] }}" scope="col">{{ $ringkasan[$u->kode]['matriks_label'] ?? strtoupper($u->kode) }}</th>
-@endforeach
-</tr>
-</thead>
-<tbody class="font-body-sm text-body-sm text-on-surface">
-@foreach ($dimensi as $i => $d)
-<tr @class(['hover:bg-surface-container-low transition-colors', 'bg-surface-container-lowest' => $i % 2 === 1])>
-<td class="p-space-md font-label-lg text-primary bg-surface-container-high/40">{{ $d->nama }}</td>
-@foreach ($units as $u)
-<td class="p-space-md">{{ $d->capaian->firstWhere('unit_id', $u->id)?->isi }}</td>
-@endforeach
-</tr>
-@endforeach
-</tbody>
-</table>
-</div>
-</div>
-</section>
-<!-- Fasilitas Terpadu -->
-<section class="max-w-7xl mx-auto px-gutter-mobile md:px-margin-tablet lg:px-margin py-space-xl">
-<div class="flex flex-col md:flex-row md:items-end justify-between mb-space-xl">
-<div>
-<span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest block mb-2">{{ $fs['label'] ?? '' }}</span>
-<h2 class="font-headline-lg text-headline-lg text-primary">
- {{ $fs['judul'] ?? '' }}
- </h2>
-</div>
-<p class="font-body-md text-body-md text-on-surface-variant max-w-md mt-4 md:mt-0">
- {{ $fs['deskripsi'] ?? '' }}
- </p>
-</div>
-<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-lg">
-@foreach ($fasilitas as $f)
-<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm hover:shadow-md transition-all flex flex-col justify-between">
-<div class="aspect-video w-full rounded-lg overflow-hidden mb-space-md bg-surface-container">
-<x-foto class="w-full h-full object-cover" :src="$f->foto" :alt="$f->nama" />
-</div>
-<div>
-<div class="flex items-center gap-space-xs text-primary mb-space-xs">
-<span class="material-symbols-outlined text-[20px]">{{ $f->ikon }}</span>
-<h4 class="font-headline-sm text-headline-sm text-primary">{{ $f->nama }}</h4>
-</div>
-<p class="font-body-sm text-body-sm text-on-surface-variant">
- {{ $f->deskripsi }}
- </p>
 </div>
 </div>
 @endforeach

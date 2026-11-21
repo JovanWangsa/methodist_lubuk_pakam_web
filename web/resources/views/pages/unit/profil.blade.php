@@ -19,7 +19,6 @@
     $kr = $k['kurikulum'] ?? [];
     $gr = $k['guru'] ?? [];
     $fs = $k['fase'] ?? [];
-    $cta = $k['cta'] ?? [];
 
     $warnaStat = [
         'secondary' => ['nilai' => 'text-primary', 'label' => 'text-secondary'],
@@ -363,60 +362,6 @@
 @endforeach
 </div>
 </div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</section>
-<!-- PPDB Conversion Section Unit -->
-<section class="w-full py-space-xl bg-primary text-on-primary">
-<div class="max-w-7xl mx-auto px-margin-mobile md:px-margin-tablet lg:px-margin">
-<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center">
-<div class="lg:col-span-7 space-y-space-sm">
-<div class="inline-flex items-center gap-2 px-space-md py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-bold uppercase">
-<span class="material-symbols-outlined text-[16px]">campaign</span> {{ $cta['lencana'] ?? '' }}
- </div>
-<h2 class="font-headline-lg text-headline-lg text-on-primary tracking-tight">
- {{ $cta['judul'] ?? '' }}
- </h2>
-<p class="font-body-md text-body-md text-primary-fixed leading-relaxed">
- {{ $cta['deskripsi'] ?? '' }}
- </p>
-<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-sm pt-space-xs">
-@foreach ($cta['poin'] ?? [] as $poin)
-<div class="flex items-center gap-2.5 text-on-primary font-body-sm text-body-sm">
-<span class="material-symbols-outlined text-secondary-container text-xl">done_all</span>
-<span>{{ $poin }}</span>
-</div>
-@endforeach
-</div>
-</div>
-<div class="lg:col-span-5">
-<div class="p-space-lg md:p-space-xl rounded-2xl bg-surface-container-lowest text-on-surface shadow-xl flex flex-col gap-space-md">
-<div>
-<span class="font-label-sm text-label-sm font-bold text-secondary uppercase">{{ $cta['kartu_label'] ?? '' }}</span>
-<h3 class="font-headline-sm text-headline-sm text-primary mt-1">{{ $cta['kartu_judul'] ?? '' }}</h3>
-<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
- {{ $cta['kartu_isi'] ?? '' }}
- </p>
-</div>
-<div class="flex flex-col gap-space-xs">
-<a class="w-full py-3.5 px-space-md rounded-xl bg-secondary-container text-on-secondary-container font-label-lg text-label-lg font-bold flex items-center justify-center gap-2 hover:brightness-105 active:scale-98 transition-all shadow-md" href="{{ route('unit.ppdb', $unit) }}">
-<span class="material-symbols-outlined text-[20px]">how_to_reg</span>
- {{ $cta['tombol_daftar'] ?? '' }}
- </a>
-<a class="w-full py-3.5 px-space-md rounded-xl bg-surface-container text-primary font-label-lg text-label-lg font-bold flex items-center justify-center gap-2 hover:bg-surface-container-high transition-all" href="{{ Tautan::katalog() }}" target="_blank" rel="noopener">
-<span class="material-symbols-outlined text-[20px]">file_download</span>
- {{ $cta['tombol_brosur'] ?? '' }}
- </a>
-<a class="w-full py-3 px-space-md rounded-xl bg-surface-container-low text-on-surface-variant font-label-md text-label-md font-semibold flex items-center justify-center gap-2 hover:text-primary hover:bg-surface-container transition-all" href="{{ Tautan::whatsapp($unit->nomorWhatsapp(), $cta['pesan_wa'] ?? null) }}" target="_blank" rel="noopener">
-<span class="material-symbols-outlined text-[18px] text-tertiary-container">chat</span>
- {{ $cta['tombol_wa'] ?? '' }} ({{ Tautan::nomorTampil($unit->nomorWhatsapp()) }})
- </a>
-</div>
-<div class="pt-space-xs text-center border-t-0 font-label-sm text-label-sm text-on-surface-variant">
-<span>{{ $cta['jam_layanan'] ?? '' }}</span>
 </div>
 </div>
 </div>

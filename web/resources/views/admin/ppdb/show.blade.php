@@ -38,7 +38,7 @@
             <div class="grid grid-cols-1 md:grid-cols-3 gap-space-md">
                 @forelse ($p->orangTua as $o)
                     <div class="rounded-lg bg-surface-container-low p-space-md font-body-sm text-body-sm">
-                        <p class="font-label-md text-label-md text-on-surface-variant uppercase">{{ ucfirst($o->hubungan) }}</p>
+                        <p class="font-label-md text-label-md text-on-surface-variant uppercase">{{ ucfirst($o->hubungan) }}@if ($o->hubungan_keluarga) ({{ \App\Http\Controllers\PendaftaranController::HUBUNGAN_WALI[$o->hubungan_keluarga] ?? $o->hubungan_keluarga }})@endif</p>
                         <p class="font-semibold text-on-surface">{{ $o->nama }}</p>
                         <p>{{ $o->pekerjaan ?? '–' }}</p>
                         <p>{{ $penghasilan[$o->rentang_penghasilan] ?? '–' }}</p>
@@ -56,7 +56,7 @@
                 @forelse ($p->dokumen as $d)
                     <li class="py-2 flex items-center justify-between gap-space-md font-body-sm text-body-sm">
                         <span class="flex items-center gap-2"><span aria-hidden="true" class="material-symbols-outlined text-[20px] text-on-surface-variant">{{ str_contains($d->mime, 'pdf') ? 'picture_as_pdf' : 'image' }}</span>
-                            {{ ['kk' => 'Kartu Keluarga', 'akta' => 'Akta Kelahiran'][$d->jenis] ?? $d->jenis }} <span class="text-on-surface-variant">({{ number_format($d->ukuran / 1024, 0, ',', '.') }} KB)</span></span>
+                            {{ \App\Models\PpdbDokumen::NAMA_JENIS[$d->jenis] ?? $d->jenis }} <span class="text-on-surface-variant">({{ number_format($d->ukuran / 1024, 0, ',', '.') }} KB)</span></span>
                         <a class="a-tombol-kedua px-space-sm py-1" href="{{ route('admin.ppdb.dokumen', [$p, $d]) }}" rel="noopener" target="_blank"><span aria-hidden="true" class="material-symbols-outlined text-[18px]">open_in_new</span> Buka</a>
                     </li>
                 @empty
@@ -77,6 +77,17 @@
                             <label class="flex items-center gap-2 font-body-sm text-body-sm"><input @checked(old('status', $p->status) === $kode) name="status" type="radio" value="{{ $kode }}"> {{ $label }}</label>
                         @endforeach
                     </fieldset>
+                    <div>
+                        <label class="a-label" for="jalur_id">Jalur pendaftaran</label>
+                        <select class="a-input" id="jalur_id" name="jalur_id">
+                            <option value="">Belum ditetapkan</option>
+                            @foreach ($jalur as $j)
+                                <option value="{{ $j->id }}" @selected((string) old('jalur_id', $p->jalur_id) === (string) $j->id)>{{ $j->nama }}</option>
+                            @endforeach
+                        </select>
+                        <p class="a-bantuan">Formulir PPDB tidak meminta jalur; panitia menetapkannya di sini (misalnya jalur prestasi bila ada sertifikat).</p>
+                        @error('jalur_id')<p class="a-galat">{{ $message }}</p>@enderror
+                    </div>
                     <div>
                         <label class="a-label" for="catatan_admin">Catatan untuk pendaftar</label>
                         <textarea class="a-input" id="catatan_admin" name="catatan_admin" rows="3">{{ old('catatan_admin', $p->catatan_admin) }}</textarea>

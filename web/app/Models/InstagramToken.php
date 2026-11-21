@@ -10,6 +10,18 @@ use Illuminate\Database\Eloquent\Model;
  */
 class InstagramToken extends Model
 {
+    /** Token terbaru (hanya satu akun sekolah yang disambungkan). */
+    public static function aktif(): ?self
+    {
+        return static::query()->latest('id')->first();
+    }
+
+    /** Sisa hari sebelum token kedaluwarsa, atau null bila tanggalnya tidak diketahui. */
+    public function sisaHari(): ?int
+    {
+        return $this->expires_at ? (int) floor(now()->diffInDays($this->expires_at, false)) : null;
+    }
+
     protected $table = 'instagram_token';
 
     protected $guarded = ['id'];
@@ -20,6 +32,8 @@ class InstagramToken extends Model
             'token' => 'encrypted',
             'expires_at' => 'datetime',
             'refreshed_at' => 'datetime',
+            'sinkron_at' => 'datetime',
+            'galat_at' => 'datetime',
         ];
     }
 }

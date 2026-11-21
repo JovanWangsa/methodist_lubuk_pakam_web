@@ -4,6 +4,7 @@ use App\Http\Controllers\Admin\AktivitasController;
 use App\Http\Controllers\Admin\AuthController;
 use App\Http\Controllers\Admin\DasborController;
 use App\Http\Controllers\Admin\DataController;
+use App\Http\Controllers\Admin\InstagramController;
 use App\Http\Controllers\Admin\KontenController;
 use App\Http\Controllers\Admin\LupaPasswordController;
 use App\Http\Controllers\Admin\PendaftarController;
@@ -44,6 +45,10 @@ Route::middleware(['auth', 'peran'])->group(function () {
     Route::middleware('izin:pengaturan.kelola')->group(function () {
         Route::get('pengaturan', [PengaturanController::class, 'edit'])->name('pengaturan.edit');
         Route::put('pengaturan', [PengaturanController::class, 'update'])->name('pengaturan.update');
+        Route::get('instagram', [InstagramController::class, 'edit'])->name('instagram.edit');
+        Route::put('instagram', [InstagramController::class, 'update'])->middleware('throttle:10,1')->name('instagram.update');
+        Route::post('instagram/sinkron', [InstagramController::class, 'sinkron'])->middleware('throttle:10,1')->name('instagram.sinkron');
+        Route::delete('instagram', [InstagramController::class, 'destroy'])->name('instagram.destroy');
     });
     // Blok konten: blok umum butuh konten.kelola, blok halaman unit dicek per unit di controller.
     Route::middleware('izin:konten.kelola,unit.kelola,unit.kelola_sendiri')->group(function () {

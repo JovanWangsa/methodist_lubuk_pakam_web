@@ -28,6 +28,14 @@ return [
         'region' => env('AWS_DEFAULT_REGION', 'us-east-1'),
     ],
 
+    // Instagram API with Instagram Login (Sprint 4). Token disimpan terenkripsi di tabel instagram_token,
+    // bukan di .env, dan diisi admin lewat menu Instagram di dasbor.
+    'instagram' => [
+        'api' => 'https://graph.instagram.com',
+        'versi' => env('INSTAGRAM_GRAPH_VERSI', 'v26.0'),
+        'jumlah' => 5,
+    ],
+
     'slack' => [
         'notifications' => [
             'bot_user_oauth_token' => env('SLACK_BOT_USER_OAUTH_TOKEN'),

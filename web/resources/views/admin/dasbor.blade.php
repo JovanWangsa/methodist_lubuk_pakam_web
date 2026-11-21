@@ -109,7 +109,9 @@
         </div>
         <p class="mt-space-sm a-bantuan">
             {{ $slideTanpaFoto }} slide aktif masih tanpa foto.
-            Instagram: {{ $token ? 'terhubung sampai '.($token->expires_at?->translatedFormat('d F Y') ?? '-') : 'belum terhubung (Sprint 4)' }}.
+            Instagram: {{ $token ? 'terhubung sampai '.($token->expires_at?->translatedFormat('d F Y') ?? '-').', sinkron '.($token->sinkron_at?->locale('id')->diffForHumans() ?? 'belum pernah') : 'belum terhubung' }}.
+            @if ($token?->galat)<span class="text-error">Sinkron terakhir gagal.</span>@endif
+            @can('pengaturan.kelola')<a class="text-primary underline" href="{{ route('admin.instagram.edit') }}">Kelola</a>@endcan
         </p>
     </section>
 

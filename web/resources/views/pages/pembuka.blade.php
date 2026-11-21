@@ -1,5 +1,7 @@
 @extends('layouts.dasar')
 
+@section('deskripsi', $pengaturan['footer_deskripsi'] ?? 'Perguruan Methodist Lubuk Pakam: KB-TK, SD, SMP, dan SMA.')
+
 {{-- Halaman 1: Home pembuka. Markup persis desain Stitch "Hal. 1: Home Splash". Tanpa footer, sesuai desain. --}}
 @section('body_kelas', 'bg-surface font-body-md text-body-md text-on-surface antialiased min-h-screen flex items-center justify-center')
 
