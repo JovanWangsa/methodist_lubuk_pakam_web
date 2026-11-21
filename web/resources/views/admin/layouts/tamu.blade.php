@@ -9,7 +9,7 @@
             </div>
             <div class="flex flex-col">
                 <span class="font-headline-sm text-headline-sm text-primary font-bold">{{ $pengaturan['header_judul'] ?? 'Perguruan Methodist' }}</span>
-                <span class="font-label-sm text-label-sm text-on-surface-variant">Panel Admin Website</span>
+                <span class="font-label-sm text-label-sm text-on-surface-variant">Dasbor Admin, Guru &amp; Siswa</span>
             </div>
         </div>
         <div class="a-kartu">

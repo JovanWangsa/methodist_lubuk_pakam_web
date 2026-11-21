@@ -1,0 +1,1089 @@
+{
+  "unit": {
+    "kode": "smp",
+    "nama": "SMP Methodist Lubuk Pakam",
+    "nama_singkat": "SMP Methodist",
+    "urutan": 3,
+    "jenjang": "SMP",
+    "label_jenjang": "Kelas 7 - 9",
+    "rentang_usia": "Usia 12-15",
+    "deskripsi_singkat": "Transisi eksploratif dengan Project-Based Learning, laboratorium sains terpadu, robotika IoT, serta pengasahan English speech & debate.",
+    "npsn": "10200846",
+    "akreditasi": "A (Unggul)",
+    "nilai_akreditasi": "96",
+    "tahun_berdiri": null,
+    "alamat": "Kompleks Perguruan Methodist, Jl. Gereja No. 17, Lubuk Pakam, Kab. Deli Serdang, Sumatera Utara 20512",
+    "telepon": "(061) 795-1234",
+    "whatsapp": null,
+    "email": "kepala.smp@methodist-lp.sch.id",
+    "jam_operasional": "Senin - Jumat 07.15 - 14.15 WIB",
+    "kuota_per_kelas": 24,
+    "punya_halaman_alumni": false,
+    "visi": "Menjadi komunitas pembelajar remaja yang unggul dalam ilmu pengetahuan dan teknologi, berwawasan kebangsaan, tangguh, dan berakar pada nilai Kristiani."
+  },
+  "guru": [
+    {
+      "nama": "Ibu Maria Situmorang, S.Pd.",
+      "jabatan": "Guru Bahasa Indonesia & Kepemimpinan",
+      "label": "Kepala Sekolah",
+      "warna": "primary",
+      "pendidikan": "S1 Pendidikan Bahasa (Unimed)",
+      "pengalaman_tahun": 15,
+      "bio": "Berpengalaman lebih dari 15 tahun dalam manajemen pendidikan menengah dan penguatan literasi bahasa bagi peserta didik remaja.",
+      "kepala": true
+    },
+    {
+      "nama": "Bapak Drs. Hendra Pasaribu",
+      "jabatan": "Guru Fisika & Pembina Olimpiade",
+      "label": "Pembina OSN IPA",
+      "warna": "secondary",
+      "pendidikan": "S1 Fisika, Magister S2",
+      "pengalaman_tahun": null,
+      "bio": "Instruktur handal yang telah mengantarkan puluhan siswa meraih medali OSN Fisika dan IPA Terpadu tingkat Kabupaten & Provinsi."
+    },
+    {
+      "nama": "Ibu Grace Siahaan, S.Pd., M.Hum.",
+      "jabatan": "Guru Bahasa Inggris & Immersion",
+      "label": "Pelatih Debat",
+      "warna": "tertiary-container",
+      "pendidikan": "S2 Magister Humaniora",
+      "pengalaman_tahun": null,
+      "bio": "Penyusun modul kurikulum English Immersion dan aktif melatih tim debat bahasa Inggris SMP Methodist dalam berbagai kejuaraan debat regional."
+    },
+    {
+      "nama": "Bapak Budi Pratama, S.Si.",
+      "jabatan": "Guru Matematika & Mikrokontroler",
+      "label": "Instruktur Robotika",
+      "warna": "primary-container",
+      "pendidikan": "S1 Sains Matematika",
+      "pengalaman_tahun": null,
+      "bio": "Menghubungkan kecerdasan logika matematika dengan rekayasa teknologi praktis, pembina klub robotika dan kompetisi coding remaja."
+    },
+    {
+      "nama": "Ibu Yosephine Sinaga, S.Psi.",
+      "jabatan": "Konselor Remaja / Guru BK",
+      "label": "Konselor Remaja",
+      "warna": "secondary-container",
+      "pendidikan": "S1 Psikologi",
+      "pengalaman_tahun": null,
+      "bio": "Mendampingi kesehatan mental remaja, asesmen minat bakat terarah, mediasi persahabatan, dan program anti-perundungan di lingkungan sekolah."
+    },
+    {
+      "nama": "Pdt. Jonathan Manurung, S.Th.",
+      "jabatan": "Koordinator Karakter & Kerohanian",
+      "label": "Kerohanian",
+      "warna": "tertiary",
+      "pendidikan": "S1 Teologi",
+      "pengalaman_tahun": null,
+      "bio": "Menyelenggarakan pembinaan iman Kristen, retreat kepemimpinan pemuda gereja/sekolah, serta konseling kerohanian bagi keluarga peserta didik."
+    }
+  ],
+  "statistik": {
+    "home": [
+      {
+        "label": "Rasio Pengajar",
+        "nilai": "1:12",
+        "keterangan": "Perhatian individual optimal bagi eksplorasi remaja.",
+        "ikon": "groups_3",
+        "warna": "primary"
+      },
+      {
+        "label": "Batas Kuota / Kelas",
+        "nilai": "24 Siswa",
+        "keterangan": "Iklim kelas kondusif, interaktif, dan terarah.",
+        "ikon": "chair",
+        "warna": "secondary"
+      },
+      {
+        "label": "Lulusan ke SMA Unggulan",
+        "nilai": "100%",
+        "keterangan": "Terserap di SMA Methodist & sekolah favorit nasional.",
+        "ikon": "task_alt",
+        "warna": "tertiary"
+      },
+      {
+        "label": "Akreditasi A",
+        "nilai": "Skor 96",
+        "keterangan": "Kualifikasi mutu manajemen & sarana pembelajaran tinggi.",
+        "ikon": "workspace_premium",
+        "warna": "primary"
+      }
+    ],
+    "profil": [
+      {
+        "nilai": "A",
+        "label": "Akreditasi",
+        "keterangan": "Grade A (BAN-S/M)",
+        "warna": "secondary"
+      },
+      {
+        "nilai": "100%",
+        "label": "Pendidik S1/S2",
+        "keterangan": "Kualifikasi Pendidik",
+        "warna": "primary"
+      },
+      {
+        "nilai": "94.8%",
+        "label": "PjBL Kontekstual",
+        "keterangan": "Ketercapaian Proyek",
+        "warna": "tertiary"
+      },
+      {
+        "nilai": "98.2%",
+        "label": "Retensi Lulusan",
+        "keterangan": "Ke SMA Favorit",
+        "warna": "aksen"
+      }
+    ],
+    "informasi": [
+      {
+        "nilai": "07.15",
+        "label": "Ibadah Pagi & Renungan",
+        "warna": "primary"
+      },
+      {
+        "nilai": "38 JP",
+        "label": "Jam Pelajaran / Minggu",
+        "warna": "secondary"
+      },
+      {
+        "nilai": "14.15",
+        "label": "Selesai Kurikuler",
+        "warna": "tertiary"
+      }
+    ],
+    "ppdb": [
+      {
+        "label": "Akreditasi BAN-S/M",
+        "nilai": "A (Unggul)",
+        "keterangan": "Skor 96",
+        "warna": "primary"
+      },
+      {
+        "label": "Total Kuota Kelas VII",
+        "nilai": "120 Kursi",
+        "keterangan": "Maks. 24 Siswa/Kelas",
+        "warna": "primary"
+      },
+      {
+        "label": "Bebas Uang Sarana",
+        "nilai": "s/d 100%",
+        "keterangan": "Jalur Prestasi",
+        "warna": "aksen"
+      }
+    ]
+  },
+  "misi": [
+    {
+      "judul": "PjBL & Kontekstual",
+      "deskripsi": "Mengembangkan pembelajaran berbasis proyek (Project-Based Learning) riil yang mengaitkan teori sains dengan fenomena keseharian sekitar Lubuk Pakam.",
+      "ikon": "emoji_objects",
+      "warna": "secondary",
+      "catatan": [
+        {
+          "ikon": "psychology",
+          "teks": "Pilar 01 • Kognitif"
+        }
+      ]
+    },
+    {
+      "judul": "Budaya Riset & Nalar",
+      "deskripsi": "Membangun budaya riset dini, berpikir komputasional, serta ketajaman analitis peserta didik melalui literasi data digital dan laboratorium terpadu.",
+      "ikon": "science",
+      "warna": "primary",
+      "catatan": [
+        {
+          "ikon": "biotech",
+          "teks": "Pilar 02 • Metodologi"
+        }
+      ]
+    },
+    {
+      "judul": "Kemandirian OSIS & MPK",
+      "deskripsi": "Menumbuhkan jiwa kepemimpinan berintegritas, kemampuan berorganisasi demokratis, serta inisiatif sosial mandiri melalui wadah OSIS dan MPK.",
+      "ikon": "diversity_3",
+      "warna": "tertiary",
+      "catatan": [
+        {
+          "ikon": "flag",
+          "teks": "Pilar 03 • Kepemimpinan"
+        }
+      ]
+    },
+    {
+      "judul": "Keteguhan Karakter Iman",
+      "deskripsi": "Memperkuat pilar spiritual melalui persekutuan doa remaja berkala, bimbingan renungan harian (Morning Devotion), dan kepedulian diakonia.",
+      "ikon": "church",
+      "warna": "secondary",
+      "catatan": [
+        {
+          "ikon": "favorite",
+          "teks": "Pilar 04 • Spiritualitas"
+        }
+      ]
+    }
+  ],
+  "program": {
+    "sorotan": [
+      {
+        "kategori": "Modul P5 Terintegrasi",
+        "judul": "PjBL Masalah Nyata",
+        "deskripsi": "Pendekatan Project-Based Learning berbasis studi kasus konkret Deli Serdang, mulai dari pengelolaan ekosistem sungai hingga konservasi pangan lokal.",
+        "ikon": "emoji_objects",
+        "catatan": "Modul P5 Terintegrasi",
+        "warna": "secondary"
+      },
+      {
+        "kategori": "Praktikum Mingguan",
+        "judul": "Eksplorasi Sains Lab",
+        "deskripsi": "Praktikum Lab Terpadu untuk penguatan konsep Fisika, Biologi, dan Kimia dasar dengan panduan keamanan laboratorium berstandar ketat.",
+        "ikon": "science",
+        "catatan": "Praktikum Mingguan",
+        "warna": "primary"
+      },
+      {
+        "kategori": "Kurikulum STEM Tech",
+        "judul": "Coding & Robotika IoT",
+        "deskripsi": "Pengenalan logika komputasional, mikrokontroler Arduino pemula, sensor cerdas IoT, dan dasar otomasi mekanik untuk melatih logika rekayasa.",
+        "ikon": "memory",
+        "catatan": "Kurikulum STEM Tech",
+        "warna": "primary-fixed"
+      },
+      {
+        "kategori": "Immersion Program",
+        "judul": "English Debate Club",
+        "deskripsi": "English conversation interaktif, pembiasaan public speaking, dan klub debat kompetitif bersiap mengikuti kejuaraan antarsekolah daerah maupun nasional.",
+        "ikon": "forum",
+        "catatan": "Immersion Program",
+        "warna": "tertiary"
+      }
+    ],
+    "kurikulum": [
+      {
+        "kategori": "Muatan Lokal Inti",
+        "judul": "Komputer & Mikrokontroler",
+        "deskripsi": "Siswa dibekali dasar pemrograman visual, logika algoritma, dan perakitan sensor IoT sederhana menggunakan kit Arduino/ESP32 di laboratorium komputer modern.",
+        "ikon": "memory",
+        "catatan_label": "Fokus:",
+        "catatan": "Logika Pemrograman & Robotika",
+        "warna": "secondary"
+      },
+      {
+        "kategori": "Global Competence",
+        "judul": "English Immersion & Debat",
+        "deskripsi": "Penggunaan bahasa Inggris aktif tematik dalam forum mingguan (English Day), public speaking, serta pembiasaan debat remaja untuk mengasah percaya diri internasional.",
+        "ikon": "forum",
+        "catatan_label": "Format:",
+        "catatan": "Parliamentary Youth Debate",
+        "warna": "primary"
+      },
+      {
+        "kategori": "Prestasi Unggulan",
+        "judul": "Klinik OSN Sains & Matematika",
+        "deskripsi": "Pendampingan intensif bagi siswa bertalenta dalam bidang IPA (Fisika-Biologi), Matematika, dan IPS untuk persiapan kompetisi sains kabupaten hingga nasional.",
+        "ikon": "emoji_events",
+        "catatan_label": "Mentor:",
+        "catatan": "Berpengalaman Juara OSN",
+        "warna": "tertiary"
+      },
+      {
+        "kategori": "Fondasi Karakter",
+        "judul": "Budi Pekerti & Nilai Kristiani",
+        "deskripsi": "Pendidikan karakter holistik yang meresapi kasih, kejujuran akademis, keteladanan, serta etika kesantunan sosial terhadap sesama dan lingkungan hidup.",
+        "ikon": "volunteer_activism",
+        "catatan_label": "Kegiatan:",
+        "catatan": "Chapel Remaja & Bakti Lingkungan",
+        "warna": "secondary"
+      },
+      {
+        "kategori": "Projek Penguatan Profil Pelajar Pancasila (P5)",
+        "judul": "Gelar Karya & Pameran Eksplorasi Fase D",
+        "deskripsi": "Setiap akhir semester ganjil dan genap, murid SMP menyelenggarakan Gelar Karya terbuka yang melibatkan presentasi riset mandiri, inovasi pengolahan limbah ramah lingkungan di Deli Serdang, serta pentas seni budaya nusantara.",
+        "ikon": "campaign",
+        "catatan_label": "Tema: Kearifan Lokal Deli Serdang • Rekayasa & Teknologi",
+        "catatan": "Gaya Hidup Berkelanjutan",
+        "warna": "primary"
+      }
+    ]
+  },
+  "fase": [
+    {
+      "kode": "7",
+      "nama": "Kelas VII (Fase D Awal)",
+      "deskripsi": "Adaptasi transisi dari SD, pembiasaan riset dan literasi digital, serta orientasi minat bakat melalui ekstrakurikuler.",
+      "warna": "secondary"
+    },
+    {
+      "kode": "9",
+      "nama": "Kelas VIII - IX (Fase D Lanjut)",
+      "deskripsi": "Penguatan proyek P5, pembinaan olimpiade, kepemimpinan OSIS & MPK, dan kesiapan melangkah ke jenjang SMA.",
+      "warna": "primary"
+    }
+  ],
+  "jadwal_operasional": [
+    {
+      "kode": "7-9",
+      "judul": "Kurikuler Reguler Kelas VII - IX",
+      "subjudul": "Ibadah pagi pukul 07.15 WIB tepat",
+      "hari": "Senin - Jumat",
+      "warna": "tertiary",
+      "waktu": [
+        {
+          "label": "Jam Masuk - Kepulangan",
+          "jam": "07.15 – 14.15"
+        }
+      ],
+      "poin": [
+        "Kehadiran di gerbang sekolah maksimal 07.05 WIB.",
+        "Renungan firman Tuhan 15 menit di kelas sebelum kegiatan akademik.",
+        "Presensi kartu pintar siswa terkirim otomatis ke WhatsApp wali murid."
+      ],
+      "catatan": null
+    },
+    {
+      "kode": "EK",
+      "judul": "Ekstrakurikuler & Pramuka",
+      "subjudul": "Pengembangan potensi diri",
+      "hari": "Senin - Sabtu",
+      "warna": "secondary",
+      "waktu": [
+        {
+          "label": "Ekskul Sore (Senin - Jumat)",
+          "jam": "14.45 – 16.30"
+        },
+        {
+          "label": "Pramuka (Sabtu)",
+          "jam": "07.30 – 11.00"
+        }
+      ],
+      "poin": [
+        "Robotika, OSN, debat, paduan suara, basket & futsal sesuai jadwal klub.",
+        "Pramuka Penggalang wajib bagi seluruh siswa.",
+        "Pendampingan pembina bersertifikasi di setiap klub."
+      ],
+      "catatan": "Jam selesai Pramuka hari Sabtu menunggu konfirmasi sekolah."
+    }
+  ],
+  "jadwal_harian": [
+    {
+      "jam": "07.15",
+      "judul": "Ibadah Pagi",
+      "deskripsi": "Pujian bersama, doa syafaat, serta renungan aplikatif nilai keteladanan kristiani.",
+      "lokasi": "Ruang Kelas",
+      "ikon": "church"
+    },
+    {
+      "jam": "07.30",
+      "judul": "Blok Pagi",
+      "deskripsi": "Pembelajaran materi inti (Matematika, Bahasa Inggris, Bahasa Indonesia) saat energi prima.",
+      "lokasi": "Ruang Kelas",
+      "ikon": "menu_book"
+    },
+    {
+      "jam": "10.00",
+      "judul": "Makan Sehat",
+      "deskripsi": "Istirahat nutrisi di kantin higienis, sosialisasi teman sebaya, dan relaksasi mandiri.",
+      "lokasi": "Kantin Cashless",
+      "ikon": "restaurant",
+      "sorot": true
+    },
+    {
+      "jam": "11.00",
+      "judul": "Lab & Riset",
+      "deskripsi": "Praktik sains, komputasi informatika, dan diskusi kelompok berbasis pemecahan masalah.",
+      "lokasi": "Lab IPA & Komputer",
+      "ikon": "science"
+    },
+    {
+      "jam": "14.45",
+      "judul": "Ekskul Sore",
+      "deskripsi": "Eksplorasi minat robotika, musik, olahraga prestasi, dan pembinaan olimpiade.",
+      "lokasi": "Aula & Lapangan",
+      "ikon": "sports_basketball"
+    }
+  ],
+  "fasilitas": [
+    {
+      "nama": "Lab IPA Terintegrasi",
+      "deskripsi": "Mengakomodasi praktikum Fisika, Biologi, dan Kimia dasar. Dilengkapi mikroskop binokuler beresolusi tinggi, lemari asam, serta sensor data logger digital.",
+      "ikon": "science",
+      "keterangan_1": "Kapasitas: 36 Siswa",
+      "keterangan_2": "Standard BAN-S/M"
+    },
+    {
+      "nama": "Lab Robotika, Komputer & IoT",
+      "deskripsi": "30 unit PC Intel Core i7 berlayar resolusi tinggi, modul Arduino & ESP32, perlengkapan sensor IoT, dan 2 unit 3D printer untuk prototipe mekanik siswa.",
+      "ikon": "memory",
+      "keterangan_1": "High-speed Fiber LAN",
+      "keterangan_2": "Makerspace SMP",
+      "ikon_keterangan": "precision_manufacturing",
+      "warna": "tertiary"
+    },
+    {
+      "nama": "Studio Musik & Band Rohani",
+      "deskripsi": "Peredam suara akustik profesional, dilengkapi keyboard Roland, drum set akustik Yamaha, amplifier, instrumen senar, dan workstation rekaman audio.",
+      "ikon": "music_note",
+      "keterangan_1": "Soundproof Room",
+      "keterangan_2": "Ensembel & Choir"
+    },
+    {
+      "nama": "Lapangan Olahraga Tertutup",
+      "deskripsi": "Hall serbaguna berlantai vinyl cushion berstandar kompetisi nasional. Bebas kendala cuaca untuk basket, futsal, bulutangkis, dan upacara gabungan.",
+      "ikon": "sports_basketball",
+      "keterangan_1": "Tribun 400 Penonton",
+      "keterangan_2": "Lantai Shock-Absorbing",
+      "ikon_keterangan": "check",
+      "warna": "secondary"
+    },
+    {
+      "nama": "Ruang Bimbingan Konseling Remaja",
+      "deskripsi": "Area privat yang tenang dan bersahabat. Didedikasikan untuk konsultasi psikologis, pendampingan transisi pubertas remaja, dan pemetaan bakat minat karir.",
+      "ikon": "psychology",
+      "keterangan_1": "Konselor Tersertifikasi",
+      "keterangan_2": "100% Konfidensial",
+      "ikon_keterangan": "lock",
+      "warna": "tertiary"
+    },
+    {
+      "nama": "Kantin Bersih & Transaksi Digital",
+      "deskripsi": "Penyeliaan menu gizi terkurasi bebas MSG berlebih. Transaksi cashless menggunakan Kartu Pelajar Methodist RFID yang dapat dimonitor saldonya oleh orang tua.",
+      "ikon": "nutrition",
+      "keterangan_1": "Sertifikasi Dinkes",
+      "keterangan_2": "Cashless Smartcard"
+    }
+  ],
+  "ekstrakurikuler": [
+    {
+      "nama": "Robotika & Coding IoT",
+      "kategori": "STEM & Rekayasa",
+      "deskripsi": "Eksplorasi sensor cerdas, algoritma kontrol C++, mikrokontroler Arduino, hingga perakitan line-follower dan mini automation system.",
+      "ikon": "smart_toy",
+      "peserta": "Kelas 7 – 9",
+      "hari": "Senin",
+      "jam": "14.45 WIB",
+      "warna": "tertiary"
+    },
+    {
+      "nama": "Klub OSN IPA & Matematika",
+      "kategori": "Prestasi Akademik",
+      "deskripsi": "Pembinaan intensif persiapan Olimpiade Sains Nasional (OSN) jenjang SMP bidang Matematika terapan, Fisika lanjutan, dan Biologi molekuler.",
+      "ikon": "calculate",
+      "peserta": "Siswa Terpilih",
+      "hari": "Selasa",
+      "jam": "14.45 WIB",
+      "warna": "secondary"
+    },
+    {
+      "nama": "English Club & Debate",
+      "kategori": "Bahasa & Retorika",
+      "deskripsi": "Melatih public speaking, storytelling, simulasi Model United Nations (MUN) junior, serta kejuaraan debat kompetitif gaya Asian Parliamentary.",
+      "ikon": "forum",
+      "peserta": "Kelas 7 – 9",
+      "hari": "Rabu",
+      "jam": "14.45 WIB",
+      "warna": "primary"
+    },
+    {
+      "nama": "Youth Choir & Band Rohani",
+      "kategori": "Seni & Liturgi",
+      "deskripsi": "Pelatihan vokal paduan suara 4 suara (SATB), pelatihan instrumen kontemporer gerejawi, serta pengisian liturgi kebaktian dan konser tahunan.",
+      "ikon": "music_note",
+      "peserta": "Kelas 7 – 9",
+      "hari": "Kamis",
+      "jam": "14.45 WIB",
+      "warna": "tertiary"
+    },
+    {
+      "nama": "Klub Basket & Futsal",
+      "kategori": "Olahraga Prestasi",
+      "deskripsi": "Pengasahan stamina atletis, fundamental dribbling & shooting, formasi taktik tim, dan uji tanding reguler di gelanggang tertutup sekolah.",
+      "ikon": "sports_basketball",
+      "peserta": "Kelas 7 – 9",
+      "hari": "Jumat",
+      "jam": "14.45 WIB",
+      "warna": "secondary"
+    },
+    {
+      "nama": "Pramuka Penggalang",
+      "kategori": "Kepemimpinan Lapangan (Wajib)",
+      "deskripsi": "Pendidikan kepemimpinan lapangan, sandi, tali-temali, pertolongan pertama (P3K), kesiapsiagaan bencana, dan kemah bakti sosial tahunan.",
+      "ikon": "explore",
+      "peserta": "Seluruh Siswa SMP",
+      "hari": "Sabtu",
+      "jam": "07.30 WIB",
+      "warna": "primary",
+      "wajib": true
+    }
+  ],
+  "agenda": [
+    {
+      "tanggal": "2025-10-24",
+      "judul": "Pameran Karya Inovasi Remaja (Methodist Youth Innova)",
+      "kategori": "Expo Sains & Seni",
+      "ikon": "science",
+      "deskripsi": "Pameran hasil proyek sains, rekayasa robotik, software sederhana, dan instalasi seni ramah lingkungan buatan siswa kelas VII-IX di hadapan orang tua dan publik.",
+      "lokasi": "Auditorium Methodist",
+      "warna": "primary"
+    },
+    {
+      "tanggal": "2026-02-12",
+      "judul": "Retret Rohani Siswa Kelas IX di Sibolangit",
+      "kategori": "Pembinaan Rohani",
+      "ikon": "favorite",
+      "deskripsi": "Kegiatan 3 hari 2 malam pembekalan spiritual, rekonsiliasi keluarga, peneguhan karakter, dan kesiapan mental menghadapi transisi menuju jenjang SMA.",
+      "lokasi": "Sibolangit Camp",
+      "warna": "secondary"
+    },
+    {
+      "tanggal": "2026-05-08",
+      "judul": "Methodist Junior Sports & Art Festival (Porseni)",
+      "kategori": "Pekan Olahraga & Seni",
+      "ikon": "sports_soccer",
+      "deskripsi": "Kompetisi antarkelas cabang basket, futsal, catur, solo vocal, dan storytelling bahasa Inggris guna menjaring bibit unggul perwakilan kejuaraan luar sekolah.",
+      "lokasi": "Gelanggang SMP",
+      "warna": "tertiary"
+    }
+  ],
+  "rekap_prestasi": [
+    {
+      "kategori": "Olimpiade Sains & Robotika",
+      "jumlah": 20,
+      "periode": "3 tahun terakhir",
+      "warna": "primary"
+    },
+    {
+      "kategori": "Paduan Suara & Debat Bahasa Inggris",
+      "jumlah": 14,
+      "periode": "3 tahun terakhir",
+      "warna": "secondary"
+    },
+    {
+      "kategori": "Basket, Futsal & Porseni",
+      "jumlah": 11,
+      "periode": "3 tahun terakhir",
+      "warna": "tertiary"
+    }
+  ],
+  "prestasi": [
+    {
+      "judul": "Juara 1 OSN IPA Terpadu Kab. Deli Serdang",
+      "peraih": "Daniel Kevin Simanjuntak (Kelas VIII)",
+      "tingkat": "kabupaten",
+      "kategori": "Olimpiade Sains & Robotika",
+      "tahun_ajaran": "2024/2025",
+      "sorot": true
+    },
+    {
+      "judul": "Medali Perak National Young Roboticist Award",
+      "peraih": "Tim SMP Methodist (Kategori Line Tracking IoT Robot)",
+      "tingkat": "nasional",
+      "kategori": "Olimpiade Sains & Robotika",
+      "tahun_ajaran": "2024/2025"
+    },
+    {
+      "judul": "Juara Umum Paduan Suara Remaja Prov. Sumut",
+      "peraih": "Methodist Youth Choir (Kategori Akapela Rohani)",
+      "tingkat": "provinsi",
+      "kategori": "Paduan Suara & Debat Bahasa Inggris",
+      "tahun_ajaran": "2024/2025"
+    },
+    {
+      "judul": "Juara 2 English Junior Debate Cup 2024",
+      "peraih": "Tim Debat SMP Methodist",
+      "tingkat": "provinsi",
+      "kategori": "Paduan Suara & Debat Bahasa Inggris",
+      "tahun_ajaran": "2024/2025"
+    }
+  ],
+  "testimoni": [
+    {
+      "nama": "Hendra Silalahi, S.T.",
+      "peran": "Orang Tua dari Michael Silalahi (Kelas 8 Unggulan)",
+      "inisial": "H",
+      "warna": "primary",
+      "isi": "Kami sempat khawatir saat anak kami memasuki usia remaja awal. Namun guru-guru di SMP Methodist begitu telaten dan sabar membimbing. Kepercayaan dirinya melejit sejak dipercaya mengikuti olimpiade sains dan paduan suara."
+    },
+    {
+      "nama": "dr. Ester Natalia Purba",
+      "peran": "Orang Tua dari Gracia Manurung (Kelas 9)",
+      "inisial": "E",
+      "warna": "secondary",
+      "isi": "Pendekatan pembelajaran proyek benar-benar membuat putri kami aktif berpikir solutif. Selain itu, penanaman nilai Chapel Jumat pagi membentuk sikap sopan dan hormat kepada orang tua di rumah secara nyata."
+    }
+  ],
+  "galeri": [
+    {
+      "judul": "Pameran Inovasi Sains & Teknologi",
+      "kategori": "Akademik",
+      "deskripsi": "Ajang semesteran showcase hasil riset eksperimental dan robotika Arduino siswa kelas 7-9.",
+      "warna": "secondary"
+    },
+    {
+      "judul": "Ibadah Chapel Remaja Jumat Pagi",
+      "kategori": "Rohani",
+      "deskripsi": "Pembinaan kerohanian rutin mendalam, penanaman empati sosial, dan refleksi firman Tuhan.",
+      "warna": "primary"
+    },
+    {
+      "judul": "Kompetisi Futsal & Basket",
+      "kategori": "Sportivitas",
+      "deskripsi": "Pengasahan sportivitas, daya juang tim, serta kebugaran fisik melalui kompetisi antar pelajar berkala.",
+      "warna": "tertiary"
+    },
+    {
+      "judul": "Paduan Suara Remaja Kasih",
+      "kategori": "Seni Suara",
+      "deskripsi": "Pembentukan kepekaan estetika musikal dan harmoni suara yang kerap mengisi festival gerejawi & daerah.",
+      "warna": "secondary"
+    }
+  ],
+  "ppdb": {
+    "jalur": [
+      {
+        "kode": "prestasi",
+        "label": "Kuota 15 Kursi",
+        "nama": "Prestasi Akademik & OSN/FLS2N",
+        "deskripsi": "Dikhususkan bagi lulusan SD/MI peraih peringkat 1-3 umum atau pemenang kompetisi sains, matematika, bahasa, seni, dan olahraga tingkat kab/kota/nasional.",
+        "ikon": "emoji_events",
+        "warna": "secondary",
+        "kuota": 15,
+        "poin": [
+          "**Bebas Uang Sarana s/d 100%**",
+          "Subsidi potongan SPP bulanan"
+        ],
+        "catatan_label": "Terisi:",
+        "catatan": "12 dari 15 kursi"
+      },
+      {
+        "kode": "afiliasi",
+        "label": "Penerusan Internal",
+        "nama": "Afiliasi Penerusan SD Methodist",
+        "deskripsi": "Program kemudahan kontinuitas kurikulum bagi lulusan SD Perguruan Methodist Lubuk Pakam & jejaring Methodist terintegrasi.",
+        "ikon": "school",
+        "warna": "primary",
+        "kuota": 65,
+        "poin": [
+          "Otomatis diterima tanpa tes tulis",
+          "Potongan Uang Pangkal 20% alumni SD"
+        ],
+        "catatan_label": "Terisi:",
+        "catatan": "42 dari 65 kursi"
+      },
+      {
+        "kode": "reguler",
+        "label": "Kelas 7 & Siswa Mutasi",
+        "nama": "Reguler & Mutasi (Kelas 7, 8)",
+        "deskripsi": "Terbuka untuk lulusan sekolah umum/swasta serta siswa pindahan kelas VII dan VIII yang ingin bergabung ke SMP Methodist di pertengahan/awal semester.",
+        "ikon": "diversity_3",
+        "warna": "aksen",
+        "kuota": 40,
+        "poin": [
+          "Pemetaan Matematika & Logika",
+          "Wawancara Psikososial & Orang Tua"
+        ],
+        "catatan_label": "Terisi:",
+        "catatan": "16 dari 40 kursi"
+      }
+    ],
+    "gelombang": [
+      {
+        "nama": "Early Bird (Prioritas)",
+        "mulai": "2025-01-01",
+        "selesai": "2025-02-28",
+        "keterangan": "Diskon Formulir 50% • Gratis placement test diagnostik minat bakat",
+        "warna": "primary"
+      },
+      {
+        "nama": "Gelombang I (Reguler & Mutasi)",
+        "mulai": "2025-03-01",
+        "selesai": "2025-04-30",
+        "keterangan": "Ujian tertulis pemetaan: setiap Sabtu pekan ke-2 & ke-4",
+        "warna": "secondary"
+      },
+      {
+        "nama": "Gelombang II (Penutupan Kuota)",
+        "mulai": "2025-05-02",
+        "selesai": "2025-07-10",
+        "keterangan": "Ditutup sewaktu-waktu jika kapasitas 120 siswa terpenuhi",
+        "warna": "netral"
+      }
+    ],
+    "biaya": [
+      {
+        "komponen": "Formulir Pendaftaran",
+        "deskripsi": "Dibayar saat pengembalian berkas fisik/online",
+        "nominal": 150000,
+        "satuan": "Satu kali bayar",
+        "ikon": "receipt_long",
+        "rincian": []
+      },
+      {
+        "komponen": "Uang Sarana Gedung (UP)",
+        "deskripsi": "Fasilitas pendingin udara, laboratorium komputasi AI, serta pembinaan ekstrakurikuler komprehensif (Rp 4.500.000)",
+        "nominal": 4500000,
+        "ikon": "apartment",
+        "label_rincian": "Cicilan 3x",
+        "rincian": [
+          {
+            "label": "Cicilan I",
+            "nilai": "Juli 2025"
+          },
+          {
+            "label": "Cicilan II",
+            "nilai": "September 2025"
+          },
+          {
+            "label": "Cicilan III",
+            "nilai": "November 2025"
+          }
+        ]
+      },
+      {
+        "komponen": "SPP / Iuran Komite Bulanan",
+        "deskripsi": "Sudah termasuk laboratorium, wifi & ekstrakurikuler wajib",
+        "nominal": 420000,
+        "satuan": "Per bulan",
+        "ikon": "calendar_month",
+        "rincian": [
+          {
+            "ikon": "family_restroom",
+            "teks": "Potongan SPP 10% bagi saudara kandung aktif di Methodist"
+          }
+        ]
+      },
+      {
+        "komponen": "Seragam & Atribut Lengkap",
+        "deskripsi": "4 Stel (Putih-Biru, Batik Methodist, Pramuka, Olahraga)",
+        "nominal": 750000,
+        "satuan": "Satu kali bayar",
+        "ikon": "checkroom",
+        "rincian": []
+      }
+    ],
+    "syarat": [
+      {
+        "nama": "Surat Keterangan Lulus (SKL) / Ijazah SD",
+        "keterangan": "1 lembar legalisir asli atau SKL sementara dari kepala sekolah asal.",
+        "ikon": "description"
+      },
+      {
+        "nama": "Fotokopi Rapor Kelas 4, 5, dan 6",
+        "keterangan": "Halaman identitas dan nilai semester ganjil-genap terlegalisir.",
+        "ikon": "history_edu"
+      },
+      {
+        "nama": "Kartu Keluarga (KK) & Akta Kelahiran",
+        "keterangan": "2 lembar fotokopi yang jelas dan terbaca barcode Disdukcapil.",
+        "ikon": "family_restroom"
+      },
+      {
+        "nama": "Pasfoto Calon Siswa Ukuran 3x4 (4 Lembar)",
+        "keterangan": "Latar belakang merah/biru berseragam sekolah asal.",
+        "ikon": "photo_camera_front"
+      },
+      {
+        "nama": "Sertifikat / Piagam Prestasi",
+        "keterangan": "**Bagi Jalur Prestasi:** tingkat kecamatan, kabupaten, provinsi, atau nasional.",
+        "ikon": "military_tech",
+        "khusus": true,
+        "wajib": false
+      }
+    ]
+  },
+  "konten": {
+    "ringkasan": {
+      "matriks_label": "SMP (Kelas 7-9)",
+      "kartu": {
+        "label": "SMP Unggulan",
+        "ikon": "psychology",
+        "tagline": "Fase D (Kelas 7 - 9) • Junior High",
+        "poin": [
+          "Arduino & IoT Project",
+          "Bilingual Debate Forum",
+          "Integrated Science Lab"
+        ]
+      },
+      "sorotan": {
+        "lencana": "Inovasi & Eksplorasi (SMP)",
+        "lencana_ikon": "biotech",
+        "judul": "Fase Eksplorasi: Dari Pengetahuan Menuju Penerapan Nyata",
+        "deskripsi": "Jenjang SMP Methodist Lubuk Pakam mendampingi masa transisi remaja dengan kurikulum merdeka yang diperkaya Project-Based Learning (PjBL). Laboratorium sains modern dan ekstrakurikuler robotika memberi ruang leluasa bagi siswa untuk merancang inovasi dan mengasah kemampuan berdebat.",
+        "fitur": [
+          {
+            "ikon": "memory",
+            "judul": "Robotics & IoT Lab",
+            "isi": "Pelatihan mikrokontroler dan otomasi untuk kompetisi sains nasional."
+          },
+          {
+            "ikon": "forum",
+            "judul": "Debate & Public Speaking",
+            "isi": "Membangun retorika, ketangkasan nalar, dan kemahiran berbicara di depan publik."
+          }
+        ],
+        "tombol": "Daftar SMP Methodist",
+        "kartu_ikon": "emoji_events",
+        "kartu_judul": "Juara OSN & FLS2N",
+        "kartu_isi": "Tingkat kabupaten dan provinsi"
+      }
+    },
+    "home": {
+      "hero": {
+        "lencana": "Sekolah Ramah Anak • Kurikulum Merdeka Fase D",
+        "judul_1": "Menempa ",
+        "judul_aksen": "Intelektualitas Remaja",
+        "judul_2": ", Daya Kritis, dan Kepedulian Moral Kristiani",
+        "deskripsi": "**SMP Methodist Lubuk Pakam** mendampingi fase transisi krusial peserta didik melalui ekosistem akademik saintifik berbasis proyek, penguatan literasi digital, serta fondasi spiritual yang tangguh untuk menghasilkan generasi berprestasi dan berempati tinggi.",
+        "tombol_daftar": "Daftar PPDB SMP",
+        "tombol_kurikulum": "Jelajahi Profil",
+        "avatar": [
+          "SMP",
+          "LP",
+          "A"
+        ],
+        "bukti_judul": "Terakreditasi A",
+        "bukti_isi": "Skor 96 (Unggul BAN-S/M)",
+        "foto": [
+          {
+            "label": "Lab IPA Terintegrasi",
+            "ikon": "science",
+            "foto": null
+          },
+          {
+            "label": "Robotika & IoT",
+            "ikon": "memory",
+            "foto": null
+          }
+        ],
+        "kartu": {
+          "ikon": "workspace_premium",
+          "judul": "Terakreditasi A",
+          "isi": "Skor 96 (Unggul BAN-S/M)"
+        }
+      },
+      "sambutan": {
+        "label": "Filosofi: Faith, Integrity, Curiosity",
+        "judul": "“Masa SMP adalah masa transisi krusial di mana rasa ingin tahu remaja harus disalurkan ke arah riset, inovasi, dan kematangan karakter Kristiani.”",
+        "masa_bakti": "Pengabdi Pendidikan Karakter Remaja Sejak 2008",
+        "paragraf": [
+          "Kami mendidik anak-anak bukan sekadar untuk menghafal formula, melainkan untuk memahami cara kerja dunia di sekeliling mereka dengan bijak. Di bawah terang iman Kristiani, kami membimbing siswa agar menjadi pribadi yang berintegritas, berani bertanya, gemar menyelesaikan persoalan lingkungan Deli Serdang, serta siap melangkah mantap menuju jenjang pendidikan menengah atas dengan rasa percaya diri penuh."
+        ],
+        "program_ikon": "schedule",
+        "program_judul": "Distribusi Waktu Belajar Fase D",
+        "program_isi": "45% akademik & sains, 25% karakter & chapel, 20% proyek IoT, 10% minat bakat",
+        "tautan": "Baca Profil Lengkap SMP"
+      },
+      "sorotan": {
+        "label": "Fokus Akademik Fase D",
+        "judul": "Sorotan Pembelajaran Abad 21 SMP",
+        "deskripsi": "Kurikulum yang mengintegrasikan kecakapan teknologi, metode inkuiri empiris, dan kemampuan komunikasi global sejak kelas 7."
+      },
+      "galeri": {
+        "label": "Aktivitas & Ekspresi",
+        "judul": "Galeri Dinamika Siswa SMP",
+        "deskripsi": "Keseimbangan intelektual, moral, dan kreativitas siswa SMP Methodist Lubuk Pakam.",
+        "tautan": "Lihat Semua Kegiatan SMP"
+      },
+      "testimoni": {
+        "label": "Suara Komunitas Keluarga",
+        "judul": "Testimoni Orang Tua Siswa SMP",
+        "deskripsi": "Pengalaman langsung orang tua mendampingi transformasi kepribadian putra-putri mereka di SMP Methodist Lubuk Pakam."
+      },
+      "cta": {
+        "lencana": "Penerimaan Peserta Didik Baru 2025/2026",
+        "judul": "Siap Mengantarkan Putra-Putri Anda Menuju Remaja Unggul di SMP Methodist?",
+        "deskripsi": "Dapatkan pendampingan personal, fasilitas lab sains lengkap, dan suasana belajar penuh kasih. Gelombang reguler kini terbuka dengan kuota terbatas 24 siswa per kelas.",
+        "poin": [
+          "Pendampingan Personal",
+          "Fasilitas Lab Sains Lengkap"
+        ],
+        "tombol_daftar": "Daftar Online PPDB",
+        "tombol_brosur": "Unduh Brosur (PDF)",
+        "tombol_wa": "WhatsApp Admisi"
+      }
+    },
+    "profil": {
+      "hero": {
+        "label": "Profil Unit SMP Methodist Lubuk Pakam",
+        "lencana": "Sekolah Ramah Anak",
+        "lencana_ikon": "child_care",
+        "deskripsi": "Membentuk generasi pembelajar remaja yang cerdas analitis, berkarakter Kristiani sejati, mandiri berkarya, dan adaptif terhadap transformasi sains teknologi global."
+      },
+      "kampus": {
+        "label": "Indeks Kinerja Satuan",
+        "judul": "Audit Mutu Pendidikan Berkelanjutan 2024",
+        "lencana": "Izin Operasional SK Disdik Deli Serdang",
+        "lencana_ikon": "verified",
+        "status": "Grade A (BAN-S/M)",
+        "foto": null
+      },
+      "sambutan": {
+        "lencana": "Sambutan & Refleksi Pimpinan",
+        "judul": "Mendampingi Transformasi Usia Remaja dengan Hikmat dan Kasih",
+        "kualifikasi": [
+          "Pendidik Bidang Kebahasaan",
+          "Kepala Unit SMP"
+        ],
+        "paragraf": [
+          "Salam sejahtera dalam kasih Kristus Yesus untuk seluruh orang tua, pemerhati pendidikan, dan tunas-tunas muda penerus bangsa.",
+          "Fase usia Sekolah Menengah Pertama (Fase D) merupakan periode transisi paling dinamis dalam kehidupan seorang anak. Mereka mulai menanyakan makna jati diri, merumuskan cara berpikir mandiri, serta mencari panutan dan ruang pembuktian. Di SMP Methodist Lubuk Pakam, kami tidak sekadar mengajarkan kurikulum berbasis angka di atas rapor.",
+          "Pendekatan kami adalah pendampingan terpadu: membentengi pikiran mereka dengan kecakapan literasi saintifik abad ke-21, melatih kecerdasan emosional melalui pergaulan yang sehat, dan menanamkan fondasi firman Tuhan agar hati nurani mereka tetap terarah di tengah derasnya arus disrupsi digital. Setiap anak disambut sebagai pribadi berharga yang memiliki panggilan hidup unik."
+        ]
+      },
+      "visi": {
+        "label": "Landasan Filosofis",
+        "judul": "Visi & Misi Strategis SMP",
+        "deskripsi": "Menyiapkan remaja melewati masa transformasi emosional dan intelektual dengan kurikulum berbasis nilai etika kristiani dan nalar kritis.",
+        "lencana": "Visi Institusi SMP",
+        "poin": [
+          "Rencana Induk Pengembangan SMP 2024–2029",
+          "Unggul IPTEK",
+          "Berakar Nilai Kristiani"
+        ]
+      },
+      "kurikulum": {
+        "label": "Struktur Pembelajaran",
+        "judul": "Kurikulum SMP Methodist Fase D Terapan",
+        "deskripsi": "Perpaduan harmonis antara Kurikulum Nasional Kemendikbudristek dan keunggulan muatan lokal Methodist.",
+        "lencana": "Kurikulum Merdeka Fase D"
+      },
+      "guru": {
+        "label": "Kualifikasi Pendidik",
+        "judul": "Jajaran Guru & Pendidik SMP",
+        "deskripsi": "Guru-guru profesional berijazah S1 & S2 yang berdedikasi memandu talenta intelektual dan emosional siswa."
+      },
+      "fase": {
+        "label": "Tahapan Kelas",
+        "judul": "Fase D: Masa Transisi Remaja yang Terarah",
+        "deskripsi": "Pendampingan siswa kelas VII hingga IX disesuaikan dengan kematangan intelektual dan emosional remaja.",
+        "foto_label": "Gelar Karya P5",
+        "foto_judul": "Fasilitas Ruang Kelas Interaktif Ber-AC & Smart Screen",
+        "foto_poin": [
+          "Kearifan Lokal Deli Serdang",
+          "Rekayasa & Teknologi",
+          "Gaya Hidup Berkelanjutan"
+        ],
+        "foto": null
+      },
+      "cta": {
+        "lencana": "Penerimaan Peserta Didik Baru (PPDB) 2025/2026 Dibuka",
+        "judul": "Bergabunglah Bersama Keluarga Besar SMP Methodist Lubuk Pakam",
+        "deskripsi": "Dapatkan potongan biaya formulir gelombang dini, fasilitas beasiswa prestasi akademik & non-akademik, serta pendampingan uji potensi siswa.",
+        "poin": [
+          "Diskon Formulir Gelombang Dini",
+          "Beasiswa Prestasi Akademik",
+          "Beasiswa Non-Akademik",
+          "Pendampingan Uji Potensi"
+        ],
+        "kartu_label": "Langkah Cepat Pendaftaran",
+        "kartu_judul": "Admisi Online & Informasi Biaya",
+        "kartu_isi": "Pilih jalur layanan pendaftaran yang paling sesuai dengan kebutuhan Bapak/Ibu:",
+        "tombol_daftar": "Daftar Online PPDB",
+        "tombol_brosur": "Unduh Brosur (PDF)",
+        "tombol_wa": "WhatsApp Admisi",
+        "pesan_wa": "Halo Panitia Admisi SMP Methodist Lubuk Pakam, saya ingin konsultasi pendaftaran",
+        "jam_layanan": "Jam Layanan Kantor: Senin - Jumat (07.30 - 15.30 WIB) & Sabtu (08.00 - 13.00 WIB)"
+      }
+    },
+    "informasi": {
+      "hero": {
+        "label": "Ritme & Kedisiplinan",
+        "judul": "Informasi Operasional & Fasilitas SMP Methodist",
+        "deskripsi": "Dirancang spesifik untuk kebutuhan eksplorasi remaja usia 12-15 tahun, memadukan keselamatan fisik, kenyamanan mental, dan perangkat riset mutakhir.",
+        "foto": null,
+        "kartu": {
+          "ikon": "contactless",
+          "judul": "Presensi Kartu Pintar",
+          "isi": "Notifikasi otomatis ke WhatsApp wali murid"
+        }
+      },
+      "jadwal": {
+        "label": "Ritme & Kedisiplinan",
+        "judul": "Jam Operasional & Jadwal Belajar",
+        "ringkas": "07.15 - 14.15 WIB (Senin - Jumat)",
+        "alur_judul": "Alur Pembiasaan Harian Siswa SMP",
+        "alur_deskripsi": "5 tahapan kunci dari ibadah pagi hingga ekstrakurikuler sore."
+      },
+      "fasilitas": {
+        "label": "Infrastruktur Modern",
+        "judul": "Fasilitas Khusus SMP Methodist",
+        "deskripsi": "Dirancang spesifik untuk kebutuhan eksplorasi remaja usia 12-15 tahun, memadukan keselamatan fisik, kenyamanan mental, dan perangkat riset mutakhir."
+      },
+      "ekstrakurikuler": {
+        "label": "Pengembangan Potensi Diri",
+        "judul": "Program Ekstrakurikuler Unggulan",
+        "deskripsi": "Jadwal pelaksanaan berkala setiap Senin s/d Sabtu.",
+        "tautan": "Lihat Agenda Tahunan"
+      },
+      "agenda": {
+        "label": "Kalender Inti",
+        "judul": "Agenda Tahunan Siswa"
+      },
+      "prestasi": {
+        "label": "Prestasi Terkini 2024 / 2025",
+        "judul": "Rekam Jejak Prestasi Siswa",
+        "deskripsi": "Lebih dari 45 trofi kejuaraan sepanjang 3 tahun terakhir:",
+        "satuan": "Trofi"
+      },
+      "cta": {
+        "lencana": "PPDB SMP Gelombang 2 Dibuka",
+        "judul": "Siapkan Pendidikan Remaja Anda di SMP Methodist",
+        "deskripsi": "Dapatkan diskon khusus uang formulir dan prioritas beasiswa bakat bagi pendaftar online awal. Konsultasikan jadwal observasi kelas dan tur lingkungan sekolah bersama staf admisi kami.",
+        "tombol_daftar": "Daftar Online",
+        "tombol_brosur": "Unduh Brosur SMP (PDF)",
+        "pesan_wa": "Halo Admisi SMP Methodist Lubuk Pakam, saya ingin tanya informasi pendaftaran SMP"
+      }
+    },
+    "ppdb": {
+      "hero": {
+        "lencana": "TAHUN AJARAN BARU 2025/2026",
+        "judul": "Penerimaan Peserta Didik Baru (PPDB) & Siswa Mutasi Kelas VII SMP Methodist Lubuk Pakam",
+        "slogan": "“Lulusan melanjutkan ke SMA Unggulan Nasional.”",
+        "deskripsi": "Membentuk generasi pembelajar yang berkarakter Kristiani, unggul dalam penguasaan sains digital, literasi bilingual, dan berdaya saing global di Deli Serdang.",
+        "foto": null,
+        "foto_label": "Kelas Interaktif",
+        "foto_judul": "Ruang Kelas Ber-AC & Smart Screen",
+        "kartu_judul": "Akreditasi A Unggul (BAN-S/M)",
+        "kartu_isi": "Lulusan ke SMA Unggulan Nasional"
+      },
+      "jalur": {
+        "label": "Pilihan Pintu Masuk",
+        "judul": "3 Jalur Pendaftaran Terbuka",
+        "deskripsi": "Pilihlah skema admisi yang sesuai dengan capaian akademik, latar belakang jenjang pendidikan dasar, atau perpindahan mutasi sekolah.",
+        "catatan": "Total Kuota Kelas VII: 120 Kursi"
+      },
+      "biaya": {
+        "label": "Transparansi Finansial",
+        "judul": "Rincian Biaya Admisi SMP Methodist",
+        "deskripsi": "Seluruh investasi pendidikan dikelola akuntabel untuk fasilitas pendingin udara, laboratorium komputasi AI, serta pembinaan ekstrakurikuler komprehensif.",
+        "jadwal_judul": "Jadwal Gelombang Admisi",
+        "jadwal_catatan": "Hari kerja kantor admisi: **Senin - Jumat (07.30 - 15.30 WIB), Sabtu (08.00 - 13.00 WIB)**."
+      },
+      "formulir": {
+        "judul": "Formulir Pendaftaran Calon Siswa SMP",
+        "deskripsi": "Langkah 1 dari 3: isi data calon siswa. Jenjang sudah terisi SMP Methodist Lubuk Pakam."
+      },
+      "dokumen": {
+        "judul": "Daftar Berkas Persyaratan",
+        "deskripsi": "Bisa diunggah online; berkas fisik diserahkan saat daftar ulang verifikasi akhir."
+      },
+      "keunggulan": {
+        "label": "Mengapa SMP Methodist?",
+        "judul": "Sains Digital & Karakter Kristiani",
+        "deskripsi": "Ekosistem akademik saintifik berbasis proyek, penguatan literasi digital, serta fondasi spiritual yang tangguh.",
+        "poin": [
+          "Lab Robotika & IoT",
+          "English Debate Club"
+        ]
+      },
+      "cta": {
+        "lencana": "Portal Utama",
+        "judul": "Daftarkan Putra-Putri Anda di SMP Methodist Sekarang",
+        "deskripsi": "Daftar online melalui PPDB pusat, unduh e-brochure biaya lengkap, atau hubungi layanan hotline admisi SMP.",
+        "tombol_daftar": "Daftar Online PPDB Pusat",
+        "tombol_brosur": "Unduh Brosur Biaya (PDF)",
+        "tombol_wa": "Hotline Admisi SMP",
+        "pesan_wa": "Halo Admisi SMP Methodist Lubuk Pakam, saya ingin konsultasi pendaftaran"
+      }
+    }
+  }
+}

@@ -52,7 +52,8 @@ class AuthController extends Controller
 
         RateLimiter::clear($kunci);
         $request->session()->regenerate();
-        Aktivitas::catat(Aktivitas::MASUK, 'Panel admin');
+        $request->user()->forceFill(['terakhir_masuk_at' => now()])->save();
+        Aktivitas::catat(Aktivitas::MASUK, 'Dasbor');
 
         return redirect()->intended(route('admin.dasbor'));
     }

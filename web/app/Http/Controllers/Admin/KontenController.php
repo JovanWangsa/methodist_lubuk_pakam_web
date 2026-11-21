@@ -4,6 +4,7 @@ namespace App\Http\Controllers\Admin;
 
 use App\Http\Controllers\Controller;
 use App\Models\KontenBlok;
+use App\Models\Unit;
 use App\Support\Aktivitas;
 use App\Support\EditorBlok;
 use App\Support\PengolahGambar;
@@ -17,11 +18,13 @@ use Illuminate\View\View;
  */
 class KontenController extends Controller
 {
-    public function index(string $grup): View
+    public function index(Request $request, string $grup): View
     {
         abort_unless(config("admin.grup.{$grup}"), 404);
 
-        $blok = collect(config('admin.blok'))->where('grup', $grup);
+        $blok = collect(config('admin.blok'))->where('grup', $grup)
+            ->filter(fn ($d, $kunci) => $this->boleh($request, $kunci, $d));
+        abort_if($blok->isEmpty(), 403);
 
         return view('admin.konten.index', [
             'grup' => $grup,
@@ -31,9 +34,10 @@ class KontenController extends Controller
         ]);
     }
 
-    public function edit(string $kunci): View
+    public function edit(Request $request, string $kunci): View
     {
         $definisi = $this->definisi($kunci);
+        abort_unless($this->boleh($request, $kunci, $definisi), 403);
 
         return view('admin.konten.edit', [
             'kunci' => $kunci,
@@ -46,6 +50,7 @@ class KontenController extends Controller
     public function update(Request $request, string $kunci): RedirectResponse
     {
         $definisi = $this->definisi($kunci);
+        abort_unless($this->boleh($request, $kunci, $definisi), 403);
 
         $request->validate([
             'data' => ['nullable', 'array'],
@@ -66,6 +71,24 @@ class KontenController extends Controller
         Aktivitas::catat(Aktivitas::UBAH, 'Konten: '.$definisi['judul'], $blok->id);
 
         return redirect()->route('admin.konten.edit', $kunci)->with('status', $definisi['judul'].' tersimpan.');
+    }
+
+    /**
+     * Blok halaman unit (unit.{kode}.*) boleh diubah pengelola semua unit, atau guru unit itu sendiri.
+     * Blok lain butuh izin konten.kelola.
+     *
+     * @param  array<string, mixed>  $definisi
+     */
+    private function boleh(Request $request, string $kunci, array $definisi): bool
+    {
+        $user = $request->user();
+        if (! isset($definisi['unit'])) {
+            return $definisi['grup'] === 'unit' ? $user->bisa('unit.kelola') : $user->bisa('konten.kelola');
+        }
+
+        $unitId = Unit::query()->where('kode', $definisi['unit'])->value('id');
+
+        return $user->bolehKelolaUnit($unitId);
     }
 
     /** @return array<string, mixed> */

@@ -13,17 +13,6 @@ class HalamanPublikTest extends TestCase
 
     protected bool $seed = true;
 
-    public function test_css_dan_js_dimuat_langsung_dari_public_tanpa_vite(): void
-    {
-        $this->assertFileExists(public_path('css/situs.css'));
-
-        $this->get('/beranda')
-            ->assertSee('/css/situs.css?v=', false)
-            ->assertSee('/js/app.js?v=', false)
-            ->assertSee('/js/beranda.js?v=', false)
-            ->assertDontSee('/build/', false);
-    }
-
     public function test_halaman_1_pembuka_sesuai_desain_stitch(): void
     {
         $this->get('/')
@@ -76,9 +65,7 @@ class HalamanPublikTest extends TestCase
 
     public function test_menu_yang_belum_dibangun_tidak_404(): void
     {
-        foreach (['/unit-pendidikan', '/daftar', '/e-learning'] as $url) {
-            $this->get($url)->assertOk()->assertSee('sedang dibangun');
-        }
+        $this->get('/e-learning')->assertOk()->assertSee('sedang dibangun');
     }
 
     public function test_nomor_whatsapp_dan_konten_diambil_dari_database(): void
@@ -111,7 +98,7 @@ class HalamanPublikTest extends TestCase
 
     public function test_banner_ppdb_sama_di_semua_halaman_kecuali_pembuka(): void
     {
-        foreach (['/beranda', '/sejarah', '/unit-pendidikan'] as $url) {
+        foreach (['/beranda', '/sejarah', '/unit-pendidikan', '/unit-pendidikan/sd', '/unit-pendidikan/sma/alumni'] as $url) {
             $this->get($url)
                 ->assertSee('Bergabunglah Bersama Keluarga Besar Methodist Lubuk Pakam')
                 ->assertDontSee('Jadilah Bagian dari Sejarah Keunggulan Kami')
@@ -130,6 +117,17 @@ class HalamanPublikTest extends TestCase
         foreach (['/', '/beranda', '/sejarah'] as $url) {
             $this->get($url)->assertSee('data-tombol-gulir', false);
         }
+    }
+
+    public function test_css_dan_js_dimuat_langsung_dari_public_tanpa_vite(): void
+    {
+        $this->assertFileExists(public_path('css/situs.css'));
+
+        $this->get('/beranda')
+            ->assertSee('/css/situs.css?v=', false)
+            ->assertSee('/js/app.js?v=', false)
+            ->assertSee('/js/beranda.js?v=', false)
+            ->assertDontSee('/build/', false);
     }
 
     public function test_halaman_tetap_jalan_saat_konten_dibaca_ulang_dari_cache_file(): void

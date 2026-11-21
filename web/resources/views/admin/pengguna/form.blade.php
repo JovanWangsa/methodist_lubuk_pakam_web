@@ -29,10 +29,20 @@
             <p class="a-bantuan">Peran dan status akun Anda sendiri tidak bisa diubah di sini.</p>
         @endif
     </div>
+    <div>
+        <label class="a-label" for="unit_id">Unit</label>
+        <select class="a-input" id="unit_id" name="unit_id">
+            <option value="">Semua unit (peran admin)</option>
+            @foreach (\App\Models\Unit::query()->orderBy('urutan')->get(['id', 'nama']) as $u)
+                <option value="{{ $u->id }}" @selected((string) old('unit_id', $pengguna->unit_id) === (string) $u->id)>{{ $u->nama }}</option>
+            @endforeach
+        </select>
+        <p class="a-bantuan">Wajib untuk Guru dan Siswa: mereka hanya melihat dan mengelola data unit ini.</p>
+    </div>
     <label class="flex items-center gap-2 font-body-md text-body-md">
         <input name="is_active" type="hidden" value="{{ $diriSendiri ? 1 : 0 }}">
         <input class="rounded border-outline-variant text-primary" name="is_active" type="checkbox" value="1" @checked(old('is_active', $pengguna->is_active)) @disabled($diriSendiri)>
-        Akun aktif (bisa masuk ke panel admin)
+        Akun aktif (bisa masuk ke dasbor)
     </label>
     <fieldset class="border-t border-surface-container pt-space-md space-y-space-md">
         <legend class="font-label-lg text-label-lg text-primary">{{ $baru ? 'Password' : 'Ganti password (kosongkan bila tidak diganti)' }}</legend>

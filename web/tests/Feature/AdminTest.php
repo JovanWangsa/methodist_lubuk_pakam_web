@@ -52,7 +52,7 @@ class AdminTest extends TestCase
     {
         $this->get('/admin')->assertRedirect(route('admin.login'));
         $this->get('/admin/slide')->assertRedirect(route('admin.login'));
-        $this->get('/admin/login')->assertOk()->assertSee('Masuk ke panel admin');
+        $this->get('/admin/login')->assertOk()->assertSee('Masuk ke dasbor sekolah');
     }
 
     public function test_login_berhasil_mencatat_aktivitas(): void

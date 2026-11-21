@@ -1,0 +1,644 @@
+diff a/docs/erd.dbml b/docs/erd.dbml	(rejected hunks)
+@@ -1,164 +1,549 @@
+-// ERD database methodist_lubuk_pakam_medan (15 tabel aplikasi).
++// ERD database methodist_lubuk_pakam_medan (38 tabel aplikasi), dibuat dari skema migrasi.
+ // Tempel isi file ini di https://dbdiagram.io untuk menggambar ERD Bab III.
+ 
+-Table users {
++Table settings {
++  id bigint [pk]
++  key varchar [unique, not null]
++  value text
++  created_at datetime
++  updated_at datetime
++}
++
++Table slides {
++  id bigint [pk]
++  lokasi varchar [not null]
++  unit_id bigint [ref: > units.id]
++  judul varchar
++  subjudul varchar
++  gambar varchar
++  alt varchar
++  atribut text
++  urutan integer [not null]
++  aktif tinyint(1) [not null]
++  created_at datetime
++  updated_at datetime
++}
++
++Table konten_blok {
++  id bigint [pk]
++  kunci varchar [unique, not null]
++  data text [not null]
++  created_at datetime
++  updated_at datetime
++}
++
++Table informasi_unit {
++  id bigint [pk]
++  unit_id bigint [not null, ref: > units.id]
++  judul varchar [not null]
++  slug varchar [unique, not null]
++  konten text [not null]
++  gambar varchar
++  published_at datetime
++  created_at datetime
++  updated_at datetime
++  deleted_at datetime
++}
++
++Table ppdb_orang_tua {
++  id bigint [pk]
++  pendaftar_id bigint [not null, ref: > ppdb_pendaftar.id]
++  hubungan varchar [not null]
++  nama varchar [not null]
++  alamat text
++  pekerjaan varchar
++  rentang_penghasilan varchar
++  no_hp varchar
++  created_at datetime
++  updated_at datetime
++}
++
++Table ppdb_dokumen {
++  id bigint [pk]
++  pendaftar_id bigint [not null, ref: > ppdb_pendaftar.id]
++  jenis varchar [not null]
++  path varchar [not null]
++  mime varchar [not null]
++  ukuran integer [not null]
++  created_at datetime
++  updated_at datetime
++}
++
++Table instagram_posts {
++  id bigint [pk]
++  ig_media_id varchar [unique, not null]
++  caption text
++  media_type varchar [not null]
++  gambar_lokal varchar
++  permalink varchar [not null]
++  posted_at datetime [not null]
++  created_at datetime
++  updated_at datetime
++}
++
++Table instagram_token {
+   id bigint [pk]
+-  name varchar
+-  email varchar [unique]
+-  password varchar
+-  role varchar [note: 'super_admin, admin_konten, admin_ppdb']
+-  is_active boolean
++  token text [not null]
++  expires_at datetime
++  refreshed_at datetime
++  created_at datetime
++  updated_at datetime
+ }
+ 
+ Table activity_logs {
+   id bigint [pk]
+   user_id bigint [ref: > users.id]
+-  aksi varchar
+-  objek varchar
++  aksi varchar [not null]
++  objek varchar [not null]
+   objek_id bigint
+   ip_address varchar
++  created_at datetime
++  updated_at datetime
+ }
+ 
+-Table settings {
++Table tahun_ajaran {
+   id bigint [pk]
+-  key varchar [unique]
+-  value text
++  nama varchar [unique, not null]
++  mulai date [not null]
++  selesai date [not null]
++  aktif tinyint(1) [not null]
++  created_at datetime
++  updated_at datetime
++}
++
++Table guru {
++  id bigint [pk]
++  unit_id bigint [not null, ref: > units.id]
++  nama varchar [not null]
++  jabatan varchar
++  foto varchar
++  urutan integer [not null]
++  created_at datetime
++  updated_at datetime
++  user_id bigint [ref: > users.id]
++  nuptk varchar
++  jenis_kelamin varchar
++  bidang varchar
++  label varchar
++  pendidikan varchar
++  pengalaman_tahun integer
++  bio text
++  email varchar
++  warna varchar [not null]
++  tampil tinyint(1) [not null]
+ }
+ 
+ Table units {
+   id bigint [pk]
+-  kode varchar [unique, note: 'tk, sd, smp, sma']
+-  nama varchar
+-  urutan tinyint
++  kode varchar [unique, not null]
++  nama varchar [not null]
++  urutan integer [not null]
+   deskripsi_singkat text
+   gambar varchar
+   npsn varchar
+   akreditasi varchar
+   alamat varchar
+   visi text
+-  misi text
+-  sambutan text
+-  nama_kepsek varchar
+-  foto_kepsek varchar
+-  kurikulum longtext
++  created_at datetime
++  updated_at datetime
++  nama_singkat varchar
++  jenjang varchar
++  label_jenjang varchar
++  rentang_usia varchar
++  nilai_akreditasi varchar
++  tahun_berdiri integer
++  telepon varchar
++  whatsapp varchar
++  email varchar
++  jam_operasional varchar
++  kuota_per_kelas integer
++  punya_halaman_alumni tinyint(1) [not null]
++  aktif tinyint(1) [not null]
++  kepala_guru_id bigint [ref: > guru.id]
+ }
+ 
+-Table slides {
++Table unit_misi {
+   id bigint [pk]
+-  lokasi varchar [note: 'pembuka, beranda, unit']
+-  unit_id bigint [ref: > units.id]
+-  judul varchar
+-  subjudul varchar
+-  gambar varchar [note: 'kosong = kotak abu-abu sampai foto asli diunggah']
+-  alt varchar
+-  atribut json [note: 'lencana dan gaya judul per slide (Hal. 2)']
+-  urutan smallint
+-  aktif boolean
++  unit_id bigint [not null, ref: > units.id]
++  judul varchar [not null]
++  deskripsi text [not null]
++  ikon varchar
++  catatan text
++  warna varchar [not null]
++  urutan integer [not null]
++  created_at datetime
++  updated_at datetime
+ }
+ 
+-Table konten_blok {
++Table unit_statistik {
+   id bigint [pk]
+-  kunci varchar [unique, note: 'misal beranda.kemitraan, sejarah.linimasa']
+-  data json [note: 'isi bagian halaman sesuai desain Stitch']
++  unit_id bigint [not null, ref: > units.id]
++  halaman varchar [not null]
++  nilai varchar [not null]
++  label varchar [not null]
++  keterangan varchar
++  ikon varchar
++  warna varchar [not null]
++  urutan integer [not null]
++  created_at datetime
++  updated_at datetime
+ }
+ 
++Table program_pembelajaran {
++  id bigint [pk]
++  unit_id bigint [not null, ref: > units.id]
++  jenis varchar [not null]
++  kategori varchar [not null]
++  judul varchar [not null]
++  deskripsi text [not null]
++  ikon varchar
++  catatan_label varchar
++  catatan varchar
++  warna varchar [not null]
++  urutan integer [not null]
++  created_at datetime
++  updated_at datetime
++}
+ 
++Table fase_pembelajaran {
++  id bigint [pk]
++  unit_id bigint [not null, ref: > units.id]
++  kode varchar [not null]
++  nama varchar [not null]
++  deskripsi text [not null]
++  warna varchar [not null]
++  urutan integer [not null]
++  created_at datetime
++  updated_at datetime
++}
+ 
++Table jadwal_operasional {
++  id bigint [pk]
++  unit_id bigint [not null, ref: > units.id]
++  kode varchar [not null]
++  judul varchar [not null]
++  subjudul varchar
++  hari varchar [not null]
++  waktu text [not null]
++  poin text
++  catatan varchar
++  warna varchar [not null]
++  urutan integer [not null]
++  created_at datetime
++  updated_at datetime
++}
+ 
+-Table ppdb_unit_info {
++Table jadwal_harian {
+   id bigint [pk]
+-  unit_id bigint [unique, ref: - units.id]
+-  syarat longtext
+-  jadwal longtext
+-  alur longtext
++  unit_id bigint [not null, ref: > units.id]
++  jam varchar [not null]
++  judul varchar [not null]
++  deskripsi text [not null]
++  lokasi varchar
++  ikon varchar
++  sorot tinyint(1) [not null]
++  urutan integer [not null]
++  created_at datetime
++  updated_at datetime
+ }
+ 
+-Table guru {
++Table fasilitas {
+   id bigint [pk]
+   unit_id bigint [ref: > units.id]
+-  nama varchar
+-  jabatan varchar
++  nama varchar [not null]
++  deskripsi text [not null]
++  ikon varchar
+   foto varchar
+-  urutan smallint
++  keterangan_1 varchar
++  keterangan_2 varchar
++  ikon_keterangan varchar
++  warna varchar [not null]
++  urutan integer [not null]
++  tampil tinyint(1) [not null]
++  created_at datetime
++  updated_at datetime
+ }
+ 
+-Table informasi_unit {
++Table ekstrakurikuler {
++  id bigint [pk]
++  unit_id bigint [not null, ref: > units.id]
++  pembina_guru_id bigint [ref: > guru.id]
++  nama varchar [not null]
++  kategori varchar [not null]
++  deskripsi text [not null]
++  ikon varchar
++  peserta varchar
++  hari varchar
++  jam varchar
++  wajib tinyint(1) [not null]
++  warna varchar [not null]
++  urutan integer [not null]
++  tampil tinyint(1) [not null]
++  created_at datetime
++  updated_at datetime
++}
++
++Table agenda {
+   id bigint [pk]
+   unit_id bigint [ref: > units.id]
+-  judul varchar
+-  slug varchar [unique]
+-  konten longtext
+-  gambar varchar
+-  published_at timestamp
+-  deleted_at timestamp
++  tanggal date [not null]
++  judul varchar [not null]
++  kategori varchar
++  ikon varchar
++  deskripsi text
++  lokasi varchar
++  warna varchar [not null]
++  tampil tinyint(1) [not null]
++  created_at datetime
++  updated_at datetime
+ }
+ 
+-Table alumni {
++Table prestasi {
+   id bigint [pk]
+-  nama varchar
+-  angkatan smallint
+-  kampus_pekerjaan varchar
++  unit_id bigint [not null, ref: > units.id]
++  judul varchar [not null]
++  peraih varchar
++  tingkat varchar
++  kategori varchar
++  tahun_ajaran varchar
++  tanggal date
++  sorot tinyint(1) [not null]
++  created_at datetime
++  updated_at datetime
++}
++
++Table rekap_prestasi {
++  id bigint [pk]
++  unit_id bigint [not null, ref: > units.id]
++  kategori varchar [not null]
++  jumlah integer [not null]
++  periode varchar
++  warna varchar [not null]
++  urutan integer [not null]
++  created_at datetime
++  updated_at datetime
++}
++
++Table testimoni {
++  id bigint [pk]
++  unit_id bigint [not null, ref: > units.id]
++  nama varchar [not null]
++  peran varchar [not null]
++  inisial varchar
++  isi text [not null]
++  rating integer [not null]
+   foto varchar
+-  testimoni text
++  warna varchar [not null]
++  urutan integer [not null]
++  tampil tinyint(1) [not null]
++  created_at datetime
++  updated_at datetime
++}
++
++Table galeri {
++  id bigint [pk]
++  unit_id bigint [not null, ref: > units.id]
++  judul varchar [not null]
++  kategori varchar [not null]
++  deskripsi varchar
++  foto varchar
++  warna varchar [not null]
++  urutan integer [not null]
++  tampil tinyint(1) [not null]
++  created_at datetime
++  updated_at datetime
++}
++
++Table kurikulum_dimensi {
++  id bigint [pk]
++  nama varchar [not null]
++  urutan integer [not null]
++  created_at datetime
++  updated_at datetime
++}
++
++Table kurikulum_capaian {
++  id bigint [pk]
++  dimensi_id bigint [not null, ref: > kurikulum_dimensi.id]
++  unit_id bigint [not null, ref: > units.id]
++  isi varchar [not null]
++  created_at datetime
++  updated_at datetime
++}
++
++Table ppdb_jalur {
++  id bigint [pk]
++  unit_id bigint [not null, ref: > units.id]
++  kode varchar [not null]
++  label varchar [not null]
++  nama varchar [not null]
++  deskripsi text [not null]
++  ikon varchar
++  poin text
++  catatan_label varchar
++  catatan varchar
++  kuota integer
++  warna varchar [not null]
++  urutan integer [not null]
++  aktif tinyint(1) [not null]
++  created_at datetime
++  updated_at datetime
++}
++
++Table ppdb_gelombang {
++  id bigint [pk]
++  unit_id bigint [not null, ref: > units.id]
++  tahun_ajaran_id bigint [ref: > tahun_ajaran.id]
++  nama varchar [not null]
++  mulai date [not null]
++  selesai date [not null]
++  keterangan varchar
++  warna varchar [not null]
++  urutan integer [not null]
++  created_at datetime
++  updated_at datetime
++}
++
++Table ppdb_biaya {
++  id bigint [pk]
++  unit_id bigint [not null, ref: > units.id]
++  tahun_ajaran_id bigint [ref: > tahun_ajaran.id]
++  komponen varchar [not null]
++  deskripsi varchar
++  nominal integer
++  satuan varchar
++  ikon varchar
++  rincian text
++  label_rincian varchar
++  urutan integer [not null]
++  created_at datetime
++  updated_at datetime
++}
++
++Table ppdb_syarat_dokumen {
++  id bigint [pk]
++  unit_id bigint [not null, ref: > units.id]
++  nama varchar [not null]
++  keterangan varchar
++  ikon varchar
++  wajib tinyint(1) [not null]
++  khusus tinyint(1) [not null]
++  urutan integer [not null]
++  created_at datetime
++  updated_at datetime
+ }
+ 
+ Table ppdb_pendaftar {
+   id bigint [pk]
+-  token uuid [unique]
++  token varchar [unique, not null]
+   no_pendaftaran varchar [unique]
+   unit_id bigint [ref: > units.id]
+-  email varchar
+-  nama_depan varchar
++  email varchar [not null]
++  nama_depan varchar [not null]
+   nama_belakang varchar
+-  tempat_lahir varchar
+-  tanggal_lahir date
+-  alamat text
+-  no_hp varchar
+-  golongan_darah varchar [note: 'A, B, AB, O']
+-  tinggi_cm smallint
+-  berat_kg smallint
+-  tinggal_bersama varchar [note: 'orang_tua, wali, lainnya']
++  tempat_lahir varchar [not null]
++  tanggal_lahir date [not null]
++  alamat text [not null]
++  no_hp varchar [not null]
++  golongan_darah varchar
++  tinggi_cm integer
++  berat_kg integer
++  tinggal_bersama varchar [not null]
+   tinggal_bersama_ket varchar
+-  naik_ke_kelas varchar [note: 'tk, sd, smp, sma']
++  naik_ke_kelas varchar [not null]
+   asal_sekolah varchar
+-  status varchar [note: 'draf, terkirim, diverifikasi, diterima, ditolak']
+-  submitted_at timestamp
+-  deleted_at timestamp
++  status varchar [not null]
++  submitted_at datetime
++  created_at datetime
++  updated_at datetime
++  deleted_at datetime
++  tahun_ajaran_id bigint [ref: > tahun_ajaran.id]
++  gelombang_id bigint [ref: > ppdb_gelombang.id]
++  jalur_id bigint [ref: > ppdb_jalur.id]
++  user_id bigint [ref: > users.id]
++  sumber varchar [not null]
++  langkah integer [not null]
++  catatan_admin text
++  diverifikasi_at datetime
+ }
+ 
+-Table ppdb_orang_tua {
++Table alumni {
+   id bigint [pk]
+-  pendaftar_id bigint [ref: > ppdb_pendaftar.id]
+-  hubungan varchar [note: 'ayah, ibu, wali']
+-  nama varchar
+-  alamat text
+-  pekerjaan varchar
+-  rentang_penghasilan varchar
++  nama varchar [not null]
++  angkatan integer [not null]
++  kampus_pekerjaan varchar
++  foto varchar
++  testimoni text
++  created_at datetime
++  updated_at datetime
++  unit_id bigint [ref: > units.id]
++  bidang varchar
++  ikon varchar
++  profesi varchar
++  pendidikan varchar
++  kota varchar
++  email varchar
+   no_hp varchar
++  bersedia_mentor tinyint(1) [not null]
++  langganan_buletin tinyint(1) [not null]
++  status varchar [not null]
++  sorot tinyint(1) [not null]
++  warna varchar [not null]
++  urutan integer [not null]
+ }
+ 
+-Table ppdb_dokumen {
++Table roles {
+   id bigint [pk]
+-  pendaftar_id bigint [ref: > ppdb_pendaftar.id]
+-  jenis varchar [note: 'kk, akta']
+-  path varchar
+-  mime varchar
+-  ukuran int
++  kode varchar [unique, not null]
++  nama varchar [not null]
++  deskripsi varchar
++  terbatas_unit tinyint(1) [not null]
++  created_at datetime
++  updated_at datetime
+ }
+ 
+-Table instagram_posts {
++Table permissions {
+   id bigint [pk]
+-  ig_media_id varchar [unique]
+-  caption text
+-  media_type varchar
+-  gambar_lokal varchar
+-  permalink varchar
+-  posted_at timestamp
++  kode varchar [unique, not null]
++  nama varchar [not null]
++  grup varchar [not null]
++  created_at datetime
++  updated_at datetime
+ }
+ 
+-Table instagram_token {
++Table permission_role {
++  role_id bigint [pk, ref: > roles.id]
++  permission_id bigint [pk, ref: > permissions.id]
++}
++
++Table users {
++  id bigint [pk]
++  name varchar [not null]
++  email varchar [unique, not null]
++  email_verified_at datetime
++  password varchar [not null]
++  role varchar [not null]
++  is_active tinyint(1) [not null]
++  remember_token varchar
++  created_at datetime
++  updated_at datetime
++  unit_id bigint [ref: > units.id]
++  terakhir_masuk_at datetime
++}
++
++Table pengumuman {
+   id bigint [pk]
+-  token text [note: 'terenkripsi dengan APP_KEY Laravel']
+-  expires_at timestamp
+-  refreshed_at timestamp
++  unit_id bigint [ref: > units.id]
++  user_id bigint [ref: > users.id]
++  judul varchar [not null]
++  isi text [not null]
++  sasaran varchar [not null]
++  penting tinyint(1) [not null]
++  terbit_at datetime
++  berakhir_at datetime
++  created_at datetime
++  updated_at datetime
+ }
++
++// users.role menyimpan kode peran (tanpa foreign key fisik).
++Ref: users.role > roles.kode

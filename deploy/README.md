@@ -87,7 +87,7 @@ Untuk menjalankan satu perintah, misalnya migration baru di sprint berikutnya:
 
 Perintah lain yang bisa dijalankan dengan cara yang sama: `php artisan db:seed --force`, `php artisan cache:clear`, `php artisan storage:link`.
 
-Mulai Sprint 4 (sinkronisasi Instagram), satu cron dibiarkan permanen setiap menit:
+Satu cron dibiarkan permanen setiap menit untuk tugas terjadwal (menghapus draf PPDB lebih dari 7 hari pukul 02.00, dan sinkronisasi Instagram mulai Sprint 4):
 ```
 /opt/cpanel/ea-php83/root/usr/bin/php /home/namaakun/methodist_lubuk_pakam_web/artisan schedule:run >> /dev/null 2>&1
 ```

@@ -1,0 +1,1263 @@
+{
+  "unit": {
+    "kode": "sma",
+    "nama": "SMA Methodist Lubuk Pakam",
+    "nama_singkat": "SMA Methodist",
+    "urutan": 4,
+    "jenjang": "SMA",
+    "label_jenjang": "Kelas 10 - 12",
+    "rentang_usia": "Usia 15-18",
+    "deskripsi_singkat": "Persiapan matrikulasi sains murni, kedokteran, inkubasi OSN, intensif SNBT/UTBK, dan bimbingan beasiswa ke perguruan tinggi ternama.",
+    "npsn": "10214231",
+    "akreditasi": "A (Unggul)",
+    "nilai_akreditasi": "98",
+    "tahun_berdiri": 1978,
+    "alamat": "Kompleks Perguruan Methodist, Jl. Gereja No. 17, Lubuk Pakam, Kab. Deli Serdang, Sumatera Utara 20512",
+    "telepon": "(061) 795-1234",
+    "whatsapp": null,
+    "email": "alumni.sma@methodist-lp.sch.id",
+    "jam_operasional": "Senin - Jumat 07.30 - 15.30 WIB",
+    "kuota_per_kelas": 30,
+    "punya_halaman_alumni": true,
+    "visi": "Terwujudnya insan pembelajar yang berakar pada firman Tuhan, unggul dalam sains dan humaniora, berintegritas tinggi, serta berdampak bagi peradaban dunia."
+  },
+  "guru": [
+    {
+      "nama": "Drs. Edison Marpaung, M.Pd.",
+      "jabatan": "Pembina Manajemen Mutu",
+      "label": "Kepala Sekolah",
+      "warna": "primary",
+      "pendidikan": "Magister Manajemen Pendidikan (Unimed)",
+      "pengalaman_tahun": 32,
+      "bio": "30+ tahun mengabdi di ranah pendidikan Sumatera Utara dengan spesialisasi tata kelola kurikulum unggulan dan akreditasi sekolah terpadu.",
+      "kepala": true
+    },
+    {
+      "nama": "Dra. Marianna Situmorang, M.Pd.",
+      "jabatan": "Koordinator Laboratorium",
+      "label": "Fisika & Riset Terapan",
+      "warna": "secondary",
+      "pendidikan": "Magister Pendidikan",
+      "pengalaman_tahun": null,
+      "bio": "Pembimbing Tim KIR dan Olimpiade Sains Fisika, aktif melatih metodologi penelitian saintifik berbasis jurnal nasional."
+    },
+    {
+      "nama": "Yosua Simanjuntak, M.Sc.",
+      "jabatan": "Spesialis Kuantitatif SNBT",
+      "label": "Matematika & Penalaran",
+      "warna": "tertiary-container",
+      "pendidikan": "Master Matematika Terapan",
+      "pengalaman_tahun": null,
+      "bio": "Alumnus Master Matematika Terapan, pengembang bank soal adaptif IRT dan pelatih penalaran analitik logis untuk UTBK."
+    },
+    {
+      "nama": "Jonathan Hutapea, M.Hum.",
+      "jabatan": "Sertifikasi Cambridge CELTA",
+      "label": "Bahasa Global",
+      "warna": "primary-container",
+      "pendidikan": "Magister Humaniora",
+      "pengalaman_tahun": null,
+      "bio": "Membimbing persiapan tes IELTS/TOEFL ITP dan debat bahasa Inggris internasional (WSDC format), meningkatkan daya saing global murid."
+    },
+    {
+      "nama": "Grace Pardede, M.Psi.",
+      "jabatan": "Psikolog Pendidikan",
+      "label": "Konseling Remaja & Karir",
+      "warna": "secondary-container",
+      "pendidikan": "Magister Psikologi",
+      "pengalaman_tahun": null,
+      "bio": "Pakar pemetaan minat bakat holistik (Holland Code), bimbingan pemilihan jurusan PTN dan konseling psikologis remaja intensif."
+    },
+    {
+      "nama": "Pdt. Hendri Nababan, S.Th.",
+      "jabatan": "Pendeta Kampus Methodist",
+      "label": "Spiritualitas & Karakter",
+      "warna": "tertiary",
+      "pendidikan": "S1 Teologi",
+      "pengalaman_tahun": null,
+      "bio": "Membina retret rohani berkala, persekutuan doa siswa, dan mengawal internalisasi etika Kristiani dalam interaksi harian sekolah."
+    }
+  ],
+  "statistik": {
+    "home": [
+      {
+        "label": "Daya Serap PTN & LN",
+        "nilai": "94.8%",
+        "keterangan": "Diterima di ITB, UI, UGM, USU, Taiwan Tech, & NTU Singapore.",
+        "ikon": "school",
+        "warna": "primary"
+      },
+      {
+        "label": "Skor Akreditasi BAN-S/M",
+        "nilai": "98-A",
+        "keterangan": "Predikat Unggul Paripurna dengan fasilitas laboratorium terlengkap.",
+        "ikon": "workspace_premium",
+        "warna": "secondary"
+      },
+      {
+        "label": "Alumni Global Berjejaring",
+        "nilai": "4.800+",
+        "keterangan": "Ikatan Alumni Methodist (IKAM) lintas benua memberi mentoring karir.",
+        "ikon": "diversity_3",
+        "warna": "tertiary"
+      },
+      {
+        "label": "Kelulusan & Tuntas UTBK",
+        "nilai": "100%",
+        "keterangan": "Skor rerata Tes Potensi Skolastik konsisten di 5 besar Deli Serdang.",
+        "ikon": "task_alt",
+        "warna": "primary"
+      }
+    ],
+    "profil": [
+      {
+        "nilai": "98",
+        "label": "Nilai Visitasi",
+        "keterangan": "Paripurna A",
+        "warna": "secondary"
+      },
+      {
+        "nilai": "MIPA & IPS",
+        "label": "Peminatan",
+        "keterangan": "Saintek & Soshum",
+        "warna": "primary"
+      },
+      {
+        "nilai": "92.4%",
+        "label": "Fokus Lulusan",
+        "keterangan": "PTN & Kedinasan Top",
+        "warna": "tertiary"
+      },
+      {
+        "nilai": "9",
+        "label": "Bidang OSN",
+        "keterangan": "Inkubasi Olimpiade",
+        "warna": "aksen"
+      }
+    ],
+    "informasi": [
+      {
+        "nilai": "92.4%",
+        "label": "Lolos PTN Favorit & Kampus Top LN",
+        "warna": "primary"
+      },
+      {
+        "nilai": "38",
+        "label": "Medali OSN, DBL & Debat 2024",
+        "warna": "secondary"
+      },
+      {
+        "nilai": "685+",
+        "label": "Target Rata-rata UTBK",
+        "warna": "tertiary"
+      }
+    ],
+    "ppdb": [
+      {
+        "label": "Sisa Kuota Terbuka",
+        "nilai": "68 / 180",
+        "keterangan": "Gelombang 1 Aktif",
+        "warna": "primary"
+      },
+      {
+        "label": "Peminatan",
+        "nilai": "6 Rombel",
+        "keterangan": "4 MIPA Saintek • 2 IPS Soshum",
+        "warna": "primary"
+      },
+      {
+        "label": "Beasiswa",
+        "nilai": "s/d 100%",
+        "keterangan": "Jalur Prestasi OSN",
+        "warna": "aksen"
+      }
+    ]
+  },
+  "misi": [
+    {
+      "judul": "Riset Mandiri & KIR",
+      "deskripsi": "Menyelenggarakan budaya riset orisinal berbasis eksperimen sains dan fenomena sosial kemasyarakatan berkelanjutan.",
+      "ikon": "biotech",
+      "warna": "secondary",
+      "catatan": [
+        {
+          "ikon": "science",
+          "teks": "Budaya Riset Orisinal"
+        }
+      ]
+    },
+    {
+      "judul": "Inkubasi 9 Bidang OSN",
+      "deskripsi": "Memfasilitasi pembinaan intensif kompetisi sains nasional dari tingkat kabupaten hingga medali kancah internasional.",
+      "ikon": "emoji_events",
+      "warna": "primary",
+      "catatan": [
+        {
+          "ikon": "military_tech",
+          "teks": "Kabupaten hingga Internasional"
+        }
+      ]
+    },
+    {
+      "judul": "Kemahiran Bahasa Global",
+      "deskripsi": "Membekali kefasihan bahasa Inggris lewat kurikulum berstandar IELTS/TOEFL untuk gerbang perkuliahan kelas dunia.",
+      "ikon": "translate",
+      "warna": "tertiary",
+      "catatan": [
+        {
+          "ikon": "public",
+          "teks": "Standar IELTS/TOEFL"
+        }
+      ]
+    },
+    {
+      "judul": "Kepemimpinan Kasih Kristiani",
+      "deskripsi": "Memupuk etika kepemimpinan yang melayani sesama, rendah hati, berempati, dan menjunjung keadilan sosial.",
+      "ikon": "volunteer_activism",
+      "warna": "secondary",
+      "catatan": [
+        {
+          "ikon": "favorite",
+          "teks": "Integritas • Kasih • Disiplin Unggul"
+        }
+      ]
+    }
+  ],
+  "program": {
+    "sorotan": [
+      {
+        "kategori": "Pilar 01",
+        "judul": "Akselerasi Olimpiade & Kedokteran",
+        "deskripsi": "Karantina intensif OSN (Fisika, Kimia, Biologi, Matematika) bersama pelatih nasional serta program matrikulasi pra-kedokteran dengan simulasi OSCE & penalaran analitis mendalam.",
+        "ikon": "cardiology",
+        "catatan": "28 Siswa Lolos OSN Provinsi & Nasional 2024",
+        "warna": "secondary"
+      },
+      {
+        "kategori": "Pilar 02",
+        "judul": "AI & Computational Thinking",
+        "deskripsi": "Pembelajaran coding Python aplikatif, rekayasa perangkat Internet of Things (IoT), automasi mikrokontroler Arduino, dan integrasi literasi sains data ke dalam kurikulum reguler.",
+        "ikon": "smart_toy",
+        "catatan": "Lab Komputasi & AI Smart Screen",
+        "warna": "primary"
+      },
+      {
+        "kategori": "Pilar 03",
+        "judul": "Etika Kepemimpinan Kristiani",
+        "deskripsi": "Chapel mingguan terstruktur, retret rohani khusus kelas XII untuk pemantapan panggilan hidup, pembinaan mentor sebaya, serta persekutuan doa rutin pembentuk empati dan integritas.",
+        "ikon": "church",
+        "catatan": "Pendampingan Pastoral & BK Khusus",
+        "warna": "primary-fixed"
+      },
+      {
+        "kategori": "Pilar 04",
+        "judul": "Kemitraan Global & Diaspora",
+        "deskripsi": "Bimbingan intensif persiapan beasiswa luar negeri (IELTS/SAT), kurasi portfolio prestasi universitas, serta program temu alumni diaspora Methodist LP yang berkarya di 14 negara.",
+        "ikon": "public",
+        "catatan": "Mitra Konseling Pendidikan Luar Negeri",
+        "warna": "tertiary"
+      }
+    ],
+    "kurikulum": [
+      {
+        "kategori": "Pilar 01",
+        "judul": "Matrikulasi Kedokteran & Saintek",
+        "deskripsi": "Program intensif modul biomolekuler, fisika kuantum dasar, serta penalaran kalkulus awal bekerja sama dengan praktisi medis dan dosen perguruan tinggi mitra.",
+        "ikon": "cardiology",
+        "catatan_label": "Target:",
+        "catatan": "FK UI, USU, UGM, Unpad",
+        "warna": "secondary"
+      },
+      {
+        "kategori": "Pilar 02",
+        "judul": "Inkubasi 9 Bidang OSN",
+        "deskripsi": "Karantina dan pelatihan khusus 9 bidang kompetisi: Matematika, Fisika, Kimia, Biologi, Informatika/Komputer, Astronomi, Ekonomi, Kebumian, dan Geografi.",
+        "ikon": "emoji_events",
+        "catatan_label": "Pelatih:",
+        "catatan": "Berlisensi Medalis Nasional",
+        "warna": "primary"
+      },
+      {
+        "kategori": "Pilar 03",
+        "judul": "Try-Out Adaptif Butir Soal IRT",
+        "deskripsi": "Simulasi berkala berbasis sistem komputer dengan penilaian *Item Response Theory* (IRT) seperti format resmi SNBT, menyajikan analitik kelemahan sub-materi siswa secara instan.",
+        "ikon": "quiz",
+        "catatan_label": "Evaluasi:",
+        "catatan": "Bulanan & Diagnostic Test",
+        "warna": "tertiary"
+      },
+      {
+        "kategori": "Pilar 04",
+        "judul": "Bimbingan Karya Ilmiah Remaja (KIR)",
+        "deskripsi": "Setiap siswa wajib menyelesaikan satu proyek penelitian mandiri/kelompok, didampingi dosen pembimbing tamu untuk diajukan ke kompetisi OPSI Kemendikbud dan LIPI/BRIN.",
+        "ikon": "biotech",
+        "catatan_label": "Luaran:",
+        "catatan": "Publikasi Prosiding Ilmiah Sekolah",
+        "warna": "secondary"
+      },
+      {
+        "kategori": "Pilar 05",
+        "judul": "Pembinaan Karakter Spiritual Kristiani & Kepemimpinan",
+        "deskripsi": "Pengembangan spiritualitas melalui ibadah mingguan, pembiasaan saat teduh harian, konseling rohani pastoral, pelatihan kepemimpinan siswa (LDKS), dan program pengabdian masyarakat di pelosok desa binaan.",
+        "ikon": "church",
+        "catatan_label": "Retret Rohani Tahunan • Bakti Sosial Komunitas",
+        "catatan": "Mentoring Siswa Asuh",
+        "warna": "primary"
+      }
+    ]
+  },
+  "fase": [
+    {
+      "kode": "X",
+      "nama": "Kelas X (Fase E)",
+      "deskripsi": "Penguatan fondasi umum, pemetaan minat bakat (Holland Code), dan pemilihan peminatan MIPA atau IPS.",
+      "warna": "secondary"
+    },
+    {
+      "kode": "XII",
+      "nama": "Kelas XI - XII (Fase F)",
+      "deskripsi": "Pendalaman peminatan Saintek/Soshum, try-out UTBK adaptif IRT, KIR, dan bimbingan masuk PTN maupun universitas luar negeri.",
+      "warna": "primary"
+    }
+  ],
+  "jadwal_operasional": [
+    {
+      "kode": "X-XII",
+      "judul": "Kegiatan Belajar Kelas X - XII",
+      "subjudul": "Peminatan MIPA Saintek & IPS Soshum",
+      "hari": "Senin - Jumat",
+      "warna": "tertiary",
+      "waktu": [
+        {
+          "label": "Jam Layanan Akademik",
+          "jam": "07.30 – 15.30"
+        }
+      ],
+      "poin": [
+        "Chapel mingguan dan saat teduh harian sebelum pelajaran.",
+        "Try-out UTBK berbasis komputer setiap bulan untuk kelas XII.",
+        "Bimbingan karir di University Placement Center sesuai jadwal."
+      ],
+      "catatan": "Jam masuk dan pulang harian kelas SMA menunggu konfirmasi sekolah."
+    },
+    {
+      "kode": "EK",
+      "judul": "Klub Prestasi & Pembinaan",
+      "subjudul": "OSN, KIR, Debat, DBL, Paduan Suara",
+      "hari": "Senin - Sabtu",
+      "warna": "secondary",
+      "waktu": [
+        {
+          "label": "Pembinaan Mingguan",
+          "jam": "15.30 – 17.00"
+        },
+        {
+          "label": "Kamp TC (Sabtu)",
+          "jam": "08.00 – 13.00"
+        }
+      ],
+      "poin": [
+        "Karantina OSN 9 bidang bersama pelatih medalis nasional.",
+        "Latihan DBL bersama pelatih berlisensi Perbasi.",
+        "Pramuka Penegak & Paskibra untuk kepemimpinan lapangan."
+      ],
+      "catatan": "Jam pembinaan klub menunggu konfirmasi sekolah."
+    }
+  ],
+  "jadwal_harian": [
+    {
+      "jam": "07.30",
+      "judul": "Saat Teduh & Apel",
+      "deskripsi": "Renungan firman, doa bersama, dan informasi akademik harian.",
+      "lokasi": "Ruang Kelas",
+      "ikon": "church"
+    },
+    {
+      "jam": "07.45",
+      "judul": "Blok Peminatan",
+      "deskripsi": "Mata pelajaran inti MIPA/IPS dengan pendekatan analitis dan riset.",
+      "lokasi": "Kelas Smart Screen",
+      "ikon": "menu_book"
+    },
+    {
+      "jam": "10.15",
+      "judul": "Istirahat",
+      "deskripsi": "Rehat, makan sehat, dan diskusi kelompok belajar.",
+      "lokasi": "Kantin & Perpustakaan",
+      "ikon": "restaurant",
+      "sorot": true
+    },
+    {
+      "jam": "10.45",
+      "judul": "Lab & Riset",
+      "deskripsi": "Praktikum kimia, fisika, biologi, komputasi AI, dan bimbingan KIR.",
+      "lokasi": "Laboratorium Terpadu",
+      "ikon": "science"
+    },
+    {
+      "jam": "15.30",
+      "judul": "Klub Prestasi",
+      "deskripsi": "Pembinaan OSN, debat, DBL, paduan suara, dan konseling karir.",
+      "lokasi": "Auditorium & Gelanggang",
+      "ikon": "emoji_events"
+    }
+  ],
+  "fasilitas": [
+    {
+      "nama": "Laboratorium Kimia, Fisika & Biologi Modern",
+      "deskripsi": "Dilengkapi lemari asam terdedikasi (fume hood), unit distilasi vakum fraksional, mikroskop elektron trinokuler resolusi ultra-tinggi, serta sensor digital Vernier untuk pengukuran kuantitatif akurat tingkat riset kampus.",
+      "ikon": "science",
+      "keterangan_1": "Standardisasi ISO/IEC",
+      "keterangan_2": "Spektrofotometer",
+      "ikon_keterangan": "biotech",
+      "warna": "secondary"
+    },
+    {
+      "nama": "Lab Robotika, AI & Komputer",
+      "deskripsi": "Ditenagai workstation Intel Core i9 Generasi Terbaru, GPU akselerasi AI, paket mikrokontroler Python, platform ESP32 IoT board, serta printer 3D presisi untuk prototipe mekanik cepat.",
+      "ikon": "memory",
+      "keterangan_1": "Workstation Intel i9",
+      "keterangan_2": "3D Printing Lab",
+      "ikon_keterangan": "precision_manufacturing",
+      "warna": "tertiary"
+    },
+    {
+      "nama": "Gelanggang Basket DBL",
+      "deskripsi": "Lantai kayu maple peredam getar berstandar kompetisi nasional dengan tribun penonton, ring hidrolik bersertifikasi, dan papan skor elektronik digital.",
+      "ikon": "sports_basketball",
+      "keterangan_1": "Standar DBL",
+      "keterangan_2": "Atletik & Arena Prestasi"
+    },
+    {
+      "nama": "Auditorium Akustik John Wesley",
+      "deskripsi": "Dirancang dengan panel difusor akustik prima, tata suara line-array digital konsol Dante, dan panggung lapang untuk orkestrasi wisuda, seminar internasional, serta konser paduan suara.",
+      "ikon": "theater_comedy",
+      "keterangan_1": "Kapasitas 800 Kursi",
+      "keterangan_2": "Seni, Kultur & Majelis"
+    },
+    {
+      "nama": "University Placement Center",
+      "deskripsi": "Ruang privat bimbingan karir, pemetaan bakat minat psikometri terapan, simulasi wawancara beasiswa luar negeri, dan pengurusan portofolio kampus Ivy League / Top PTN.",
+      "ikon": "travel_explore",
+      "keterangan_1": "SNBT & Study Abroad",
+      "keterangan_2": "Konseling Karir",
+      "ikon_keterangan": "check",
+      "warna": "tertiary"
+    },
+    {
+      "nama": "Digital Library & International Corner",
+      "deskripsi": "Akses tak terbatas ke jutaan repositori artikel peer-reviewed dunia, bilik baca kedap suara, dan stasiun unduh e-book premium untuk menopang riset saintifik siswa.",
+      "ikon": "local_library",
+      "keterangan_1": "SpringerLink & JSTOR",
+      "keterangan_2": "Repositori Jurnal"
+    }
+  ],
+  "ekstrakurikuler": [
+    {
+      "nama": "Karya Ilmiah Remaja (KIR)",
+      "kategori": "Sains Terapan",
+      "deskripsi": "Fokus pada metodologi penelitian kuantitatif, penulisan paper ilmiah, serta partisipasi rutin dalam Lomba Karya Ilmiah BRIN dan kompetisi inovasi global.",
+      "ikon": "biotech",
+      "peserta": "Kelas 10 – 12",
+      "hari": "Selasa",
+      "jam": "15.30 WIB",
+      "warna": "tertiary"
+    },
+    {
+      "nama": "Klub OSN 9 Bidang Sains",
+      "kategori": "9 Bidang Terbuka",
+      "deskripsi": "Pendalaman intensif Matematika, Fisika, Kimia, Biologi, Informatika/Koding, Astronomi, Ekonomi, Kebumian, dan Geografi bersama pembina berpengalaman.",
+      "ikon": "emoji_events",
+      "peserta": "Siswa Terpilih",
+      "hari": "Rabu",
+      "jam": "15.30 WIB",
+      "warna": "secondary"
+    },
+    {
+      "nama": "English Debate Society",
+      "kategori": "Asian Parliamentary",
+      "deskripsi": "Latihan berpikir kritis, argumentasi diplomasi global, pemodelan PBB (Model UN), dan penguasaan teknik British & Asian Parliamentary Style.",
+      "ikon": "forum",
+      "peserta": "Kelas 10 – 12",
+      "hari": "Kamis",
+      "jam": "15.30 WIB",
+      "warna": "primary"
+    },
+    {
+      "nama": "Paduan Suara & Ensembel",
+      "kategori": "Seni & Liturgis",
+      "deskripsi": "Pendidikan olah vokal polifonik 4 suara (SATB), orkestrasi biola, selo, tiup dan perkusi untuk melayani kebaktian akbar serta kompetisi paduan suara nasional.",
+      "ikon": "music_note",
+      "peserta": "Kelas 10 – 12",
+      "hari": "Jumat",
+      "jam": "15.30 WIB",
+      "warna": "tertiary"
+    },
+    {
+      "nama": "Basket Putra/Putri DBL",
+      "kategori": "Squad Utama DBL",
+      "deskripsi": "Regim pelatihan fisik atletik berkala, strategi fast-break modern, dan pembentukan mental bertanding di bawah bimbingan pelatih berlisensi Perbasi.",
+      "ikon": "sports_basketball",
+      "peserta": "Squad Terpilih",
+      "hari": "Senin",
+      "jam": "15.30 WIB",
+      "warna": "secondary"
+    },
+    {
+      "nama": "Pramuka Penegak & Paskibra",
+      "kategori": "Disiplin & PBB",
+      "deskripsi": "Kawah candradimuka kepemimpinan lapangan, baris-berbaris formasi presisi, navigasi darat, serta pembinaan rutin seleksi Paskibraka Kabupaten Deli Serdang.",
+      "ikon": "flag",
+      "peserta": "Kelas 10 – 11",
+      "hari": "Sabtu",
+      "jam": "08.00 WIB",
+      "warna": "primary"
+    }
+  ],
+  "agenda": [
+    {
+      "tanggal": "2026-02-08",
+      "judul": "Try-Out UTBK-SNBT Komprehensif Seri IV",
+      "kategori": "Akademik & Tes • Siswa Kelas XII",
+      "ikon": "quiz",
+      "deskripsi": "Simulasi sistem Computer Assisted Test (CAT) dilengkapi analisis IRT (Item Response Theory) dan score prediction.",
+      "lokasi": "Lab Komputer 1-3",
+      "warna": "primary"
+    },
+    {
+      "tanggal": "2026-02-22",
+      "judul": "Higher Education Expo 2025: Studi Global & Beasiswa",
+      "kategori": "Global Education",
+      "ikon": "travel_explore",
+      "deskripsi": "Konsultasi langsung dengan perwakilan 28 universitas dari Singapura, Australia, Taiwan, Inggris, dan konsorsium universitas swasta unggulan Indonesia.",
+      "lokasi": "Auditorium John Wesley",
+      "warna": "secondary"
+    },
+    {
+      "tanggal": "2026-03-14",
+      "judul": "Retret Rohani Siswa Kelas XII \"Rooted & Empowered\"",
+      "kategori": "Karakter & Spiritualitas",
+      "ikon": "favorite",
+      "deskripsi": "Masa hening, refleksi diri, penguatan relasi spiritual, serta konseling mental menghadapi transisi kelulusan sekolah dan kehidupan kampus.",
+      "lokasi": "Retreat Center Sibolangit",
+      "warna": "tertiary"
+    }
+  ],
+  "rekap_prestasi": [
+    {
+      "kategori": "Olimpiade Sains (OSN)",
+      "jumlah": 17,
+      "periode": "2024",
+      "warna": "primary"
+    },
+    {
+      "kategori": "Debat Bahasa Inggris",
+      "jumlah": 11,
+      "periode": "2024",
+      "warna": "secondary"
+    },
+    {
+      "kategori": "Basket DBL & Olahraga",
+      "jumlah": 10,
+      "periode": "2024",
+      "warna": "tertiary"
+    }
+  ],
+  "prestasi": [
+    {
+      "judul": "Juara 1 OSN Fisika Tingkat Provinsi",
+      "peraih": "Tim Olimpiade Fisika SMA Methodist",
+      "tingkat": "provinsi",
+      "kategori": "Olimpiade Sains (OSN)",
+      "tahun_ajaran": "2024/2025",
+      "sorot": true
+    },
+    {
+      "judul": "Medali Emas Debat Bahasa Inggris Regional",
+      "peraih": "English Debate Society",
+      "tingkat": "provinsi",
+      "kategori": "Debat Bahasa Inggris",
+      "tahun_ajaran": "2024/2025"
+    }
+  ],
+  "testimoni": [
+    {
+      "nama": "Gracia Angelina Sinaga",
+      "peran": "Alumni 2024 • Lolos SNBP Fakultas Kedokteran USU",
+      "inisial": "GS",
+      "warna": "primary",
+      "isi": "Bimbingan matrikulasi olimpiade biologi dan try out berkala di SMA Methodist Lubuk Pakam sangat menentukan. Guru-guru tidak lelah menjawab pertanyaan kami di luar jam sekolah hingga saya bisa menembus Kedokteran tanpa tes."
+    },
+    {
+      "nama": "Kevin Jonathan Chandra",
+      "peran": "Beasiswa Penuh Taiwan Tech (NTUST) 2024",
+      "inisial": "KC",
+      "warna": "secondary",
+      "isi": "Pilar AI & Computational Thinking di sekolah memberi fondasi kuat dalam algorithmic coding. Bersama tim konseling luar negeri Methodist LP, penyusunan motivational essay dan berkas beasiswa Taiwan berlangsung lancar tanpa kendala."
+    }
+  ],
+  "galeri": [
+    {
+      "judul": "Tim Juara DBL Basket Sumut",
+      "kategori": "Olahraga & Prestasi",
+      "deskripsi": "Dedikasi atletik dan sportivitas tinggi mengharumkan nama sekolah di kompetisi basket pelajar terakbar.",
+      "warna": "secondary"
+    },
+    {
+      "judul": "Praktikum Pemisahan Titrasi Kimia",
+      "kategori": "Sains Terapan",
+      "deskripsi": "Laboratorium kimia modern berstandar universitas guna melatih akurasi riset siswa calon dokter dan saintis.",
+      "warna": "primary"
+    },
+    {
+      "judul": "Workshop Robotika & Drone",
+      "kategori": "Inovasi Teknologi",
+      "deskripsi": "Eksplorasi aerodinamika drone dan pemrograman mikrokontroler untuk kompetisi inovasi teknologi pemuda.",
+      "warna": "tertiary"
+    },
+    {
+      "judul": "Ibadah Chapel Syukur Siswa",
+      "kategori": "Spiritual & Karakter",
+      "deskripsi": "Momen kebersamaan memperkuat keimanan, refleksi batin, dan kepedulian sosial sesama insan ciptaan Tuhan.",
+      "warna": "secondary"
+    }
+  ],
+  "alumni": [
+    {
+      "nama": "dr. Kevin Jonathan, Sp.JP",
+      "angkatan": 2010,
+      "bidang": "Kesehatan & Kedokteran",
+      "ikon": "cardiology",
+      "profesi": "Dokter Spesialis Jantung & Pembuluh Darah",
+      "kampus_pekerjaan": "RS Jantung & Pembuluh Darah Harapan Kita Jakarta",
+      "pendidikan": "S1 Kedokteran UI - Sp.JP",
+      "warna": "tertiary",
+      "testimoni": "RS Jantung & Pembuluh Darah Harapan Kita Jakarta. Aktif dalam riset intervensi kardiovaskular nasional serta inisiator edukasi kesehatan jantung preventif bagi komunitas sekolah."
+    },
+    {
+      "nama": "Evelyn Nathania, M.Comp",
+      "angkatan": 2014,
+      "bidang": "Teknologi Digital & AI",
+      "ikon": "terminal",
+      "profesi": "Senior Software Engineer",
+      "kampus_pekerjaan": "Google APAC, Singapura",
+      "pendidikan": "National University of Singapore",
+      "warna": "primary",
+      "testimoni": "Google APAC, Singapura. Memimpin pengembangan arsitektur cloud terdistribusi serta menjadi dewan mentor internasional coding academy bagi talenta muda Asia Tenggara."
+    },
+    {
+      "nama": "Bambang Sembiring, Ph.D.",
+      "angkatan": 2005,
+      "bidang": "Riset Kebijakan Publik",
+      "ikon": "menu_book",
+      "profesi": "Peneliti Kebijakan Publik",
+      "kampus_pekerjaan": "Monash University Australia",
+      "pendidikan": "Ph.D. Monash Univ, Melbourne",
+      "warna": "secondary",
+      "testimoni": "Monash University Australia. Menghasilkan publikasi rujukan tata kelola urban dan transformasi ekonomi regional di kawasan Asia-Pasifik, aktif merumuskan rekomendasi kebijakan publik."
+    },
+    {
+      "nama": "Daniel Sinaga, S.H., LL.M.",
+      "angkatan": 2012,
+      "bidang": "Hukum Korporasi & BUMN",
+      "ikon": "gavel",
+      "profesi": "Corporate Legal Counsel",
+      "kampus_pekerjaan": "Badan Usaha Milik Negara (BUMN)",
+      "pendidikan": "LL.M. Leiden University",
+      "warna": "primary",
+      "testimoni": "Badan Usaha Milik Negara (BUMN). Mengawal restrukturisasi aset strategis, regulasi transaksi lintas batas, dan tata kelola transparansi kepatuhan korporasi negara."
+    }
+  ],
+  "ppdb": {
+    "jalur": [
+      {
+        "kode": "prestasi",
+        "label": "Prioritas Gold",
+        "nama": "Jalur Prestasi Akademik & Juara OSN",
+        "deskripsi": "Bebas Uang Pembangunan Gedung 100% bagi peraih medali olimpiade sains (OSN/KSN) tingkat kabupaten/kota maupun provinsi, disertai subsidi SPP berjenjang tiap semester.",
+        "ikon": "emoji_events",
+        "warna": "secondary",
+        "poin": [
+          "**Bebas Uang Gedung 100%** bagi medalis OSN/KSN",
+          "Subsidi SPP berjenjang tiap semester"
+        ],
+        "catatan_label": "Fasilitas Khusus:",
+        "catatan": "Mentoring Tim Olimpiade Sains SMA"
+      },
+      {
+        "kode": "afiliasi",
+        "label": "Loyalitas Alumni",
+        "nama": "Jalur Afiliasi Putra-Putri IKAM",
+        "deskripsi": "Keringanan Uang Gedung 25% dan prioritas penempatan kelas unggulan MIPA/IPS untuk putra-putri ikatan keluarga alumni Methodist (IKAM) Lubuk Pakam.",
+        "ikon": "diversity_3",
+        "warna": "primary",
+        "poin": [
+          "Keringanan Uang Gedung 25%",
+          "Prioritas kelas unggulan MIPA/IPS"
+        ],
+        "catatan_label": "Syarat Validasi:",
+        "catatan": "Kartu Anggota IKAM / Ijazah Ortu"
+      },
+      {
+        "kode": "internal",
+        "label": "Internal Continuity",
+        "nama": "Jalur Penelusuran Minat SMP",
+        "deskripsi": "Potongan khusus bagi lulusan berprestasi murni dari SMP Methodist Lubuk Pakam. Transisi akademik berkesinambungan tanpa tes tertulis ulang.",
+        "ikon": "school",
+        "warna": "aksen",
+        "poin": [
+          "Tanpa tes tertulis ulang",
+          "Potongan khusus lulusan SMP Methodist"
+        ],
+        "catatan_label": "Penilaian Berdasarkan:",
+        "catatan": "Rapor Internal & Portofolio Karakter"
+      },
+      {
+        "kode": "reguler",
+        "label": "Seleksi Terbuka",
+        "nama": "Jalur Reguler Berbasis Tes CBT",
+        "deskripsi": "Penilaian diagnostik potensi skolastik komputerisasi (CBT), pemetaan peminatan MIPA/IPS, serta wawancara komprehensif bersama orang tua calon siswa.",
+        "ikon": "computer",
+        "warna": "primary",
+        "poin": [
+          "Tes CBT potensi skolastik",
+          "Wawancara bersama orang tua"
+        ],
+        "catatan_label": "Format Ujian:",
+        "catatan": "Lab CBT SMA Methodist LP"
+      }
+    ],
+    "gelombang": [
+      {
+        "nama": "Gelombang 1 (Early Bird)",
+        "mulai": "2025-01-06",
+        "selesai": "2025-03-15",
+        "keterangan": "Diskon 20% • Potongan Uang Gedung & seragam paket lengkap gratis",
+        "warna": "primary"
+      },
+      {
+        "nama": "Gelombang 2 (Reguler)",
+        "mulai": "2025-03-16",
+        "selesai": "2025-06-10",
+        "keterangan": "Tarif normal • Tes CBT berkala setiap hari Sabtu",
+        "warna": "secondary"
+      },
+      {
+        "nama": "Gelombang 3 (Sisa Kuota)",
+        "mulai": "2025-06-11",
+        "selesai": "2025-07-08",
+        "keterangan": "Sangat terbatas • Hanya bila masih ada kursi sisa",
+        "warna": "netral"
+      }
+    ],
+    "biaya": [
+      {
+        "komponen": "Biaya Pendaftaran & CBT Diagnostik",
+        "deskripsi": "Termasuk tes minat bakat & wawancara",
+        "nominal": 250000,
+        "satuan": "Satu kali bayar",
+        "ikon": "receipt_long",
+        "rincian": [
+          {
+            "ikon": "psychology",
+            "teks": "Tes minat bakat"
+          },
+          {
+            "ikon": "forum",
+            "teks": "Wawancara orang tua & siswa"
+          }
+        ]
+      },
+      {
+        "komponen": "Uang Sarana Gedung & Lab Terpadu",
+        "deskripsi": "Laboratorium Fisika, Kimia, Biologi & Komputer (Rp 4.500.000)",
+        "nominal": 4500000,
+        "ikon": "apartment",
+        "label_rincian": "Cicilan 3x",
+        "rincian": [
+          {
+            "label": "Pembayaran Awal (Saat Daftar Ulang)",
+            "nilai": "Rp 1.500.000"
+          },
+          {
+            "label": "Angsuran II (Agustus 2025)",
+            "nilai": "Rp 1.500.000"
+          },
+          {
+            "label": "Angsuran III (Oktober 2025)",
+            "nilai": "Rp 1.500.000"
+          }
+        ]
+      },
+      {
+        "komponen": "Paket Seragam (4 Stel) & Atribut SMA",
+        "deskripsi": "Putih Abu, Batik Methodist, Olahraga, Pramuka",
+        "nominal": 1100000,
+        "satuan": "Satu kali bayar",
+        "ikon": "checkroom",
+        "rincian": []
+      },
+      {
+        "komponen": "Iuran SPP Per Bulan (Kelas X)",
+        "deskripsi": "Bebas iuran praktikum berkala",
+        "nominal": 480000,
+        "satuan": "Per bulan",
+        "ikon": "calendar_month",
+        "rincian": []
+      }
+    ],
+    "syarat": [
+      {
+        "nama": "Ijazah / SKL SMP",
+        "keterangan": "Fotokopi legalisir 2 lembar (atau Surat Keterangan Lulus jika belum terbit).",
+        "ikon": "description"
+      },
+      {
+        "nama": "Rapor Semester 1 - 5",
+        "keterangan": "Salinan nilai rapor jenjang SMP/MTs yang dilegalisir kepala sekolah asal.",
+        "ikon": "history_edu"
+      },
+      {
+        "nama": "Kartu Keluarga (KK)",
+        "keterangan": "Fotokopi KK nasional terbaru dengan barcode Disdukcapil (2 lembar).",
+        "ikon": "family_restroom"
+      },
+      {
+        "nama": "Akta Kelahiran",
+        "keterangan": "Fotokopi akta kelahiran calon siswa untuk pencocokan NISN Dapodikdasmen.",
+        "ikon": "badge"
+      },
+      {
+        "nama": "Pasfoto 3x4 Background Merah",
+        "keterangan": "4 lembar foto resmi berpakaian seragam SMP asal dengan latar belakang merah.",
+        "ikon": "portrait"
+      },
+      {
+        "nama": "Sertifikat Prestasi",
+        "keterangan": "**Wajib bagi pendaftar Jalur Prestasi/OSN** (minimal tingkat kabupaten/kota).",
+        "ikon": "military_tech",
+        "khusus": true,
+        "wajib": false
+      }
+    ]
+  },
+  "konten": {
+    "ringkasan": {
+      "matriks_label": "SMA (Kelas 10-12)",
+      "kartu": {
+        "label": "SMA Akselerasi",
+        "ikon": "school",
+        "tagline": "Kelas 10 - 12 • Senior High",
+        "poin": [
+          "Pre-University Mentoring",
+          "Olimpiade Sains (OSN) Lab",
+          "Leadership & Career Fair"
+        ]
+      },
+      "sorotan": {
+        "lencana": "Akselerasi Masa Depan (SMA)",
+        "lencana_ikon": "military_tech",
+        "judul": "Gerbang Menuju Perguruan Tinggi Terkemuka dan Kepemimpinan Global",
+        "deskripsi": "SMA Methodist Lubuk Pakam memadukan kurikulum nasional bereputasi tinggi dengan bimbingan intensif persiapan universitas. Jalur peminatan Saintek, Soshum, serta inkubasi Kedokteran dan Teknik didukung pengajar berkualifikasi master dan praktisi berpengalaman.",
+        "fitur": [
+          {
+            "ikon": "cardiology",
+            "judul": "Medical & STEM Track",
+            "isi": "Matrikulasi khusus bagi calon mahasiswa kedokteran, farmasi, dan teknik."
+          },
+          {
+            "ikon": "flight_takeoff",
+            "judul": "Global University Desk",
+            "isi": "Konsultasi beasiswa luar negeri, IELTS/TOEFL preparation, dan esai aplikasi."
+          }
+        ],
+        "tombol": "Daftar SMA Methodist",
+        "kartu_ikon": "workspace_premium",
+        "kartu_judul": "94% Lolos PTN & Top Univ",
+        "kartu_isi": "Melalui SNBP, SNBT, dan Beasiswa"
+      }
+    },
+    "home": {
+      "hero": {
+        "lencana": "Unit SMA Swasta Methodist Lubuk Pakam • Peringkat Teratas Sumut",
+        "judul_1": "Inkubasi ",
+        "judul_aksen": "Pemimpin Masa Depan",
+        "judul_2": " Berprestasi Global, Beretika Moral Luhur, dan Siap Menembus Universitas Ternama Dunia.",
+        "deskripsi": "Memadukan kedalaman kurikulum sains terpadu, literasi komputasi kecerdasan buatan, dan pembinaan karakter Kristiani holistik untuk mengantarkan siswa-siswi berdaya saing internasional.",
+        "tombol_daftar": "Registrasi PPDB 2025/2026",
+        "tombol_kurikulum": "Jelajahi 4 Pilar Kurikulum",
+        "avatar": [
+          "SMA",
+          "LP",
+          "A+"
+        ],
+        "bukti_judul": "4.800+ Alumni Global Berjejaring",
+        "bukti_isi": "Ikatan Alumni Methodist (IKAM) lintas benua",
+        "foto": [
+          {
+            "label": "Lab Sains Terpadu",
+            "ikon": "science",
+            "foto": null
+          },
+          {
+            "label": "AI & Computational Thinking",
+            "ikon": "smart_toy",
+            "foto": null
+          }
+        ],
+        "kartu": {
+          "ikon": "school",
+          "judul": "94.8% Daya Serap PTN & LN",
+          "isi": "ITB, UI, UGM, USU, Taiwan Tech, & NTU Singapore"
+        }
+      },
+      "sambutan": {
+        "label": "Amanat & Panduan Kepala Sekolah",
+        "judul": "“Pendidikan sejati bukan sekadar lembar ujian, melainkan keteguhan budi pekerti dan keberanian menorehkan manfaat di kancah nasional maupun dunia.”",
+        "masa_bakti": "32 Tahun Pengabdian • Pendidik Berprestasi Sumatera Utara",
+        "paragraf": [
+          "Di SMA Methodist Lubuk Pakam, setiap siswa diposisikan sebagai calon intelektual dan agen pembaruan. Kami tidak hanya menempa kecerdasan kognitif lewat matrikulasi sains dan teknologi, namun secara mendalam menanamkan kasih, integritas, dan disiplin spiritual Kristiani. Anak-anak dibimbing agar memiliki rasa percaya diri yang kokoh saat melangkah ke kampus impian, baik di dalam negeri maupun di universitas global ternama."
+        ],
+        "program_ikon": "school",
+        "program_judul": "Magister Manajemen Pendidikan",
+        "program_isi": "Universitas Negeri Medan",
+        "tautan": "Baca Profil Lengkap SMA"
+      },
+      "sorotan": {
+        "label": "Kurikulum & Ekosistem Pembinaan",
+        "judul": "Empat Pilar Aksi Menuju Prestasi Internasional",
+        "deskripsi": "Strategi terpadu SMA Methodist Lubuk Pakam dalam melipatgandakan daya saing akademik, teknologi cerdas, integritas spiritual, dan konektivitas global."
+      },
+      "galeri": {
+        "label": "Dinamika Siswa SMA",
+        "judul": "Kegiatan Prestasi & Kehidupan Kampus",
+        "deskripsi": "Keseimbangan antara prestasi kompetitif, penguasaan sains eksperimental, eksplorasi teknologi terapan, dan kesalehan spiritual.",
+        "tautan": "Lihat Semua Kegiatan SMA"
+      },
+      "testimoni": {
+        "label": "Kisah Sukses Alumnus & Siswa",
+        "judul": "Jejak Prestasi Menembus Kampus Idaman",
+        "deskripsi": "Cerita lulusan SMA Methodist Lubuk Pakam yang menembus kampus impian di dalam dan luar negeri."
+      },
+      "cta": {
+        "lencana": "Gelombang I Dibuka Hingga 30 April 2025",
+        "judul": "Penerimaan Peserta Didik Baru (PPDB) SMA Methodist Lubuk Pakam",
+        "deskripsi": "Ambil langkah terencana menuju masa depan cemerlang. Dapatkan keringanan uang pembangunan bagi peraih peringkat paralel kelas IX dan jalur prestasi OSN/FLS2N.",
+        "poin": [
+          "Beasiswa Jalur Prestasi OSN",
+          "Keringanan Peringkat Paralel"
+        ],
+        "tombol_daftar": "Daftar PPDB SMA",
+        "tombol_brosur": "Unduh Brosur (PDF)",
+        "tombol_wa": "WhatsApp Admisi"
+      }
+    },
+    "profil": {
+      "hero": {
+        "label": "Profil Satuan SMA Methodist Lubuk Pakam",
+        "lencana": "Sekolah Penggerak Mandiri",
+        "lencana_ikon": "rocket_launch",
+        "deskripsi": "Pusat keunggulan sains terapan dan humaniora terpadu Kabupaten Deli Serdang. Dirancang dengan standarisasi kurikulum nasional terkini yang terintegrasi dengan wawasan global dan fondasi iman Kristiani."
+      },
+      "kampus": {
+        "label": "Laboratorium Riset Terpadu SMA",
+        "judul": "Keunggulan Spasial",
+        "lencana": "Perpustakaan Digital & Bimbingan Karir",
+        "lencana_ikon": "local_library",
+        "status": "Aktif",
+        "foto": null
+      },
+      "sambutan": {
+        "lencana": "Sambutan Resmi Pimpinan Satuan",
+        "judul": "Mendedikasikan Mutu Terbaik untuk Masa Depan Siswa",
+        "kualifikasi": [
+          "Masa Bakti: 2021 - Sekarang",
+          "Fokus: SNBT, Beasiswa LN & Karakter"
+        ],
+        "paragraf": [
+          "“Salam sejahtera dalam kasih Tuhan kita Yesus Kristus. Pendidikan tingkat SMA merupakan fase krusial pembentukan jati diri, penajaman daya analitis, dan penentuan masa depan anak-anak kita dalam menapaki gerbang pendidikan tinggi dan kancah profesional.”",
+          "“Di SMA Methodist Lubuk Pakam, komitmen kami melampaui sekadar menuntaskan buku teks. Guru-guru kami adalah mentor yang mendampingi setiap siswa mengenali potensi terdalamnya, baik melalui penguasaan sains mutakhir maupun kepekaan humaniora. Kami tidak hanya menyiapkan mereka untuk lulus ujian, melainkan membina generasi berwawasan global yang memiliki ketahanan moral dan kerendahan hati untuk melayani masyarakat luas.”"
+        ]
+      },
+      "visi": {
+        "label": "Panduan Filosofis",
+        "judul": "Visi & 4 Pilar Misi Strategis SMA",
+        "deskripsi": "Mendidik manusia seutuhnya: ketajaman intelektual yang diimbangi dengan kepekaan nurani Kristiani dan kesiapan berdaya saing global.",
+        "lencana": "Visi SMA Methodist",
+        "poin": [
+          "Berkarakter Kristus",
+          "Integritas • Kasih • Disiplin Unggul",
+          "Berdampak bagi Peradaban"
+        ]
+      },
+      "kurikulum": {
+        "label": "Inovasi Pembelajaran Terpadu",
+        "judul": "5 Pilar Spesialisasi Kurikulum SMA Methodist",
+        "deskripsi": "Mengombinasikan Kurikulum Merdeka dengan pengayaan distingtif Methodist yang mempersiapkan peserta didik unggul pada seleksi perguruan tinggi negeri terbaik dan institusi luar negeri.",
+        "lencana": "Kurikulum Merdeka + Pengayaan Methodist"
+      },
+      "guru": {
+        "label": "Kompetensi Pengajar",
+        "judul": "Jajaran Pendidik & Pakar Pembina",
+        "deskripsi": "Didampingi akademisi berpengalaman, master sains, konselor berlisensi, dan rohaniwan dengan dedikasi penuh terhadap pembinaan siswa."
+      },
+      "fase": {
+        "label": "Tahapan Kelas",
+        "judul": "Fase E & F: Menuju Perguruan Tinggi",
+        "deskripsi": "Pendampingan bertahap dari pemetaan minat di kelas X hingga persiapan seleksi PTN dan beasiswa luar negeri di kelas XII.",
+        "foto_label": "Prestasi Terkini",
+        "foto_judul": "Juara 1 OSN Fisika Provinsi • Medali Emas Debat Regional • Lolos SNBP FK 2024",
+        "foto_poin": [
+          "Lab Riset Terpadu",
+          "University Placement Center",
+          "Digital Library"
+        ],
+        "foto": null
+      },
+      "cta": {
+        "lencana": "PPDB T.A. 2025/2026 Gelombang I Dibuka",
+        "judul": "Bergabunglah Menjadi Generasi Unggul dan Berdampak",
+        "deskripsi": "Dapatkan fasilitas beasiswa prestasi akademik rapor, jalur medali sains, dan jalur khusus alumni SMP Methodist. Kuota kelas peminatan MIPA & IPS terbatas.",
+        "poin": [
+          "Beasiswa Prestasi Akademik Rapor",
+          "Jalur Medali Sains",
+          "Jalur Khusus Alumni SMP Methodist",
+          "Kuota MIPA & IPS Terbatas"
+        ],
+        "kartu_label": "Langkah Cepat Pendaftaran",
+        "kartu_judul": "Admisi Online & Informasi Biaya",
+        "kartu_isi": "Pilih jalur layanan pendaftaran yang paling sesuai dengan kebutuhan Bapak/Ibu:",
+        "tombol_daftar": "Daftar PPDB Online SMA",
+        "tombol_brosur": "Unduh Brosur SMA (PDF)",
+        "tombol_wa": "WhatsApp Admisi SMA",
+        "pesan_wa": "Halo Admisi SMA Methodist Lubuk Pakam, saya ingin konsultasi pendaftaran",
+        "jam_layanan": "Jam Layanan Kantor: Senin - Jumat (07.30 - 15.30 WIB)"
+      }
+    },
+    "informasi": {
+      "hero": {
+        "label": "Pusat Keunggulan Sains & Karakter Prestasional",
+        "judul": "Ekosistem Riset Mutakhir & Wahana Talenta Unggulan Tingkat Menengah Atas",
+        "deskripsi": "Menyiapkan cendekiawan muda berintegritas tinggi melalui fasilitas riset terakreditasi, pembinaan olimpiade terstruktur, dan pendampingan tembus perguruan tinggi bereputasi global maupun nasional.",
+        "foto": null,
+        "kartu": {
+          "ikon": "emoji_events",
+          "judul": "38 Medali 2024",
+          "isi": "OSN, DBL & Debat Bahasa Inggris"
+        }
+      },
+      "jadwal": {
+        "label": "Kalender & Ritme Belajar",
+        "judul": "Jadwal Operasional & Pembinaan",
+        "ringkas": "Senin - Jumat • 07.30 - 15.30 WIB",
+        "alur_judul": "Alur Kegiatan Harian Siswa SMA",
+        "alur_deskripsi": "Ritme harian yang menyeimbangkan saat teduh, peminatan akademik, riset laboratorium, dan klub prestasi."
+      },
+      "fasilitas": {
+        "label": "Spesifikasi Fasilitas 2024/2025",
+        "judul": "Infrastruktur Riset, Seni & Keolahragaan",
+        "deskripsi": "Standar Nasional & ISO Lab untuk menopang riset saintifik, seni, dan olahraga prestasi siswa SMA."
+      },
+      "ekstrakurikuler": {
+        "label": "Pengembangan Bakat & Karakter Juara",
+        "judul": "Ekstrakurikuler Pilihan & Klub Prestasi SMA",
+        "deskripsi": "Didampingi mentor profesional, dosen tamu universitas, dan pelatih bersertifikasi federasi resmi demi mencetak pemenang di berbagai panggung.",
+        "tautan": "Lihat Agenda Akademik"
+      },
+      "agenda": {
+        "label": "Kalender Kunci SMA",
+        "judul": "Agenda Akademik & Pembentukan Semester Ini"
+      },
+      "prestasi": {
+        "label": "Rekam Jejak Keunggulan",
+        "judul": "Capaian Prestasi Siswa SMA Methodist",
+        "deskripsi": "Sebaran 38 medali OSN, DBL & Debat Bahasa Inggris tahun 2024:",
+        "satuan": "Medali"
+      },
+      "cta": {
+        "lencana": "PPDB 2025/2026 Gelombang I",
+        "judul": "Daftarkan Putra-Putri Anda di Unit SMA Methodist Lubuk Pakam",
+        "deskripsi": "Tersedia beasiswa jalur prestasi akademik (Juara OSN/Olimpiade) dan non-akademik (Olahraga DBL/Seni Musik). Konsultasikan minat bakat bersama tim admisi kami.",
+        "tombol_daftar": "Daftar PPDB SMA",
+        "tombol_brosur": "Unduh Brosur SMA (PDF)",
+        "pesan_wa": "Halo Admisi SMA Methodist Lubuk Pakam, saya ingin tanya informasi pendaftaran SMA"
+      }
+    },
+    "ppdb": {
+      "hero": {
+        "lencana": "PENERIMAAN PESERTA DIDIK BARU & JALUR MUTASI SMA • 2025/2026",
+        "judul": "Penerimaan Peserta Didik Baru (PPDB) & Mutasi Siswa Kelas X SMA Methodist Lubuk Pakam",
+        "slogan": "“Gerbang pendidikan holistik menuju PTN ternama serta kedinasan.”",
+        "deskripsi": "Tahun Ajaran 2025/2026. Gerbang pendidikan holistik berstandar saintifik modern, pembinaan karakter Kristiani, dan akselerasi karir menuju PTN ternama serta kedinasan.",
+        "foto": null,
+        "foto_label": "Seleksi CBT Diagnostik",
+        "foto_judul": "4 Rombel MIPA Saintek • 2 Rombel IPS Soshum",
+        "kartu_judul": "Seleksi CBT Diagnostik",
+        "kartu_isi": "Lab CBT SMA Methodist LP"
+      },
+      "jalur": {
+        "label": "Skema Penerimaan",
+        "judul": "Jalur Pendaftaran Dibuka",
+        "deskripsi": "Pilih jalur seleksi yang selaras dengan rekam jejak akademis, talenta kompetitif, maupun keikutsertaan keluarga alumni.",
+        "catatan": "Kapasitas total 180 bangku"
+      },
+      "biaya": {
+        "label": "Transparansi Investasi Pendidikan",
+        "judul": "Estimasi Biaya & Jadwal Gelombang SMA",
+        "deskripsi": "Tersedia cicilan 3x uang sarana selama masa orientasi dan semester awal tanpa bunga 0%.",
+        "jadwal_judul": "Jadwal Gelombang Pendaftaran",
+        "jadwal_catatan": "**Perhatian:** pendaftaran dapat ditutup lebih cepat apabila kapasitas 180 bangku telah terpenuhi."
+      },
+      "formulir": {
+        "judul": "Formulir Pendaftaran Calon Siswa SMA",
+        "deskripsi": "Langkah 1 dari 3: isi data calon siswa. Jenjang sudah terisi SMA Methodist Lubuk Pakam."
+      },
+      "dokumen": {
+        "judul": "Dokumen Persyaratan Khusus SMA",
+        "deskripsi": "Harap mempersiapkan dokumen fisik maupun pindaian (scan format PDF/JPG) untuk verifikasi admisi akademik."
+      },
+      "keunggulan": {
+        "label": "Fast Registration Track",
+        "judul": "Verifikasi Cepat & Konsultasi Jurusan",
+        "deskripsi": "Verifikasi otomatis data dalam 1x24 jam, penerbitan token CBT diagnostik via WhatsApp, dan konsultasi gratis pemetaan jurusan perguruan tinggi.",
+        "poin": [
+          "Token CBT via WA",
+          "Konsultasi Jurusan PTN"
+        ]
+      },
+      "cta": {
+        "lencana": "Sistem Terintegrasi",
+        "judul": "Daftarkan Putra-Putri Anda di SMA Methodist Sekarang",
+        "deskripsi": "Akses PPDB pusat, unduh brosur kurikulum & biaya, atau konsultasi cepat melalui WhatsApp panitia admisi SMA.",
+        "tombol_daftar": "Daftar Online PPDB Pusat",
+        "tombol_brosur": "Unduh Brosur SMA (PDF)",
+        "tombol_wa": "WhatsApp Panitia Admisi",
+        "pesan_wa": "Halo Admisi SMA Methodist Lubuk Pakam, saya ingin konsultasi pendaftaran"
+      }
+    },
+    "alumni": {
+      "hero": {
+        "lencana": "Komisariat SMA Methodist Lubuk Pakam",
+        "judul": "Jejak Karya 4.800+ Alumni SMA Methodist di Penjuru Nusantara & Kancah Dunia",
+        "deskripsi": "Wadah resmi **Ikatan Alumni Methodist (IKAM) Komisariat SMA Methodist Lubuk Pakam**. Mengokohkan sinergi lintas dekade, memperluas cakrawala karier generasi penerus, dan membaktikan keahlian bagi kemajuan peradaban.",
+        "tombol_sensus": "Daftar Sensus Alumni",
+        "tombol_program": "Program IKAM Peduli",
+        "statistik": [
+          {
+            "nilai": "4.820+",
+            "periode": "1978 – 2024",
+            "keterangan": "Alumni tersebar di 26 provinsi & 14 negara",
+            "warna": "primary"
+          },
+          {
+            "nilai": "Rp 450 Jt",
+            "periode": "Tahun 2024/2025",
+            "keterangan": "Dana Abadi Beasiswa Berkelanjutan IKAM",
+            "warna": "secondary"
+          },
+          {
+            "nilai": "140+",
+            "periode": "Aktif",
+            "keterangan": "Mentor Karier & Pembimbing PTN/LN Siswa",
+            "warna": "tertiary"
+          }
+        ]
+      },
+      "sorotan": {
+        "label": "Refleksi Karakter & Kompetensi",
+        "judul": "Sorotan Jejak Sukses Alumni Lintas Profesi",
+        "deskripsi": "Dari Lubuk Pakam memimpin perubahan global. Representasi nilai integritas, ketekunan, dan keilmuan yang diasah di SMA Methodist.",
+        "direktori": "DIREKTORI TOKOH ALUMNI #2025"
+      },
+      "program": {
+        "label": "Dedikasi Nyata untuk Almamater",
+        "judul": "3 Pilar Program Strategis Alumni IKAM SMA",
+        "deskripsi": "Menjembatani transisi murid SMA Methodist Lubuk Pakam menuju gerbang perguruan tinggi ternama dan arena profesional global melalui dukungan pendanaan, kapabilitas, serta jejaring.",
+        "pilar": [
+          {
+            "ikon": "payments",
+            "judul": "Beasiswa 'Alumni Giving Back'",
+            "deskripsi": "Pengelolaan dana abadi mandiri senilai **Rp 450 Juta per tahun** yang dialokasikan khusus bagi siswa-siswi SMA Methodist berprestasi akademik dan non-akademik dari keluarga prasejahtera.",
+            "progres_label": "Penerima Manfaat Aktif",
+            "progres_nilai": "42 Siswa SMA",
+            "progres_persen": 84,
+            "progres_catatan": "Target 50 siswa tercapai 84% di semester genap",
+            "catatan": "100% biaya SPP & pengadaan buku cetak"
+          },
+          {
+            "ikon": "psychology",
+            "judul": "Mentorship Karir & Magang Kelas XII",
+            "deskripsi": "Program pendampingan personal satu-satu (1-on-1) oleh para alumni profesional. Membekali siswa dengan pemetaan jurusan universitas, kurasi portofolio beasiswa, simulasi wawancara PTN/LN, serta short internship saat libur semester.",
+            "angka": [
+              {
+                "nilai": "1:1",
+                "label": "Rasio Bimbingan Mentor"
+              },
+              {
+                "nilai": "92%",
+                "label": "Lolos PTN & Kampus Top"
+              }
+            ],
+            "catatan_ikon": "record_voice_over",
+            "catatan": "Klinik Esai Beasiswa & Portofolio SNBT/IUP"
+          },
+          {
+            "ikon": "hub",
+            "judul": "Bursa Jejaring Karir & Riset",
+            "deskripsi": "Jembatan kolaborasi bagi mahasiswa alumni yang sedang menempuh tugas akhir atau mencari peluang kerja mula. Menyediakan akses lowongan eksklusif di perusahaan rintisan maupun konglomerasi alumni Methodist di seluruh Indonesia.",
+            "daftar": [
+              {
+                "ikon": "corporate_fare",
+                "teks": "85+ Perusahaan Rekanan Afiliasi Alumni"
+              },
+              {
+                "ikon": "forum",
+                "teks": "Grup Komunikasi IKAM Career Hub Telegram"
+              },
+              {
+                "ikon": "science",
+                "teks": "Hibah Kolaborasi Riset Skripsi Rp 10 Jt/Project"
+              }
+            ],
+            "catatan_ikon": "badge",
+            "catatan": "Terbuka untuk Mahasiswa Semester 5-8"
+          }
+        ]
+      },
+      "sensus": {
+        "lencana": "Pendataan Resmi IKAM SMA",
+        "judul": "Sensus Database Alumni SMA Methodist",
+        "deskripsi": "Mari terus merajut persaudaraan dan membuka pintu rezeki bagi sesama alumni. Data Anda tersimpan aman dan hanya digunakan untuk keperluan koordinasi almamater, direktori alumni terverifikasi, dan program pembinaan adik kelas.",
+        "jaminan": [
+          {
+            "ikon": "verified_user",
+            "judul": "Kerahasiaan Terjamin",
+            "isi": "Data kontak tidak akan dipublikasikan secara terbuka tanpa persetujuan eksplisit Anda."
+          },
+          {
+            "ikon": "workspace_premium",
+            "judul": "Akses Kartu Anggota Digital",
+            "isi": "Dapatkan e-Card IKAM SMA Methodist dengan diskon rekanan merchant nasional."
+          }
+        ],
+        "kutipan": "Kekuatan almamater tidak hanya diukur dari megahnya gedung sekolah, melainkan seberapa kokoh kita saling menopang setelah meninggalkan gerbangnya.",
+        "kutipan_inisial": "IK",
+        "kutipan_nama": "Pengurus Harian IKAM SMA",
+        "kutipan_peran": "Komisariat Methodist Lubuk Pakam",
+        "opsi_judul": "Keterlibatan Program Kakak Asuh / Mentor",
+        "opsi_mentor": "**Bersedia menjadi narasumber/mentor adik kelas SMA:** Terlibat dalam webinar karir, klinik simulasi seleksi PTN/kedinasan/LN, atau sesi bimbingan daring satu-satu sesuai ketersediaan waktu luang Anda.",
+        "opsi_buletin": "Dapatkan buletin kuartalan kabar almamater dan informasi kegiatan reuni akbar lintas angkatan.",
+        "tombol": "Kirimkan Data Sensus IKAM SMA",
+        "pesan_berhasil": "Data sensus Anda telah tercatat di basis data IKAM SMA Methodist Lubuk Pakam dan akan diverifikasi pengurus."
+      },
+      "cta": {
+        "lencana": "Penerimaan Peserta Didik Baru (PPDB) 2025/2026",
+        "judul": "Siapkan Putera-Puteri Anda Menjadi Bagian dari Generasi Unggul Methodist",
+        "deskripsi": "Pendaftaran gelombang khusus SMA Methodist Lubuk Pakam telah dibuka. Dapatkan jalur beasiswa prestasi akademik & potongan khusus bagi keluarga alumni IKAM.",
+        "tombol_daftar": "Daftar PPDB SMA",
+        "tombol_brosur": "Unduh Brosur PDF",
+        "tombol_wa": "WhatsApp Admisi"
+      }
+    }
+  }
+}

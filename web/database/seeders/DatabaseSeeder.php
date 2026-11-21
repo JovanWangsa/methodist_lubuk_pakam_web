@@ -13,6 +13,7 @@ class DatabaseSeeder extends Seeder
     public function run(): void
     {
         $this->call([
+            HakAksesSeeder::class,
             AdminSeeder::class,
             SettingSeeder::class,
             UnitSeeder::class,

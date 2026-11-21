@@ -1,26 +1,55 @@
 <?php
 
-use App\Models\User;
-
-$super = User::ROLE_SUPER_ADMIN;
-$konten = User::ROLE_ADMIN_KONTEN;
-$ppdb = User::ROLE_ADMIN_PPDB;
+// Blok teks halaman unit: unit.{kode}.{halaman}. Guru hanya bisa membuka blok unitnya sendiri.
+$blokUnit = [];
+foreach (['tk' => 'TK', 'sd' => 'SD', 'smp' => 'SMP', 'sma' => 'SMA'] as $kode => $nama) {
+    $halaman = ['ringkasan' => 'Kartu & Sorotan di Halaman Unit Pendidikan', 'home' => 'Home', 'profil' => 'Profil', 'informasi' => 'Informasi', 'ppdb' => 'PPDB Khusus'];
+    if ($kode === 'sma') {
+        $halaman['alumni'] = 'Alumni';
+    }
+    foreach ($halaman as $kunci => $judul) {
+        $blokUnit["unit.{$kode}.{$kunci}"] = [
+            'judul' => "{$nama}: {$judul}", 'grup' => 'unit', 'unit' => $kode,
+            'halaman' => $kunci === 'ringkasan' ? 'unit.index' : 'unit.'.$kunci, 'parameter' => $kunci === 'ringkasan' ? [] : [$kode],
+        ];
+    }
+}
 
 return [
     /*
-    | Menu samping panel admin. 'peran' = siapa yang boleh melihat dan membuka.
+    | Menu samping dasbor. 'izin' = cukup salah satu izin (config/izin.php) untuk melihatnya;
+    | 'hanya' = khusus peran tertentu (misalnya menu siswa).
     */
     'menu' => [
-        ['label' => 'Dasbor', 'ikon' => 'dashboard', 'route' => 'admin.dasbor', 'aktif' => 'admin.dasbor', 'peran' => [$super, $konten, $ppdb]],
-        ['judul' => 'Konten Website', 'peran' => [$super, $konten]],
-        ['label' => 'Slide', 'ikon' => 'slideshow', 'route' => 'admin.slide.index', 'aktif' => 'admin.slide.*', 'peran' => [$super, $konten]],
-        ['label' => 'Angka', 'ikon' => 'analytics', 'route' => 'admin.konten.index', 'param' => ['grup' => 'angka'], 'aktif' => 'admin.konten.*', 'grup' => 'angka', 'peran' => [$super, $konten]],
-        ['label' => 'Konten Sekolah', 'ikon' => 'article', 'route' => 'admin.konten.index', 'param' => ['grup' => 'konten'], 'aktif' => 'admin.konten.*', 'grup' => 'konten', 'peran' => [$super, $konten]],
-        ['label' => 'Partnership', 'ikon' => 'handshake', 'route' => 'admin.konten.edit', 'param' => ['kunci' => 'beranda.kemitraan'], 'aktif' => 'admin.konten.*', 'grup' => 'kemitraan', 'peran' => [$super, $konten]],
-        ['label' => 'Pengaturan', 'ikon' => 'settings', 'route' => 'admin.pengaturan.edit', 'aktif' => 'admin.pengaturan.*', 'peran' => [$super, $konten]],
-        ['judul' => 'Sistem', 'peran' => [$super]],
-        ['label' => 'Pengguna', 'ikon' => 'groups', 'route' => 'admin.pengguna.index', 'aktif' => 'admin.pengguna.*', 'peran' => [$super]],
-        ['label' => 'Log Aktivitas', 'ikon' => 'history', 'route' => 'admin.aktivitas', 'aktif' => 'admin.aktivitas', 'peran' => [$super]],
+        ['label' => 'Dasbor', 'ikon' => 'dashboard', 'route' => 'admin.dasbor', 'aktif' => 'admin.dasbor', 'izin' => ['dasbor.lihat']],
+        ['label' => 'Status Pendaftaran', 'ikon' => 'how_to_reg', 'route' => 'admin.siswa.status', 'aktif' => 'admin.siswa.*', 'izin' => ['ppdb.status_sendiri'], 'hanya' => ['siswa']],
+
+        ['judul' => 'PPDB', 'izin' => ['ppdb.lihat', 'ppdb.kelola']],
+        ['label' => 'Pendaftar', 'ikon' => 'person_search', 'route' => 'admin.ppdb.index', 'aktif' => 'admin.ppdb.*', 'izin' => ['ppdb.lihat']],
+        ['label' => 'Jalur Pendaftaran', 'ikon' => 'alt_route', 'route' => 'admin.data.index', 'param' => ['sumber' => 'ppdb_jalur'], 'sumber' => 'ppdb_jalur', 'izin' => ['ppdb.kelola']],
+        ['label' => 'Gelombang', 'ikon' => 'event_upcoming', 'route' => 'admin.data.index', 'param' => ['sumber' => 'ppdb_gelombang'], 'sumber' => 'ppdb_gelombang', 'izin' => ['ppdb.kelola']],
+        ['label' => 'Biaya', 'ikon' => 'payments', 'route' => 'admin.data.index', 'param' => ['sumber' => 'ppdb_biaya'], 'sumber' => 'ppdb_biaya', 'izin' => ['ppdb.kelola']],
+        ['label' => 'Syarat Dokumen', 'ikon' => 'folder_shared', 'route' => 'admin.data.index', 'param' => ['sumber' => 'ppdb_syarat'], 'sumber' => 'ppdb_syarat', 'izin' => ['ppdb.kelola']],
+        ['label' => 'Tahun Ajaran', 'ikon' => 'calendar_month', 'route' => 'admin.data.index', 'param' => ['sumber' => 'tahun_ajaran'], 'sumber' => 'tahun_ajaran', 'izin' => ['ppdb.kelola']],
+
+        ['judul' => 'Unit Pendidikan', 'izin' => ['unit.kelola', 'unit.kelola_sendiri', 'informasi.kelola', 'alumni.kelola', 'pengumuman.kelola']],
+        ['label' => 'Pengumuman', 'ikon' => 'campaign', 'route' => 'admin.data.index', 'param' => ['sumber' => 'pengumuman'], 'sumber' => 'pengumuman', 'izin' => ['pengumuman.kelola']],
+        ['label' => 'Berita Unit', 'ikon' => 'newspaper', 'route' => 'admin.data.index', 'param' => ['sumber' => 'informasi'], 'sumber' => 'informasi', 'izin' => ['informasi.kelola']],
+        ['label' => 'Data Unit', 'ikon' => 'domain', 'route' => 'admin.unit.index', 'aktif' => 'admin.unit.*', 'izin' => ['unit.kelola', 'unit.kelola_sendiri'], 'sumber_grup' => 'unit'],
+        ['label' => 'Teks Halaman Unit', 'ikon' => 'edit_note', 'route' => 'admin.konten.index', 'param' => ['grup' => 'unit'], 'aktif' => 'admin.konten.*', 'grup' => 'unit', 'izin' => ['unit.kelola', 'unit.kelola_sendiri']],
+        ['label' => 'Sensus Alumni', 'ikon' => 'diversity_3', 'route' => 'admin.data.index', 'param' => ['sumber' => 'alumni'], 'sumber' => 'alumni', 'izin' => ['alumni.kelola']],
+
+        ['judul' => 'Konten Website', 'izin' => ['konten.kelola', 'slide.kelola', 'pengaturan.kelola']],
+        ['label' => 'Slide', 'ikon' => 'slideshow', 'route' => 'admin.slide.index', 'aktif' => 'admin.slide.*', 'izin' => ['slide.kelola']],
+        ['label' => 'Angka', 'ikon' => 'analytics', 'route' => 'admin.konten.index', 'param' => ['grup' => 'angka'], 'aktif' => 'admin.konten.*', 'grup' => 'angka', 'izin' => ['konten.kelola']],
+        ['label' => 'Konten Sekolah', 'ikon' => 'article', 'route' => 'admin.konten.index', 'param' => ['grup' => 'konten'], 'aktif' => 'admin.konten.*', 'grup' => 'konten', 'izin' => ['konten.kelola']],
+        ['label' => 'Partnership', 'ikon' => 'handshake', 'route' => 'admin.konten.edit', 'param' => ['kunci' => 'beranda.kemitraan'], 'aktif' => 'admin.konten.*', 'grup' => 'kemitraan', 'izin' => ['konten.kelola']],
+        ['label' => 'Pengaturan', 'ikon' => 'settings', 'route' => 'admin.pengaturan.edit', 'aktif' => 'admin.pengaturan.*', 'izin' => ['pengaturan.kelola']],
+
+        ['judul' => 'Sistem', 'izin' => ['pengguna.kelola', 'aktivitas.lihat']],
+        ['label' => 'Pengguna', 'ikon' => 'groups', 'route' => 'admin.pengguna.index', 'aktif' => 'admin.pengguna.*', 'izin' => ['pengguna.kelola']],
+        ['label' => 'Peran & Izin', 'ikon' => 'admin_panel_settings', 'route' => 'admin.peran', 'aktif' => 'admin.peran', 'izin' => ['pengguna.kelola']],
+        ['label' => 'Log Aktivitas', 'ikon' => 'history', 'route' => 'admin.aktivitas', 'aktif' => 'admin.aktivitas', 'izin' => ['aktivitas.lihat']],
     ],
 
     /*
@@ -30,6 +59,7 @@ return [
         'angka' => ['judul' => 'Angka', 'keterangan' => 'Angka dan statistik yang tampil di Homepage dan halaman Sejarah.'],
         'konten' => ['judul' => 'Konten Sekolah', 'keterangan' => 'Teks, visi misi, sejarah, galeri, dan bagian yang tampil di beberapa halaman.'],
         'kemitraan' => ['judul' => 'Partnership', 'keterangan' => 'Daftar kemitraan strategis di Homepage.'],
+        'unit' => ['judul' => 'Teks Halaman Unit', 'keterangan' => 'Judul, deskripsi, dan tombol di halaman Home, Profil, Informasi, PPDB, dan Alumni tiap unit. Daftar (guru, misi, fasilitas, dst.) diubah di menu Data Unit.'],
     ],
 
     /*
@@ -57,13 +87,14 @@ return [
         'global.tombol_ppdb' => ['judul' => 'Tombol Banner PPDB', 'grup' => 'konten', 'halaman' => 'beranda'],
         'global.ppdb_mengambang' => ['judul' => 'Kotak PPDB Mengambang', 'grup' => 'konten', 'halaman' => 'beranda', 'keterangan' => 'Kotak kecil di kanan bawah setiap halaman.'],
         'global.footer' => ['judul' => 'Tautan Footer', 'grup' => 'konten', 'halaman' => 'beranda'],
-    ],
+        'unit.utama' => ['judul' => 'Halaman Unit Pendidikan (pengelompokan)', 'grup' => 'unit', 'halaman' => 'unit.index'],
+    ] + $blokUnit,
 
     /*
     | Kolom teknis (class Tailwind, posisi grafik, nama rute) yang disembunyikan dari formulir
     | supaya tampilan tetap sama persis dengan desain Stitch. Nilainya dipertahankan saat menyimpan.
     */
-    'kolom_teknis' => ['kelas', 'rute', 'sisi', 'tag', 'jenis', 'x', 'y', 'label_y', 'label_warna', 'label_ukuran', 'label_tebal', 'latar'],
+    'kolom_teknis' => ['kelas', 'rute', 'parameter', 'warna', 'ikon', 'lencana_ikon', 'kartu_ikon', 'program_ikon', 'catatan_ikon', 'sisi', 'tag', 'jenis', 'x', 'y', 'label_y', 'label_warna', 'label_ukuran', 'label_tebal', 'latar'],
 
     /*
     | Label ramah untuk nama kolom. Kolom lain ditampilkan dari namanya (garis bawah jadi spasi).

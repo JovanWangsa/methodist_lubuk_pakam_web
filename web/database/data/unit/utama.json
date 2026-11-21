@@ -1,0 +1,107 @@
+{
+  "konten": {
+    "hero": {
+      "lencana": "Kontinum Pendidikan Terpadu 15+ Tahun",
+      "judul_1": "Unit Pendidikan Terpadu",
+      "judul_2": "Methodist Lubuk Pakam",
+      "deskripsi": "Membina masa depan dari usia emas hingga gerbang universitas. Melalui integrasi iman Kristiani, kematangan karakter, dan standar akademik bereputasi global, kami membimbing setiap tunas bangsa tumbuh menjadi pemimpin berdampak.",
+      "statistik": [
+        {
+          "nilai": "4",
+          "label": "Jenjang Terpadu"
+        },
+        {
+          "nilai": "100%",
+          "label": "Akreditasi A Unggul"
+        },
+        {
+          "nilai": "35+",
+          "label": "Klub Eksplorasi"
+        },
+        {
+          "nilai": "15 Th",
+          "label": "Pilar Holistik"
+        }
+      ]
+    },
+    "matriks": {
+      "label": "Peta Pertumbuhan",
+      "judul": "Matriks Kontinum Kurikulum Antar Jenjang",
+      "deskripsi": "Penyelarasan pedagogis yang berkesinambungan memastikan siswa tidak mengalami jurang adaptasi saat berpindah jenjang, melainkan terus bertumbuh secara terstruktur."
+    },
+    "fasilitas": {
+      "label": "Fasilitas Terpadu",
+      "judul": "Ekosistem Kampus Modern & Suportif",
+      "deskripsi": "Didukung infrastruktur modern seluas lebih dari 2 hektar di pusat kota Lubuk Pakam guna mendukung eksplorasi tanpa batas."
+    }
+  },
+  "dimensi": [
+    {
+      "nama": "Fokus Bahasa",
+      "capaian": {
+        "tk": "English Phonics, Kosakata Tematik, Percakapan Dasar",
+        "sd": "Grammar Essentials, Reading Comprehension, Bilingual Science",
+        "smp": "Academic Writing, Speech, English Debate & Literature",
+        "sma": "IELTS/TOEFL Prep, Riset Ilmiah Dwibahasa, Karya Tulis Ilmiah"
+      }
+    },
+    {
+      "nama": "Matematika & Sains",
+      "capaian": {
+        "tk": "Konsep Angka Visual, Pola, Eksperimen Air & Warna",
+        "sd": "Metode CPA Singapura, Soal Cerita Harian, Dasar Algoritma",
+        "smp": "Praktikum Fisika/Kimia/Biologi, Logika Arduino, Pengolahan Data",
+        "sma": "Kalkulus, Fisika Analitik, Biologi Molekuler, Simulasi SNBT/UTBK"
+      }
+    },
+    {
+      "nama": "Teknologi & Coding",
+      "capaian": {
+        "tk": "Literasi Digital Aman, Puzzle Interaktif Touchscreen",
+        "sd": "Scratch visual coding, Animasi sederhana, Digital Art",
+        "smp": "Pemrograman C++ dasar (Arduino), Sensor IoT, Desain 3D",
+        "sma": "Python untuk Data, Web Dev Fundamental, Desain UI/UX"
+      }
+    },
+    {
+      "nama": "Pendidikan Karakter & Iman",
+      "capaian": {
+        "tk": "Kisah Alkitab Ceria, Berbagi, Doa Sederhana Harian",
+        "sd": "Devosi Pagi, Kebiasaan Tertib, Pelayanan Teman Sebaya",
+        "smp": "Retreat Remaja, Mentoring Karakter, Kepemimpinan OSIS",
+        "sma": "Etika Kepemimpinan Kristen, Live-in Sosial, Konseling Karir"
+      }
+    },
+    {
+      "nama": "Peluang Prestasi",
+      "capaian": {
+        "tk": "Lomba Mewarnai, Pentas Seni, Storytelling Cilik",
+        "sd": "Olimpiade Math & Science SD, Paduan Suara, Pramuka Siaga",
+        "smp": "OSN SMP, FLS2N, Turnamen Basket & Futsal, Kompetisi Robotik",
+        "sma": "OSN Nasional, Karya Ilmiah Remaja (KIR), Debat Parlemen, Lolos PTN"
+      }
+    }
+  ],
+  "fasilitas": [
+    {
+      "nama": "Auditorium Wesley",
+      "ikon": "theater_comedy",
+      "deskripsi": "Kapasitas 1.000 tempat duduk dengan tata akustik prima untuk seminar, pentas seni, dan wisuda akbar tahunan."
+    },
+    {
+      "nama": "Laboratorium MIPA",
+      "ikon": "science",
+      "deskripsi": "3 unit laboratorium terpisah (Fisika, Kimia, Biologi) dengan peralatan digital mutakhir berstandar universitas."
+    },
+    {
+      "nama": "Indoor Sport Center",
+      "ikon": "sports_basketball",
+      "deskripsi": "Gelanggang olahraga tertutup multifungsi untuk basket, bulutangkis, futsal, dan kegiatan ekstrakurikuler bela diri."
+    },
+    {
+      "nama": "Kapel & Ruang Doa",
+      "ikon": "church",
+      "deskripsi": "Pusat pembinaan rohani untuk ibadah mingguan siswa, persekutuan doa guru, dan pembimbingan pastoral pribadi."
+    }
+  ]
+}

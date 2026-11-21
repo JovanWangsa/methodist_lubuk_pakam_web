@@ -31,19 +31,30 @@ Arsitektur: **Laravel 13 untuk front-end dan back-end, MySQL (phpMyAdmin) untuk 
 - [x] Upload foto otomatis diubah ke WebP ukuran 640, 1280, 1920 px (ekstensi GD bawaan PHP); katalog PDF bisa diunggah
 - [x] CSS admin terpisah (`public/css/admin.css`), sehingga CSS halaman publik tidak bertambah
 - [x] Perbaikan: slide dan unit di cache disimpan sebagai array, karena Laravel 13 menolak membuka objek dari cache
-- [ ] Halaman 4 sampai 25 (Unit Pendidikan): menunggu ekspor desain Stitch
+- [x] Unit Pendidikan: halaman pengelompokan 4 unit, lalu Home, Profil, Informasi, PPDB khusus tiap unit (+ Alumni khusus SMA). Satu model per jenis halaman (desain Stitch terlengkap: Home/Profil/Informasi/PPDB dari SD, Alumni dari SMA), navigasi unit model TK di kanan dan bisa digeser, tombol kembali ke Unit Pendidikan
+- [x] PPDB online 3 langkah (`/daftar`): data calon siswa, orang tua/wali, unggah KK & akta, nomor PPDB-2026-SD-0001. Dari halaman PPDB unit, jenjang terkunci; dari `/daftar`, jenjang bebas dipilih. Draf otomatis dihapus setelah 7 hari (`model:prune` harian)
+- [x] Halaman PPDB (unit dan utama) tanpa banner PPDB dan kotak PPDB mengambang
+- [x] Dasbor berperan (pola shadcn-admin): Super Admin, Admin Konten, Admin PPDB, Guru (terbatas unitnya), Siswa (status PPDB & pengumuman). Sidebar ciut, palet Ctrl+K, tema gelap, tabel dengan cari/saring/urut/halaman
+- [x] Database: 38 tabel (lihat `docs/erd.dbml`), termasuk RBAC `roles`/`permissions`/`permission_role`
+- [ ] Desain Stitch halaman PPDB utama (Langkah 1 sampai 3): tampilan `/daftar` saat ini sementara, disusun dari token desain yang sama
 
-Menu Unit Pendidikan, E-Learning, dan Daftar masih menampilkan halaman "sedang dibangun" sampai halamannya selesai.
+Menu E-Learning masih menampilkan halaman "sedang dibangun".
 
-## Panel admin
+## Dasbor (admin, guru, siswa)
 
-Buka http://localhost:8000/admin dan masuk dengan `ADMIN_EMAIL` dan `ADMIN_PASSWORD` dari `web/.env` (dibuat oleh seeder). Ganti password setelah login pertama lewat menu nama Anda di kanan atas.
+Buka http://localhost:8000/admin dan masuk dengan `ADMIN_EMAIL` dan `ADMIN_PASSWORD` dari `web/.env` (dibuat oleh seeder). Ganti password setelah login pertama lewat menu nama Anda di kiri bawah.
 
 | Peran | Bisa membuka |
 | --- | --- |
-| Super Admin | Semua menu, termasuk Pengguna dan Log Aktivitas |
-| Admin Konten | Dasbor, Slide, Angka, Konten Sekolah, Partnership, Pengaturan |
-| Admin PPDB | Dasbor (modul PPDB menyusul di Sprint 3) |
+| Super Admin | Semua menu, termasuk Pengguna, Peran & Izin, Log Aktivitas |
+| Admin Konten | Konten website, Data Unit semua unit, Berita, Pengumuman, Sensus Alumni |
+| Admin PPDB | Pendaftar (verifikasi, terima, tolak, ekspor CSV), Jalur, Gelombang, Biaya, Syarat, Tahun Ajaran, Pengumuman |
+| Guru | Data Unit, identitas, teks halaman, berita, dan pengumuman **unitnya sendiri** |
+| Siswa | Status pendaftaran PPDB dan pengumuman unitnya |
+
+- Izin tiap peran ada di `web/config/izin.php` dan diisi ke tabel `roles`, `permissions`, `permission_role` oleh `HakAksesSeeder`. Halaman Peran & Izin menampilkan matriksnya.
+- Akun Guru dibuat Super Admin di menu Pengguna dengan kolom Unit. Akun Siswa dibuat otomatis saat pendaftar diubah ke status Diterima; siswa menerima email tautan untuk membuat password.
+- Data unit (guru, misi, fasilitas, agenda, dst.) dikelola satu modul umum; daftar kolom dan isiannya ada di `web/config/dasbor.php`.
 
 - Formulir Angka, Konten Sekolah, dan Partnership dibuat otomatis dari isi blok di tabel `konten_blok`. Daftar blok yang bisa diubah dan labelnya ada di `web/config/admin.php`. Class Tailwind, posisi grafik, dan nama rute tidak ditampilkan di formulir dan selalu dipertahankan, sehingga tampilan tetap sama dengan desain Stitch.
 - Foto dan dokumen yang diunggah disimpan di `public/unggahan/` (tidak ikut Git). Di hosting, folder ini berada di `public_html/unggahan/`.

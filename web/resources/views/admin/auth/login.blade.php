@@ -3,7 +3,7 @@
 @section('judul', 'Masuk')
 
 @section('isi')
-<h1 class="font-headline-sm text-headline-sm text-primary mb-space-md">Masuk ke panel admin</h1>
+<h1 class="font-headline-sm text-headline-sm text-primary mb-space-md">Masuk ke dasbor sekolah</h1>
 <form method="POST" action="{{ route('admin.login.kirim') }}" class="space-y-space-md" novalidate>
     @csrf
     <div>

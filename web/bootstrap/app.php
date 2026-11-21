@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Middleware\PastikanIzin;
 use App\Http\Middleware\PastikanPeran;
 use Illuminate\Foundation\Application;
 use Illuminate\Foundation\Configuration\Exceptions;
@@ -14,7 +15,7 @@ return Application::configure(basePath: dirname(__DIR__))
         health: '/up',
     )
     ->withMiddleware(function (Middleware $middleware): void {
-        $middleware->alias(['peran' => PastikanPeran::class]);
+        $middleware->alias(['peran' => PastikanPeran::class, 'izin' => PastikanIzin::class]);
         $middleware->redirectGuestsTo(fn () => route('admin.login'));
         $middleware->redirectUsersTo(fn () => route('admin.dasbor'));
     })

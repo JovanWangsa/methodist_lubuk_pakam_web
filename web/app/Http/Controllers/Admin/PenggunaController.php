@@ -17,7 +17,10 @@ class PenggunaController extends Controller
     public function index(): View
     {
         return view('admin.pengguna.index', [
-            'pengguna' => User::query()->orderByDesc('is_active')->orderBy('name')->get(),
+            'pengguna' => User::query()->with('unit')
+                ->when(request('peran'), fn ($q, $peran) => $q->where('role', $peran))
+                ->when(request('q'), fn ($q, $cari) => $q->where(fn ($q) => $q->where('name', 'like', "%{$cari}%")->orWhere('email', 'like', "%{$cari}%")))
+                ->orderByDesc('is_active')->orderBy('name')->paginate(20)->withQueryString(),
         ]);
     }
 
@@ -77,8 +80,10 @@ class PenggunaController extends Controller
             'name' => ['required', 'string', 'max:100'],
             'email' => ['required', 'email', 'max:150', Rule::unique('users', 'email')->ignore($pengguna)],
             'role' => ['required', Rule::in(array_keys(User::NAMA_PERAN))],
+            // Guru dan siswa wajib ditautkan ke satu unit; peran admin boleh tanpa unit.
+            'unit_id' => [Rule::requiredIf(in_array($request->input('role'), [User::ROLE_GURU, User::ROLE_SISWA], true)), 'nullable', 'exists:units,id'],
             'password' => [$pengguna ? 'nullable' : 'required', 'confirmed', Password::min(8)->letters()->numbers()],
-        ], [], ['name' => 'nama', 'role' => 'peran']);
+        ], [], ['name' => 'nama', 'role' => 'peran', 'unit_id' => 'unit']);
 
         $data['is_active'] = $request->boolean('is_active');
 

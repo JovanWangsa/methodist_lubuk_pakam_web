@@ -95,7 +95,7 @@ class EditorBlok
             return $asli;
         }
 
-        if (is_string($kolom) && $this->foto($kolom)) {
+        if (is_string($kolom) && $this->foto($kolom) && ! is_array($asli)) {
             if ($berkas instanceof UploadedFile) {
                 return PengolahGambar::simpan($berkas, 'konten');
             }

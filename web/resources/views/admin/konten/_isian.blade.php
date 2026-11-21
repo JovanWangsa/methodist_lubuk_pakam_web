@@ -11,7 +11,7 @@
 
 @if ($teksKolom !== '' && $editor->teknis($teksKolom, $nilai))
     {{-- kolom teknis: tidak ditampilkan, nilainya dipertahankan saat menyimpan --}}
-@elseif ($teksKolom !== '' && $editor->foto($teksKolom))
+@elseif ($teksKolom !== '' && $editor->foto($teksKolom) && ! is_array($nilai))
     <div class="space-y-1">
         <span class="a-label">{{ $label }}</span>
         <div class="flex items-center gap-space-md">

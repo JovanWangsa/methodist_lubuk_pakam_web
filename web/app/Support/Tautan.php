@@ -6,10 +6,26 @@ use App\Models\Setting;
 
 class Tautan
 {
-    /** Tautan WhatsApp admin dari pengaturan no_admin_wa. */
-    public static function whatsapp(): string
+    /**
+     * Tautan WhatsApp. Tanpa argumen memakai nomor admin dari pengaturan no_admin_wa;
+     * halaman unit mengirim nomor unitnya sendiri. Pesan pembuka opsional.
+     */
+    public static function whatsapp(?string $nomor = null, ?string $pesan = null): string
     {
-        return 'https://wa.me/'.preg_replace('/\D/', '', Setting::ambil('no_admin_wa', ''));
+        $tautan = 'https://wa.me/'.preg_replace('/\D/', '', $nomor ?? Setting::ambil('no_admin_wa', ''));
+
+        return $pesan ? $tautan.'?text='.rawurlencode($pesan) : $tautan;
+    }
+
+    /** Nomor 62xxxxxxxxxx ditampilkan sebagai 0812-3456-7890. */
+    public static function nomorTampil(?string $nomor = null): string
+    {
+        $angka = preg_replace('/\D/', '', $nomor ?? Setting::ambil('no_admin_wa', ''));
+        if (str_starts_with($angka, '62')) {
+            $angka = '0'.substr($angka, 2);
+        }
+
+        return implode('-', array_filter([substr($angka, 0, 4), substr($angka, 4, 4), substr($angka, 8)]));
     }
 
     /** Tautan unduh katalog/brosur PDF dari pengaturan katalog_url. */

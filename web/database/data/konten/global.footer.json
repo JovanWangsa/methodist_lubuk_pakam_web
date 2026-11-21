@@ -2,19 +2,23 @@
   "unit": [
     {
       "teks": "KB - TK Methodist",
-      "rute": "unit.index"
+      "rute": "unit.home",
+      "parameter": "tk"
     },
     {
       "teks": "SD Methodist Lubuk Pakam",
-      "rute": "unit.index"
+      "rute": "unit.home",
+      "parameter": "sd"
     },
     {
       "teks": "SMP Methodist Lubuk Pakam",
-      "rute": "unit.index"
+      "rute": "unit.home",
+      "parameter": "smp"
     },
     {
       "teks": "SMA Methodist Lubuk Pakam",
-      "rute": "unit.index"
+      "rute": "unit.home",
+      "parameter": "sma"
     }
   ],
   "layanan": [

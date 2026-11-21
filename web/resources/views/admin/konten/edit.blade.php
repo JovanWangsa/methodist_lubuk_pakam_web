@@ -5,7 +5,7 @@
 @section('isi')
 <div class="flex flex-wrap items-center justify-between gap-space-sm mb-space-md">
     <a class="font-body-sm text-body-sm text-primary hover:underline" href="{{ route('admin.konten.index', $definisi['grup']) }}">&larr; {{ config('admin.grup.'.$definisi['grup'].'.judul') }}</a>
-    <a class="a-tombol-kedua px-space-sm py-1" href="{{ route($definisi['halaman']) }}" rel="noopener" target="_blank"><span aria-hidden="true" class="material-symbols-outlined text-[18px]">open_in_new</span> Lihat halaman</a>
+    <a class="a-tombol-kedua px-space-sm py-1" href="{{ route($definisi['halaman'], $definisi['parameter'] ?? []) }}" rel="noopener" target="_blank"><span aria-hidden="true" class="material-symbols-outlined text-[18px]">open_in_new</span> Lihat halaman</a>
 </div>
 @isset($definisi['keterangan'])
     <p class="font-body-md text-body-md text-on-surface-variant mb-space-md">{{ $definisi['keterangan'] }}</p>

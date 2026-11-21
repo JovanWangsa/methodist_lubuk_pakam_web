@@ -1,0 +1,978 @@
+{
+  "unit": {
+    "kode": "tk",
+    "nama": "TK Methodist Lubuk Pakam",
+    "nama_singkat": "TK Methodist",
+    "urutan": 1,
+    "jenjang": "PAUD/TK",
+    "label_jenjang": "PAUD & TK",
+    "rentang_usia": "Usia 3-6",
+    "deskripsi_singkat": "Pondasi eksplorasi ceria, stimulasi multisensori, penanaman karakter kasih, dan pembelajaran bilingual phonics sejak dini.",
+    "npsn": "10214022",
+    "akreditasi": "A (Unggul)",
+    "nilai_akreditasi": null,
+    "tahun_berdiri": null,
+    "alamat": "Jl. Gereja No. 17, Kompleks Methodist Lubuk Pakam, Kab. Deli Serdang, Sumatera Utara",
+    "telepon": "(061) 795-1234",
+    "whatsapp": null,
+    "email": null,
+    "jam_operasional": "Senin - Jumat 08.00 - 11.30 WIB",
+    "kuota_per_kelas": 16,
+    "punya_halaman_alumni": false,
+    "visi": "Menjadi wadah pembentukan generasi awal yang beriman teguh, cerdas, kreatif, ceria, dan penuh kasih Kristiani."
+  },
+  "guru": [
+    {
+      "nama": "Ibu Ruth Natalia, S.Pd.",
+      "jabatan": "Koordinator PAUD & Manajemen",
+      "label": "Kepala Sekolah Unit TK",
+      "warna": "primary",
+      "pendidikan": "S1 Pendidikan Guru PAUD",
+      "pengalaman_tahun": 14,
+      "bio": "Fokus kurikulum terintegrasi iman, kepemimpinan ramah anak, dan supervisi kualitas PAUD.",
+      "kepala": true
+    },
+    {
+      "nama": "Ibu Grace Pasaribu, S.Pd.",
+      "jabatan": "Spesialis Phonics & Literasi",
+      "label": "Wali Kelas TK-B",
+      "warna": "secondary",
+      "pendidikan": "Certified Jolly Phonics",
+      "pengalaman_tahun": null,
+      "bio": "Membimbing transisi kesiapan membaca & berhitung TK-B menuju jenjang SD dengan metode ceria."
+    },
+    {
+      "nama": "Ibu Hanna Simanjuntak, S.Pd.",
+      "jabatan": "Eksplorasi Seni & Keterampilan",
+      "label": "Wali Kelas TK-A",
+      "warna": "tertiary-container",
+      "pendidikan": "S1 Pendidikan Seni & Budaya",
+      "pengalaman_tahun": null,
+      "bio": "Ahli dalam menggali bakat kreasi visual anak, origami, lukis jari (finger painting), dan ekspresi diri."
+    },
+    {
+      "nama": "Ibu Melda Tarigan, A.Md.",
+      "jabatan": "Sensori Balita & Toilet Training",
+      "label": "Fasilitator Playgroup",
+      "warna": "primary-container",
+      "pendidikan": "Pelatihan Early Childhood Care",
+      "pengalaman_tahun": null,
+      "bio": "Pendampingan intensif adaptasi pertama balita di luar rumah dengan pendekatan afeksi yang sabar."
+    },
+    {
+      "nama": "Ibu Clara Silalahi, M.Psi.",
+      "jabatan": "Konsultan Perkembangan Anak",
+      "label": "Konsultan Psikologi",
+      "warna": "tertiary",
+      "pendidikan": "Magister Psikologi Profesi Anak",
+      "pengalaman_tahun": null,
+      "bio": "Evaluasi periodik tumbuh kembang, deteksi dini kebutuhan khusus belajar, dan sesi konsultasi orang tua."
+    }
+  ],
+  "statistik": {
+    "home": [
+      {
+        "label": "Rasio Guru-Murid",
+        "nilai": "1 : 8",
+        "keterangan": "Pendampingan Intensif",
+        "ikon": "diversity_3",
+        "warna": "primary"
+      },
+      {
+        "label": "Holistik Terpadu",
+        "nilai": "4 Pilar",
+        "keterangan": "Karakter, Kognitif, Motorik, Rohani",
+        "ikon": "psychology",
+        "warna": "tertiary"
+      },
+      {
+        "label": "Play-Based Learning",
+        "nilai": "100%",
+        "keterangan": "Bermain Sambil Belajar",
+        "ikon": "toys",
+        "warna": "secondary"
+      },
+      {
+        "label": "Akreditasi BAN PDM",
+        "nilai": "A (Unggul)",
+        "keterangan": "Standar Mutu PAUD Teruji",
+        "ikon": "workspace_premium",
+        "warna": "primary"
+      }
+    ],
+    "profil": [
+      {
+        "nilai": "A",
+        "label": "Akreditasi",
+        "keterangan": "BAN-PAUD & PNF Nasional",
+        "warna": "secondary"
+      },
+      {
+        "nilai": "3-6 Th",
+        "label": "Kelompok Usia",
+        "keterangan": "KB, TK-A, TK-B",
+        "warna": "primary"
+      },
+      {
+        "nilai": "1:12",
+        "label": "Rasio Guru & Murid",
+        "keterangan": "Ditambah 1 Asisten",
+        "warna": "tertiary"
+      },
+      {
+        "nilai": "100%",
+        "label": "Lulusan Siap SD",
+        "keterangan": "Masuk SD Favorit",
+        "warna": "aksen"
+      }
+    ],
+    "informasi": [
+      {
+        "nilai": "08.00",
+        "label": "Jam Masuk Belajar",
+        "warna": "primary"
+      },
+      {
+        "nilai": "1 : 12",
+        "label": "Rasio Guru & Murid",
+        "warna": "secondary"
+      },
+      {
+        "nilai": "100%",
+        "label": "Bebas Rokok & Higienis",
+        "warna": "tertiary"
+      }
+    ],
+    "ppdb": [
+      {
+        "label": "Akreditasi BAN PAUD",
+        "nilai": "A (Unggul)",
+        "keterangan": "Standar Mutu PAUD Teruji",
+        "warna": "primary"
+      },
+      {
+        "label": "Kuota Rombel",
+        "nilai": "2 Rombel",
+        "keterangan": "Maks. 16 Anak/Rombel",
+        "warna": "primary"
+      },
+      {
+        "label": "Diskon Gelombang 1",
+        "nilai": "s/d 25%",
+        "keterangan": "Uang Sarana & Fasilitas",
+        "warna": "aksen"
+      }
+    ]
+  },
+  "misi": [
+    {
+      "judul": "Pembiasaan Doa Harian & Kasih",
+      "deskripsi": "Menanamkan cinta kepada Tuhan lewat ibadah ceria, hafalan firman tematik, doa makan, dan doa penutup sebelum pulang secara bersahabat.",
+      "ikon": "church",
+      "warna": "secondary",
+      "catatan": [
+        {
+          "ikon": "favorite",
+          "teks": "Spiritualitas Dini"
+        }
+      ]
+    },
+    {
+      "judul": "Stimulasi Kognitif & Motorik",
+      "deskripsi": "Menstimulasi saraf motorik halus dan kasar lewat permainan montessori, sensory path, melipat, mewarnai, serta olahraga ketangkasan anak.",
+      "ikon": "extension",
+      "warna": "primary",
+      "catatan": [
+        {
+          "ikon": "directions_run",
+          "teks": "Perkembangan Motorik"
+        }
+      ]
+    },
+    {
+      "judul": "Hidup Bersih & Mandiri",
+      "deskripsi": "Membentuk kemandirian memakai sepatu, toilet training, mencuci tangan 6 langkah, merapikan mainan, dan mengonsumsi makanan bergizi sehat.",
+      "ikon": "clean_hands",
+      "warna": "tertiary",
+      "catatan": [
+        {
+          "ikon": "sanitizer",
+          "teks": "Disiplin & Higienis"
+        }
+      ]
+    },
+    {
+      "judul": "Dwibahasa Inggris-Indonesia",
+      "deskripsi": "Mengenalkan kosakata bahasa Inggris sehari-hari secara alami lewat nyanyian interaktif, cerita bergambar, dan salam komunikasi hangat.",
+      "ikon": "translate",
+      "warna": "secondary",
+      "catatan": [
+        {
+          "ikon": "public",
+          "teks": "Bilingual Early Habit"
+        }
+      ]
+    }
+  ],
+  "program": {
+    "sorotan": [
+      {
+        "kategori": "Sentra 01",
+        "judul": "Balok & Logika",
+        "deskripsi": "Melatih kemampuan spasial, visual geometri, daya analisis awal, pemecahan masalah (problem-solving), dan koordinasi motorik halus saat merancang konstruksi.",
+        "ikon": "view_in_ar",
+        "catatan": "Fokus: Spasial & Matematika Awal",
+        "warna": "secondary"
+      },
+      {
+        "kategori": "Sentra 02",
+        "judul": "Peran & Bahasa",
+        "deskripsi": "Mengasah empati sosial, perbendaharaan kosakata, keberanian berbicara di depan umum, literasi fonetik, dan kemampuan bekerjasama dalam tim.",
+        "ikon": "theater_comedy",
+        "catatan": "Fokus: Kosakata, Empati & Etiket",
+        "warna": "primary"
+      },
+      {
+        "kategori": "Sentra 03",
+        "judul": "Seni & Musik",
+        "deskripsi": "Mengekspresikan imajinasi orisinal melalui lukisan, kolase, ritme musik perkusi anak, gerak irama lagu pujian rohani, dan eksplorasi warna gembira.",
+        "ikon": "palette",
+        "catatan": "Fokus: Kreativitas & Irama Musikal",
+        "warna": "primary-fixed"
+      },
+      {
+        "kategori": "Sentra 04",
+        "judul": "Bahan Alam & Sensori",
+        "deskripsi": "Stimulasi taktil dan sensori motor melalui eksplorasi pasir kinetik, air, biji-bijian, daun, dan pengenalan flora-fauna sederhana mencintai ciptaan Tuhan.",
+        "ikon": "eco",
+        "catatan": "Fokus: Integrasi Sensori & Motorik Kasar",
+        "warna": "tertiary"
+      }
+    ],
+    "kurikulum": [
+      {
+        "kategori": "Literasi Dwibahasa",
+        "judul": "Metode Jolly Phonics",
+        "deskripsi": "Mengenalkan bunyi huruf (phonics sounds) dwibahasa Inggris-Indonesia melalui gerak tubuh, lagu, dan aksi sensori. Anak mampu membaca kata sederhana dengan riang tanpa beban ejaan kaku.",
+        "ikon": "abc",
+        "catatan_label": "Output TK-B:",
+        "catatan": "Lancar membaca kalimat 3-4 kata",
+        "warna": "secondary"
+      },
+      {
+        "kategori": "Motorik Halus",
+        "judul": "Sensori & Motorik Terarah",
+        "deskripsi": "Aktivitas clay modeling, meronce biji-bijian, sensori air dan pasir kinetik, serta latihan keseimbangan tubuh yang menstimulasi integrasi sensori dan kesiapan memegang pensil (fine motor skill).",
+        "ikon": "pan_tool",
+        "catatan_label": "Fasilitas Khusus:",
+        "catatan": "Sensory Wall & Arena Pasir Higienis",
+        "warna": "primary"
+      },
+      {
+        "kategori": "Ekspresi Seni",
+        "judul": "Musik, Vokal & Gerak Ceria",
+        "deskripsi": "Eksplorasi ritme alat musik perkusi sederhana, pianika awal, paduan suara cilik, dan tari kreasi anak untuk melatih rasa percaya diri tampil di hadapan umum dan kepekaan musikalitas.",
+        "ikon": "music_note",
+        "catatan_label": "Kegiatan Tahunan:",
+        "catatan": "Pentas Seni & Little Choir Performance",
+        "warna": "tertiary"
+      },
+      {
+        "kategori": "Pembinaan Karakter",
+        "judul": "Karakter & Renungan Harian",
+        "deskripsi": "Renungan pagi interaktif (morning devotions) dengan cerita Alkitab bergambar, menanamkan buah roh: kasih, sukacita, damai sejahtera, kesabaran, kemurahan, dan penguasaan diri.",
+        "ikon": "auto_stories",
+        "catatan_label": "Pembiasaan Inti:",
+        "catatan": "Doa Bersama & Sikap Saling Berbagi",
+        "warna": "secondary"
+      }
+    ]
+  },
+  "fase": [
+    {
+      "kode": "A",
+      "nama": "Kelompok TK-A (Usia 4 - 5 Tahun)",
+      "deskripsi": "Adaptasi perpisahan dengan orang tua, interaksi sosial teman sebaya, kemandirian makan & toilet, koordinasi motorik kasar/halus dasar, dan pengenalan warna serta bentuk.",
+      "warna": "secondary"
+    },
+    {
+      "kode": "B",
+      "nama": "Kelompok TK-B (Usia 5 - 6 Tahun)",
+      "deskripsi": "Kesiapan transisi masuk jenjang Sekolah Dasar (SD), literasi fonik kalimat sederhana, numerasi logika dasar, pemecahan masalah sederhana, dan kematangan emosi fokus belajar.",
+      "warna": "primary"
+    }
+  ],
+  "jadwal_operasional": [
+    {
+      "kode": "A",
+      "judul": "Kelompok TK-A",
+      "subjudul": "Usia 4 - 5 Tahun • Adaptasi & Kemandirian",
+      "hari": "Senin - Jumat",
+      "warna": "tertiary",
+      "waktu": [
+        {
+          "label": "Jam Belajar Efektif",
+          "jam": "08.00 – 11.30"
+        }
+      ],
+      "poin": [
+        "Adaptasi perpisahan dengan orang tua dan interaksi sosial teman sebaya.",
+        "Kemandirian makan & toilet serta koordinasi motorik kasar/halus dasar.",
+        "Minimal 4 tahun per 1 Juli 2025; tanpa tes calistung tertulis (observasi minat)."
+      ],
+      "catatan": "Khusus anak baru TK-A pada 2 minggu awal: masa transisi adaptasi santai hingga pukul 10.30 WIB."
+    },
+    {
+      "kode": "B",
+      "judul": "Kelompok TK-B",
+      "subjudul": "Usia 5 - 6 Tahun • Kesiapan Masuk SD",
+      "hari": "Senin - Jumat",
+      "warna": "secondary",
+      "waktu": [
+        {
+          "label": "Jam Belajar Efektif",
+          "jam": "08.00 – 11.30"
+        }
+      ],
+      "poin": [
+        "Literasi fonik kalimat sederhana dan numerasi logika dasar.",
+        "Pemecahan masalah sederhana dan kematangan emosi fokus belajar.",
+        "Minimal 5 tahun per 1 Juli 2025; jalur mulus masuk SD Methodist Lubuk Pakam."
+      ],
+      "catatan": null
+    }
+  ],
+  "jadwal_harian": [
+    {
+      "jam": "07.45 – 08.15",
+      "judul": "Morning Welcome & Doa",
+      "deskripsi": "Penyambutan ramah di gerbang oleh guru, menaruh sepatu sendiri, perapian tas, serta doa pagi bersama di kelas.",
+      "lokasi": "Pembiasaan Mandiri",
+      "ikon": "waving_hand"
+    },
+    {
+      "jam": "08.15 – 09.00",
+      "judul": "Circle Time & Fonik",
+      "deskripsi": "Membahas kalender, cuaca, lagu bertema rohani kristiani, serta pengenalan huruf/angka bertahap dengan metode Fonik ceria.",
+      "lokasi": "Literasi & Bahasa",
+      "ikon": "menu_book"
+    },
+    {
+      "jam": "09.00 – 09.45",
+      "judul": "Sentra Eksplorasi",
+      "deskripsi": "Bermain peran terarah, eksplorasi balok konstruksi, sains mini, seni mewarnai tekstur, serta pengasahan motorik halus.",
+      "lokasi": "Kreativitas Bebas",
+      "ikon": "extension"
+    },
+    {
+      "jam": "09.45 – 10.30",
+      "judul": "Snack & Toilet Training",
+      "deskripsi": "Makan bekal sehat bersama, membudayakan cuci tangan 6 langkah, doa makan, dan pendampingan buang air bersih mandiri.",
+      "lokasi": "Kebersihan Diri",
+      "ikon": "restaurant",
+      "sorot": true
+    },
+    {
+      "jam": "10.30 – 11.30",
+      "judul": "Motorik & Doa Pulang",
+      "deskripsi": "Gerak senam irama, permainan indoor playground, evaluasi perasaan hari ini, doa syukur, dan penjemputan terverifikasi.",
+      "lokasi": "Penjemputan Aman",
+      "ikon": "directions_run"
+    }
+  ],
+  "fasilitas": [
+    {
+      "nama": "Kelas Sejuk Sudut Tumpul",
+      "deskripsi": "Dilengkapi pendingin udara berpenyaring HEPA, furnitur berpelindung sudut tumpul (rounded corners), serta pencahayaan alami yang ramah mata balita.",
+      "ikon": "ac_unit",
+      "keterangan_1": "Ruang Kelas Ber-AC",
+      "keterangan_2": "Suhu 24°C - 26°C",
+      "ikon_keterangan": "thermostat",
+      "warna": "secondary"
+    },
+    {
+      "nama": "Lantai Karpet Busa Higienis",
+      "deskripsi": "Seluruh area belajar beralaskan busa EVA densitas tinggi anti-benturan. Didesinfeksi rutin setiap pagi dan sore guna mencegah penularan kuman.",
+      "ikon": "layers",
+      "keterangan_1": "Lantai EVA Foam",
+      "keterangan_2": "Redam Benturan & Aman Sendi"
+    },
+    {
+      "nama": "Indoor Soft Playground",
+      "deskripsi": "Wahana seluncuran mini berlapis spons lembut, terowongan merangkak, dan kolam bola steril untuk melatih koordinasi motorik kasar tanpa risiko luka.",
+      "ikon": "toys",
+      "keterangan_1": "Arena Bermain Dalam",
+      "keterangan_2": "Stimulasi Sensori Motorik",
+      "ikon_keterangan": "check",
+      "warna": "tertiary"
+    },
+    {
+      "nama": "Mini Traffic Park",
+      "deskripsi": "Miniatur jalan raya berpaving halus dengan marka zebra cross, rambu lalu lintas simulasi, serta sepeda roda tiga untuk edukasi ketertiban sejak dini.",
+      "ikon": "traffic",
+      "keterangan_1": "Taman Lalu Lintas",
+      "keterangan_2": "Literasi Keselamatan Publik"
+    },
+    {
+      "nama": "Pojok Baca Bergambar",
+      "deskripsi": "Koleksi lebih dari 400 buku cerita bergambar bertema budi pekerti, kisah Alkitab bergambar anak, sains satwa, dengan bean-bag empuk yang nyaman.",
+      "ikon": "local_library",
+      "keterangan_1": "Literasi Cilik",
+      "keterangan_2": "Cinta Buku Sejak Dini",
+      "ikon_keterangan": "menu_book",
+      "warna": "tertiary"
+    },
+    {
+      "nama": "Ruang UKS Balita Khusus",
+      "deskripsi": "Tempat tidur anak berpagar aman, timbangan tinggi & berat digital, obat pertolongan pertama pediatrik, serta pemantauan perawat sekolah siaga.",
+      "ikon": "medical_services",
+      "keterangan_1": "Kesehatan Siaga",
+      "keterangan_2": "Tanggap Cepat P3K Anak"
+    }
+  ],
+  "ekstrakurikuler": [],
+  "agenda": [
+    {
+      "tanggal": "2025-10-15",
+      "judul": "Field Trip Edukasi Luar Kelas",
+      "kategori": "Semester Ganjil",
+      "ikon": "park",
+      "deskripsi": "Kunjungan riang ke Kebun Binatang & Kebun Agrowisata Buah di kawasan Deli Serdang untuk mengenal flora, fauna, dan menyayangi ciptaan Tuhan.",
+      "lokasi": "Deli Serdang Botanical Tour",
+      "warna": "primary"
+    },
+    {
+      "tanggal": "2025-12-19",
+      "judul": "Pentas Seni Rohani Anak",
+      "kategori": "Natal & Paskah",
+      "ikon": "music_note",
+      "deskripsi": "Panggung keberanian murid menyanyikan kidung pujian, tarian gerak lagu, drama singkat kelahiran & kebangkitan Kristus di hadapan orang tua dan jemaat.",
+      "lokasi": "Aula Sekolah",
+      "warna": "secondary"
+    },
+    {
+      "tanggal": "2026-04-21",
+      "judul": "Hari Kartini & Parade Adat",
+      "kategori": "Apresiasi Budaya",
+      "ikon": "diversity_3",
+      "deskripsi": "Pawai budaya dengan busana adat Nusantara khas Sumatera Utara dan daerah lainnya untuk mengajarkan kebhinekaan dan toleransi.",
+      "lokasi": "Kompleks Methodist",
+      "warna": "tertiary"
+    },
+    {
+      "tanggal": "2026-10-28",
+      "judul": "Lomba Mewarnai Ceria & Kreasi",
+      "kategori": "Bulan Bahasa & Seni",
+      "ikon": "palette",
+      "deskripsi": "Ajang unjuk imajinasi pencampuran warna, kolase bahan alam, dan pameran mini karya seni cilik di aula sekolah.",
+      "lokasi": "Aula Sekolah",
+      "warna": "netral"
+    }
+  ],
+  "rekap_prestasi": [],
+  "prestasi": [],
+  "testimoni": [
+    {
+      "nama": "Ibu Felicia Sihombing",
+      "peran": "Mama dari Kenneth (TK-B)",
+      "inisial": "FS",
+      "warna": "primary",
+      "isi": "Dulu anak kami Kenneth sangat pemalu dan sulit berpisah di gerbang sekolah. Di TK Methodist, guru-gurunya luar biasa sabar menyambut setiap pagi. Sekarang baru 3 bulan sudah mandiri memakai sepatu sendiri, suka memimpin doa sebelum makan malam di rumah, dan berani tampil!"
+    },
+    {
+      "nama": "Bpk. Hendra Gunawan",
+      "peran": "Papa dari Clarissa (TK-A)",
+      "inisial": "HG",
+      "warna": "secondary",
+      "isi": "Yang paling kami kagumi adalah pendekatan bermain tanpa tekanan calistung berlebih, namun anak kami Clarissa justru membaca dengan sangat lancar dan percaya diri karena dikenalkan melalui kartu bunyi dan cerita bergambar yang menyenangkan."
+    },
+    {
+      "nama": "dr. Maria Christine",
+      "peran": "Mama dari Jonathan (Playgroup/TK)",
+      "inisial": "MC",
+      "warna": "tertiary",
+      "isi": "Fasilitas kelas bersih, ber-AC, dan area bermainnya sangat aman. Komunikasi buku penghubung dan grup kelas selalu transparan melaporkan menu makan dan perkembangan emosi anak setiap hari. Sangat kami rekomendasikan bagi keluarga muda di Lubuk Pakam."
+    }
+  ],
+  "galeri": [
+    {
+      "judul": "Circle Time",
+      "kategori": "Komunikasi & Karakter",
+      "deskripsi": "Menyapa teman, menceritakan perasaan, dan mendengarkan firman Tuhan serta doa pembuka pagi.",
+      "warna": "secondary"
+    },
+    {
+      "judul": "Snack Sehat Bersama",
+      "kategori": "Kemandirian & Adab",
+      "deskripsi": "Belajar cuci tangan mandiri, berdoa sebelum makan, adab makan sopan, dan membereskan kotak bekal sendiri.",
+      "warna": "primary"
+    },
+    {
+      "judul": "Senam Ceria",
+      "kategori": "Motorik Kasar & Sehat",
+      "deskripsi": "Olah gerak tubuh bugar melalui lagu ceria, melatih ketangkasan motorik kasar, stamina, dan koordinasi fisik.",
+      "warna": "tertiary"
+    },
+    {
+      "judul": "Bernyanyi Rohani",
+      "kategori": "Budi Pekerti Kristiani",
+      "deskripsi": "Mengisi hati anak dengan pujian rohani, mengajarkan kasih kepada Tuhan, toleransi, dan rasa syukur yang tulus.",
+      "warna": "secondary"
+    }
+  ],
+  "ppdb": {
+    "jalur": [
+      {
+        "kode": "kb",
+        "label": "Playgroup",
+        "nama": "Kelompok Bermain (KB)",
+        "deskripsi": "Untuk anak usia **3 - 4 tahun** yang memulai pengalaman pertama bersekolah.",
+        "ikon": "child_care",
+        "warna": "secondary",
+        "poin": [
+          "Usia minimal **3 tahun per Juli 2025**.",
+          "Pendampingan adaptasi pertama balita di luar rumah dengan pendekatan afeksi.",
+          "Tanpa tes baca-tulis-hitung; observasi kesiapan kemandirian & emosional."
+        ],
+        "catatan_label": "Kuota:",
+        "catatan": "Maks. 16 anak per rombel"
+      },
+      {
+        "kode": "tka",
+        "label": "TK-A",
+        "nama": "Kelompok TK-A (Usia 4 - 5 Tahun)",
+        "deskripsi": "Adaptasi sosial, kemandirian makan & toilet, serta pengenalan warna dan bentuk.",
+        "ikon": "toys",
+        "warna": "primary",
+        "poin": [
+          "Minimal **4 tahun per 1 Juli 2025**.",
+          "Tidak ada tes calistung tertulis (observasi minat).",
+          "Didampingi 2 guru pendamping per rombel."
+        ],
+        "catatan_label": "Observasi:",
+        "catatan": "Free Trial Class & Observasi Bermain"
+      },
+      {
+        "kode": "tkb",
+        "label": "TK-B",
+        "nama": "Kelompok TK-B (Usia 5 - 6 Tahun)",
+        "deskripsi": "Kesiapan transisi masuk SD: literasi fonik, numerasi logika dasar, dan kematangan emosi.",
+        "ikon": "school",
+        "warna": "aksen",
+        "poin": [
+          "Minimal **5 tahun per 1 Juli 2025**.",
+          "Jalur mulus masuk SD Methodist Lubuk Pakam.",
+          "Potongan khusus bagi alumni & bersaudara."
+        ],
+        "catatan_label": "Keuntungan:",
+        "catatan": "Kesinambungan langsung ke SD Methodist"
+      }
+    ],
+    "gelombang": [
+      {
+        "nama": "Early Bird Gelombang 1",
+        "mulai": "2025-01-02",
+        "selesai": "2025-02-28",
+        "keterangan": "Keringanan uang pembangunan hingga 20% & voucher seragam 30 pendaftar pertama",
+        "warna": "primary"
+      },
+      {
+        "nama": "Gelombang 2 (Reguler)",
+        "mulai": "2025-03-01",
+        "selesai": "2025-05-31",
+        "keterangan": "Free Trial Class & observasi bermain",
+        "warna": "secondary"
+      },
+      {
+        "nama": "Gelombang 3 (Sisa Kuota)",
+        "mulai": "2025-06-01",
+        "selesai": "2025-07-05",
+        "keterangan": "Dibuka bila masih ada kursi",
+        "warna": "netral"
+      }
+    ],
+    "biaya": [
+      {
+        "komponen": "Formulir & Observasi",
+        "deskripsi": "Sesi asesmen perkembangan anak melalui permainan stimulatif bersama tim konselor & guru TK (promo PPDB: Rp 0)",
+        "nominal": 150000,
+        "satuan": "Promo PPDB: Rp 0 (Bebas Biaya)",
+        "ikon": "assignment_turned_in",
+        "rincian": [
+          {
+            "ikon": "psychology",
+            "teks": "Observasi motorik & sensorik"
+          },
+          {
+            "ikon": "forum",
+            "teks": "Konsultasi tumbuh kembang anak"
+          },
+          {
+            "ikon": "menu_book",
+            "teks": "Buku panduan pengenalan sekolah"
+          }
+        ]
+      },
+      {
+        "komponen": "Paket Seragam Lengkap",
+        "deskripsi": "Paket busana anak berbahan katun lembut yang nyaman, adem, dan aman untuk kulit sensitif balita",
+        "nominal": 450000,
+        "satuan": "Total 3 Setel Lengkap",
+        "ikon": "checkroom",
+        "rincian": [
+          {
+            "ikon": "check",
+            "teks": "1 Setel Seragam Nasional TK Methodist"
+          },
+          {
+            "ikon": "check",
+            "teks": "1 Setel Kaos Olahraga & Celana Training"
+          },
+          {
+            "ikon": "check",
+            "teks": "1 Setel Batik Khas Yayasan Methodist LP"
+          }
+        ]
+      },
+      {
+        "komponen": "Uang Sarana & Fasilitas",
+        "deskripsi": "Pengembangan ruang ber-AC, wahana indoor playground ramah anak, perpustakaan mini, serta materi bermain terpadu",
+        "nominal": null,
+        "ikon": "apartment",
+        "label_rincian": "Diskon s/d 25%",
+        "rincian": [
+          {
+            "label": "Skema angsuran ringan",
+            "nilai": "3x tahap"
+          },
+          {
+            "label": "Potongan khusus",
+            "nilai": "Alumni & bersaudara"
+          },
+          {
+            "label": "Iuran perpustakaan",
+            "nilai": "Bebas tahun pertama"
+          }
+        ]
+      }
+    ],
+    "syarat": [
+      {
+        "nama": "Fotokopi Akta Kelahiran",
+        "keterangan": "Sebanyak 2 lembar (sebagai verifikasi usia sah masuk jenjang TK).",
+        "ikon": "badge"
+      },
+      {
+        "nama": "Fotokopi Kartu Keluarga (KK)",
+        "keterangan": "Sebanyak 2 lembar serta fotokopi KTP kedua orang tua/wali murid.",
+        "ikon": "family_restroom"
+      },
+      {
+        "nama": "Pasfoto Berwarna 3x4 (2 Lembar)",
+        "keterangan": "Pasfoto terbaru dengan latar belakang merah atau biru cerah.",
+        "ikon": "photo_camera_front"
+      },
+      {
+        "nama": "Riwayat Imunisasi",
+        "keterangan": "Salinan buku KIA / catatan imunisasi dasar.",
+        "ikon": "vaccines",
+        "khusus": true
+      }
+    ]
+  },
+  "konten": {
+    "ringkasan": {
+      "matriks_label": "TK (Usia 3-6)",
+      "kartu": {
+        "label": "KB - TK",
+        "ikon": "child_care",
+        "tagline": "Usia 3 - 6 Tahun • Golden Age",
+        "poin": [
+          "Reggio Emilia & Phonics",
+          "Motorik Kasar & Halus",
+          "Social-Emotional Guidance"
+        ]
+      },
+      "sorotan": {
+        "lencana": "Pendidikan Usia Emas (KB & TK)",
+        "lencana_ikon": "toys",
+        "judul": "Menumbuhkan Rasa Ingin Tahu dan Hati yang Penuh Kasih",
+        "deskripsi": "Di TK Methodist Lubuk Pakam, kami meyakini bahwa pembelajaran terbaik terjadi saat anak merasa aman, dicintai, dan didorong untuk bereksplorasi. Ruang kelas kami dirancang interaktif dengan sentuhan pendekatan Reggio Emilia untuk menumbuhkan imajinasi, kemandirian motorik, serta pondasi spiritual yang kuat.",
+        "fitur": [
+          {
+            "ikon": "translate",
+            "judul": "Bilingual Jolly Phonics",
+            "isi": "Metode fonik terstruktur untuk mengenalkan bahasa Inggris secara natural sejak usia 3 tahun."
+          },
+          {
+            "ikon": "draw",
+            "judul": "Sensory & Atelier",
+            "isi": "Stimulasi kinestetik dan eksplorasi warna guna memicu kreativitas multi-dimensi."
+          }
+        ],
+        "tombol": "Daftar KB / TK Sekarang",
+        "kartu_ikon": "diversity_3",
+        "kartu_judul": "Rasio 1:12 Guru-Siswa",
+        "kartu_isi": "Perhatian individual optimal"
+      }
+    },
+    "home": {
+      "hero": {
+        "lencana": "Taman Kanak-Kanak Methodist Lubuk Pakam",
+        "judul_1": "Membangun ",
+        "judul_aksen": "Pondasi Emas",
+        "judul_2": " Anak dengan Kasih & Keceriaan",
+        "deskripsi": "Menumbuhkan sukacita belajar di lingkungan ramah anak berbasis budi pekerti Kristiani, eksplorasi multisensori terpadu, dan stimulasi kemandirian sejak dini.",
+        "tombol_daftar": "Daftar Trial Class Gratis",
+        "tombol_kurikulum": "Eksplorasi Kurikulum TK",
+        "avatar": [
+          "TK",
+          "KB",
+          "A+"
+        ],
+        "bukti_judul": "Lingkungan Aman & Ramah Anak",
+        "bukti_isi": "Pendidik Penuh Kasih (S.Pd PAUD)",
+        "foto": [
+          {
+            "label": "Bernyanyi & Berdoa Bersama",
+            "ikon": "music_note",
+            "foto": null
+          },
+          {
+            "label": "Active Learning",
+            "ikon": "toys",
+            "foto": null
+          }
+        ],
+        "kartu": {
+          "ikon": "schedule",
+          "judul": "Rutinitas Pagi Ceria",
+          "isi": "Bernyanyi & berdoa bersama setiap hari pukul 07.30 WIB"
+        }
+      },
+      "sambutan": {
+        "label": "Sambutan Kepala Sekolah • Amsal 22:6",
+        "judul": "“Didiklah orang muda menurut jalan yang patut baginya, maka pada masa tuanyapun ia tidak akan menyimpang dari pada jalan itu.”",
+        "masa_bakti": "Mengabdi Lebih Dari 14 Tahun",
+        "paragraf": [
+          "Salam hangat dan sukacita dalam kasih Tuhan Yesus Kristus bagi segenap orang tua dan calon peserta didik baru. Masa usia dini adalah jendela keemasan (golden age) di mana setiap sentuhan cinta, kebiasaan baik, dan rasa aman akan terpatri menjadi pondasi karakter seumur hidup.",
+          "Di TK Methodist Lubuk Pakam, kami tidak sekadar mengajarkan membaca, menulis, dan berhitung secara alami tanpa paksaan, melainkan menumbuhkan rasa ingin tahu, empati kepada sesama, keberanian berekspresi, serta rasa hormat kepada Tuhan dan orang tua. Mari bersama-sama kita gandeng tangan mengantar buah hati menjadi pribadi yang ceria, cerdas, dan takut akan Tuhan."
+        ],
+        "program_ikon": "verified",
+        "program_judul": "Pendidik Berlisensi PG-PAUD",
+        "program_isi": "Pembinaan Karakter Kristiani di setiap kegiatan",
+        "tautan": "Baca Profil Lengkap TK"
+      },
+      "sorotan": {
+        "label": "Kurikulum Holistik Terpadu",
+        "judul": "Program Pembelajaran Sentra & Bermain Bermakna",
+        "deskripsi": "Menggunakan pendekatan BCCT (Beyond Centers and Circle Time) yang disesuaikan dengan tahapan tumbuh kembang motorik, kognitif, dan sosio-emosional anak usia 3-6 tahun."
+      },
+      "galeri": {
+        "label": "Rutinitas & Kegembiraan",
+        "judul": "Aktivitas Sehari-hari Murid TK",
+        "deskripsi": "Dokumentasi keceriaan dan pembiasaan nilai disiplin positif setiap hari di lingkungan sekolah yang aman, higienis, dan terawasi.",
+        "tautan": "Lihat Semua Dokumentasi"
+      },
+      "testimoni": {
+        "label": "Suara Keluarga Methodist",
+        "judul": "Kisah Perubahan Positif Buah Hati",
+        "deskripsi": "Bagaimana pendampingan penuh kasih guru-guru TK Methodist membentuk kemandirian dan rasa percaya diri siswa sejak dini."
+      },
+      "cta": {
+        "lencana": "Penerimaan Siswa Baru TK TP 2025/2026",
+        "judul": "Amankan Kuota Kelas Kecil TK Methodist Sekarang!",
+        "deskripsi": "Kuota terbatas maksimal 16 siswa per kelas untuk menjaga kualitas interaksi 1:8 rasio guru-murid. Dapatkan keringanan biaya uang pangkal bagi pendaftar gelombang pertama.",
+        "poin": [
+          "Trial Class Gratis",
+          "Konsultasi Kesiapan Sekolah",
+          "Tanpa Biaya Formulir Awal"
+        ],
+        "tombol_daftar": "Daftar Online PPDB TK",
+        "tombol_brosur": "Unduh Brosur TK (PDF)",
+        "tombol_wa": "Chat WA Panitia Admisi"
+      }
+    },
+    "profil": {
+      "hero": {
+        "label": "Profil Satuan Pendidikan Anak Usia Dini",
+        "lencana": "Akreditasi A (Unggul) BAN-PAUD",
+        "lencana_ikon": "verified",
+        "deskripsi": "Membangun pondasi emas kecerdasan, karakter kasih Kristiani, kemandirian motorik, dan keceriaan alami bagi tunas bangsa sejak usia tiga hingga enam tahun di lingkungan asri dan aman."
+      },
+      "kampus": {
+        "label": "Suasana Belajar Nyaman",
+        "judul": "Ruang Ramah Anak & Interaktif",
+        "lencana": "AC, CCTV 24 Jam & Taman Bermain",
+        "lencana_ikon": "verified_user",
+        "status": "Izin Dinas Pend. Deli Serdang",
+        "foto": null
+      },
+      "sambutan": {
+        "lencana": "Pesan Pimpinan Unit",
+        "judul": "“Masa Golden Age adalah Anugerah Tak Tergantikan — Meletakkan Batu Pertama Karakter dan Iman Sejati.”",
+        "kualifikasi": [
+          "Pendekatan Penuh Cinta Kasih",
+          "Sinergi Rutin Bersama Orang Tua"
+        ],
+        "paragraf": [
+          "Salam sejahtera dalam kasih Kristus bagi segenap orang tua terkasih. Masa usia dini adalah jendela waktu paling krusial ketika 80% fondasi kognitif, spiritual, dan emosional seorang anak terbentuk. Di TK Methodist Lubuk Pakam, kami tidak sekadar mengajar mereka menghafal angka atau huruf, melainkan menyalakan rasa ingin tahu alami, menuntun hati nurani agar peka terhadap kasih Allah, dan membina budi pekerti yang santun.",
+          "Dengan pendekatan kasih keibuan, fasilitas bermain edukatif yang steril, serta kolaborasi erat bersama ayah dan bunda, kami berkomitmen menjadi perpanjangan tangan keluarga dalam mengantarkan putra-putri Anda melangkah ke jenjang sekolah dasar dengan senyum percaya diri dan kepribadian terpuji."
+        ]
+      },
+      "visi": {
+        "label": "Arah & Fondasi Nilai",
+        "judul": "Visi & 4 Misi Strategis PAUD",
+        "deskripsi": "Menuntun langkah pertama anak-anak dengan kompas rohani yang kokoh dan stimulasi edukasi holistik berstandar unggul.",
+        "lencana": "Visi TK Methodist Lubuk Pakam",
+        "poin": [
+          "Beriman Teguh",
+          "Cerdas & Kreatif",
+          "Ceria & Penuh Kasih"
+        ]
+      },
+      "kurikulum": {
+        "label": "Fondasi Akademik & Karakter",
+        "judul": "Kurikulum Merdeka PAUD Plus",
+        "deskripsi": "Menggabungkan capaian pembelajaran Kurikulum Merdeka Kemendikbudristek dengan keunggulan khas Methodist: integrasi iman, phonics internasional, dan seni ekspresi anak.",
+        "lencana": "Sertifikasi Guru Jolly Phonics & Kurikulum PAUD"
+      },
+      "guru": {
+        "label": "Pendidik Berhati Gembala",
+        "judul": "Jajaran Guru & Pendidik PAUD",
+        "deskripsi": "Dipandu oleh tenaga pendidik sarjana PAUD berpengalaman yang sabar, hangat, tersertifikasi phonics, serta didampingi konsultan psikologi perkembangan anak."
+      },
+      "fase": {
+        "label": "Kelompok Usia",
+        "judul": "Kategori Jenjang Usia TK Methodist",
+        "deskripsi": "Proses observasi ramah anak tanpa tes baca-tulis-hitung yang memberatkan. Kami mengutamakan kesiapan kemandirian dan emosional anak.",
+        "foto_label": "Lingkungan Nyaman & Aman",
+        "foto_judul": "Bermain, Berdoa & Bertumbuh Bersama",
+        "foto_poin": [
+          "Ruang Kelas Ber-AC",
+          "CCTV 24 Jam",
+          "Taman Bermain Tertutup"
+        ],
+        "foto": null
+      },
+      "cta": {
+        "lencana": "Penerimaan Siswa Baru TK Methodist",
+        "judul": "Mari Bertumbuh Bersama Keluarga TK Methodist Lubuk Pakam",
+        "deskripsi": "Kunjungi kampus kami untuk merasakan langsung kehangatan kelas, fasilitas ramah anak, dan berbincang dengan kepala sekolah serta para guru.",
+        "poin": [
+          "Free Trial Class Gratis",
+          "Observasi Tanpa Tes Calistung",
+          "Keringanan Uang Pembangunan s/d 20%",
+          "Voucher Seragam 30 Pendaftar Pertama"
+        ],
+        "kartu_label": "Langkah Cepat Pendaftaran",
+        "kartu_judul": "Admisi Online & Informasi Biaya",
+        "kartu_isi": "Pilih jalur layanan pendaftaran yang paling sesuai dengan kebutuhan Bapak/Ibu:",
+        "tombol_daftar": "Daftar Online PPDB TK",
+        "tombol_brosur": "Unduh Brosur TK (PDF)",
+        "tombol_wa": "WhatsApp Admisi TK",
+        "pesan_wa": "Halo Panitia Admisi TK Methodist Lubuk Pakam, saya ingin konsultasi pendaftaran",
+        "jam_layanan": "Jam Layanan Kantor: Senin - Jumat (07.30 - 15.00 WIB)"
+      }
+    },
+    "informasi": {
+      "hero": {
+        "label": "Unit Early Childhood (Usia 4 - 6 Tahun)",
+        "judul": "Informasi Operasional, Fasilitas & Keseharian TK Methodist",
+        "deskripsi": "Menyediakan ruang tumbuh yang aman, penuh kasih kristiani, serta stimulasi motorik dan kognitif multi-sensori. Fondasi karakter unggul dimulai dari rasa gembira bersekolah sejak usia dini di Lubuk Pakam.",
+        "foto": null,
+        "kartu": {
+          "ikon": "smoke_free",
+          "judul": "100% Bebas Rokok",
+          "isi": "Zona Ramah & Higienis Anak"
+        }
+      },
+      "jadwal": {
+        "label": "Struktur Waktu Harian",
+        "judul": "Jadwal Operasional & Kelompok Belajar",
+        "ringkas": "Senin s/d Jumat • 08.00 – 11.30 WIB",
+        "alur_judul": "Alur Aktivitas & Pembiasaan Positif",
+        "alur_deskripsi": "Dirancang teratur dan berulang untuk menanamkan rasa aman, kemandirian motorik, serta kedisiplinan berlandaskan kasih sayang."
+      },
+      "fasilitas": {
+        "label": "Standard Keamanan & Sanitasi Tinggi",
+        "judul": "Fasilitas Khusus Ramah Anak",
+        "deskripsi": "Setiap sudut ruangan TK Methodist Lubuk Pakam dirancang bebas bahaya sudut tajam, higienis, dan ramah fisiologis balita demi perlindungan maksimal."
+      },
+      "ekstrakurikuler": {
+        "label": "Pengembangan Bakat & Minat",
+        "judul": "Program Ekstrakurikuler TK",
+        "deskripsi": ""
+      },
+      "agenda": {
+        "label": "Agenda Edukasi & Kreasi",
+        "judul": "Kegiatan Menyenangkan Sepanjang Tahun"
+      },
+      "prestasi": {
+        "label": "",
+        "judul": "",
+        "deskripsi": ""
+      },
+      "cta": {
+        "lencana": "Kuota Terbatas • 2 Rombongan Belajar",
+        "judul": "Daftarkan Putra-Putri Anda di TK Methodist Sekarang",
+        "deskripsi": "Dapatkan pengalaman masa kecil yang gembira, berkarakter jujur, dan berlandaskan kasih Kristus. Unduh rincian biaya atau hubungi panitia pendaftaran sekarang juga.",
+        "tombol_daftar": "Daftar Online PPDB TK",
+        "tombol_brosur": "Unduh Brosur TK (PDF)",
+        "pesan_wa": "Halo Panitia Admisi TK Methodist Lubuk Pakam, saya ingin tanya informasi pendaftaran TK"
+      }
+    },
+    "ppdb": {
+      "hero": {
+        "lencana": "ADMISI MURID BARU & PINDAHAN TK • TAHUN AJARAN 2025/2026",
+        "judul": "Penerimaan Siswa Baru (PPDB) TK & Playgroup",
+        "slogan": "“Tumbuh Ceria Bersama Perguruan Methodist.”",
+        "deskripsi": "Membentuk pondasi karakter kasih, kecerdasan motorik, serta kemandirian anak dalam lingkungan sekolah yang aman, asri, dan bersahabat di Lubuk Pakam.",
+        "foto": null,
+        "foto_label": "Sentra Belajar Tematik",
+        "foto_judul": "Playgroup • TK A • TK B",
+        "kartu_judul": "Free Trial Class",
+        "kartu_isi": "Setiap Selasa & Kamis, 08.00 - 10.30 WIB"
+      },
+      "jalur": {
+        "label": "Kategori Admisi 2025/2026",
+        "judul": "Kelompok Usia yang Dibuka",
+        "deskripsi": "Pilih kelompok sesuai usia ananda per Juli 2025. Observasi ramah anak tanpa tes calistung tertulis.",
+        "catatan": "Kuota sangat terbatas: hanya 2 rombel"
+      },
+      "biaya": {
+        "label": "Transparansi Investasi Pendidikan",
+        "judul": "Rincian Biaya & Ketentuan PPDB TK 2025/2026",
+        "deskripsi": "Komitmen kami memberikan pendidikan karakter berkualitas dengan skema pembiayaan transparan tanpa pungutan tersembunyi.",
+        "jadwal_judul": "Gelombang Pendaftaran TK",
+        "jadwal_catatan": "Free Trial Class setiap **Selasa & Kamis pukul 08.00 - 10.30 WIB**."
+      },
+      "formulir": {
+        "judul": "Formulir Pendaftaran Calon Siswa TK",
+        "deskripsi": "Langkah 1 dari 3: isi data calon siswa. Jenjang sudah terisi TK Methodist Lubuk Pakam."
+      },
+      "dokumen": {
+        "judul": "Syarat Pendaftaran Dokumen TK",
+        "deskripsi": "Mohon siapkan dokumen di bawah ini dalam format fisik atau softcopy saat melengkapi administrasi resmi."
+      },
+      "keunggulan": {
+        "label": "Program Eksklusif PPDB",
+        "judul": "Free Trial Class Tanpa Komitmen",
+        "deskripsi": "Ananda berkesempatan mengikuti lingkaran pagi (morning circle), story telling Alkitabiah, eksperimen sensorik, serta bermain di wahana outdoor bersama guru pendamping secara cuma-cuma.",
+        "poin": [
+          "Didampingi Orang Tua",
+          "100% Gratis"
+        ]
+      },
+      "cta": {
+        "lencana": "Layanan Terpadu Admisi TK & Seluruh Jenjang",
+        "judul": "Butuh Bantuan atau Dokumen Cetak?",
+        "deskripsi": "Unduh silabus lengkap, rincian biaya resmi, atau diskusikan jadwal kunjungan privat langsung bersama Kepala Sekolah & Konselor TK Methodist.",
+        "tombol_daftar": "Daftar Online PPDB Pusat",
+        "tombol_brosur": "Unduh Brosur TK (PDF)",
+        "tombol_wa": "WhatsApp Admisi TK",
+        "pesan_wa": "Halo Panitia Admisi TK Methodist Lubuk Pakam, saya ingin konsultasi pendaftaran"
+      }
+    }
+  }
+}

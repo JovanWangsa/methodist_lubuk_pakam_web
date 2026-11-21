@@ -22,6 +22,50 @@
     .a-tombol-bahaya { @apply a-tombol bg-error-container text-on-error-container hover:brightness-95; }
     .a-lencana { @apply inline-flex items-center gap-1 rounded-full px-2 py-0.5 font-label-sm text-label-sm; }
     .a-tabel { @apply w-full text-left font-body-sm text-body-sm; }
-    .a-tabel th { @apply px-3 py-2 font-label-md text-label-md text-on-surface-variant bg-surface-container-low; }
+    .a-tabel thead th { @apply px-3 py-2 font-label-md text-label-md text-on-surface-variant bg-surface-container-low; }
+    .a-tabel tbody th { @apply px-3 py-3 border-t border-surface-container align-middle text-left; }
     .a-tabel td { @apply px-3 py-3 border-t border-surface-container align-middle; }
 }
+
+/* Kerangka dasbor: sidebar, toast, palet perintah (pola shadcn-admin). */
+@layer components {
+    .a-sidebar { @apply w-64 transition-[width] duration-200; }
+    .a-menu { @apply flex items-center gap-space-sm rounded-lg px-space-sm py-2 font-label-lg text-label-lg transition-colors; }
+    .a-toast { @apply fixed bottom-4 right-4 z-50 flex max-w-sm items-start gap-space-sm rounded-xl border border-surface-container bg-surface-container-lowest px-space-md py-space-sm font-body-sm text-body-sm text-on-surface shadow-lg; }
+    .a-palet { @apply m-auto mt-[12vh] w-[min(36rem,calc(100vw-2rem))] rounded-xl border border-surface-container bg-surface-container-lowest p-0 text-on-surface shadow-2xl; }
+    .a-palet::backdrop { background: rgb(0 0 0 / 0.4); }
+    .a-palet-item { @apply flex items-center gap-space-sm rounded-lg px-space-sm py-2 font-body-md text-body-md text-on-surface; }
+    .a-palet-item:hover, .a-palet-item[aria-selected="true"] { @apply bg-surface-container-high; }
+    .a-ikon-gelap { display: none; }
+    .a-batang:hover rect[fill="currentColor"] { opacity: 0.75; }
+}
+
+/* Sidebar ciut (ikon saja) di layar lebar. */
+@media (min-width: 1024px) {
+    [data-ciut="1"] .a-sidebar { width: 4.5rem; }
+    [data-ciut="1"] .a-sidebar .a-sembunyi-ciut { display: none; }
+    [data-ciut="1"] .a-sidebar .a-menu { justify-content: center; }
+}
+
+/* Tema gelap: menimpa token warna permukaan yang dipakai dasbor. */
+.dark { color-scheme: dark; }
+.dark .a-ikon-terang { display: none; }
+.dark .a-ikon-gelap { display: inline-block; }
+.dark body, .dark .bg-surface-container-low { background-color: #0f1422; }
+.dark .bg-surface-container-lowest, .dark .bg-surface-container-lowest\/95 { background-color: #161b2b; }
+.dark .bg-surface-container { background-color: #1d2335; }
+.dark .bg-surface-container-high, .dark .hover\:bg-surface-container:hover { background-color: #252c41; }
+.dark .bg-surface-container-highest, .dark .hover\:bg-surface-container-highest:hover { background-color: #2e364d; }
+.dark .text-on-surface, .dark .hover\:text-on-surface:hover { color: #e2e6f2; }
+.dark .text-on-surface-variant { color: #a3abc2; }
+.dark .text-primary { color: #b6c8ff; }
+.dark .border-surface-container { border-color: #252c41; }
+.dark .border-outline-variant, .dark .a-input { border-color: #39425c; }
+.dark .a-input { background-color: #11162a; color: #e2e6f2; }
+.dark .a-tabel thead th { background-color: #1a2032; }
+.dark .bg-primary-fixed { background-color: #2b3f78; }
+.dark .text-on-primary-fixed-variant { color: #dbe3ff; }
+.dark .bg-secondary-fixed, .dark .bg-secondary-fixed\/60 { background-color: #5b3412; }
+.dark .text-on-secondary-fixed { color: #ffdcc4; }
+.dark .bg-tertiary-fixed { background-color: #0f4a44; }
+.dark .text-on-tertiary-fixed { color: #b8f0e7; }
