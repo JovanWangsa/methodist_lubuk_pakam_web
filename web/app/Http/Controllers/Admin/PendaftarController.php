@@ -22,7 +22,7 @@ use Symfony\Component\HttpFoundation\StreamedResponse;
 /**
  * Data pendaftar PPDB di dasbor: tabel dengan filter, detail, verifikasi/terima/tolak,
  * unduh dokumen (berkas tertutup), dan ekspor CSV. Pendaftar yang diterima otomatis
- * dibuatkan akun siswa dan dikirimi tautan untuk membuat password.
+ * dibuatkan akun siswa dan dikirimi tautan untuk membuat password
  */
 class PendaftarController extends Controller
 {
